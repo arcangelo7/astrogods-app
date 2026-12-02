@@ -394,16 +394,16 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/crypto-3.0.7.tar.gz",
-        "sha256": "c8ea0233063ba03258fbcf2ca4d6dadfefe14f02fab57702265467a19f27fadf",
+        "url": "https://pub.dev/api/archives/crypto-3.0.8.tar.gz",
+        "sha256": "e3626ae6270383c9e3a549f34c9e4cd26c09ae6a9adaab2bf4737a00340efdc4",
         "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/crypto-3.0.7"
+        "dest": ".pub-cache/hosted/pub.dev/crypto-3.0.8"
     },
     {
         "type": "inline",
-        "contents": "c8ea0233063ba03258fbcf2ca4d6dadfefe14f02fab57702265467a19f27fadf",
+        "contents": "e3626ae6270383c9e3a549f34c9e4cd26c09ae6a9adaab2bf4737a00340efdc4",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "crypto-3.0.7.sha256"
+        "dest-filename": "crypto-3.0.8.sha256"
     },
     {
         "type": "archive",
@@ -446,6 +446,20 @@
         "contents": "f7db8504e715b835f5ebe5fe74604ccd961d504c73389a5d8e81bafc2e2f3612",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
         "dest-filename": "dbus-0.8.0.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/desktop_webview_window-0.4.3.tar.gz",
+        "sha256": "1bd3f4276d7594d9e1600782f72dbbf773a2019fa0e9a8d421d7df2f5a9b63cc",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/desktop_webview_window-0.4.3"
+    },
+    {
+        "type": "inline",
+        "contents": "1bd3f4276d7594d9e1600782f72dbbf773a2019fa0e9a8d421d7df2f5a9b63cc",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "desktop_webview_window-0.4.3.sha256"
     },
     {
         "type": "archive",
@@ -646,20 +660,6 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/flutter_stripe-14.2.0.tar.gz",
-        "sha256": "6064e5f8b3c16b7cbeb5ced10246ffd63b47e2a642e1c0734ab60e8f47098343",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/flutter_stripe-14.2.0"
-    },
-    {
-        "type": "inline",
-        "contents": "6064e5f8b3c16b7cbeb5ced10246ffd63b47e2a642e1c0734ab60e8f47098343",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "flutter_stripe-14.2.0.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
         "url": "https://pub.dev/api/archives/flutter_svg-2.3.0.tar.gz",
         "sha256": "35882981abcbfb8c15b286f0cd690ff25bac12d95eff3e25ee207f37d4c42e7f",
         "strip-components": 0,
@@ -674,6 +674,48 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/flutter_web_auth_2-6.1.0.tar.gz",
+        "sha256": "05c0b09cbdb0f98b528d21fb4ba5711652e9d92697412f96ad4c327ed5090f9f",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/flutter_web_auth_2-6.1.0"
+    },
+    {
+        "type": "inline",
+        "contents": "05c0b09cbdb0f98b528d21fb4ba5711652e9d92697412f96ad4c327ed5090f9f",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "flutter_web_auth_2-6.1.0.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/flutter_web_auth_2_desktop_webview-6.0.1.tar.gz",
+        "sha256": "461aa4a80bb99e9344ac3536fc80a3f79773d96c38575eb7363e7b3e95044f7d",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/flutter_web_auth_2_desktop_webview-6.0.1"
+    },
+    {
+        "type": "inline",
+        "contents": "461aa4a80bb99e9344ac3536fc80a3f79773d96c38575eb7363e7b3e95044f7d",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "flutter_web_auth_2_desktop_webview-6.0.1.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/flutter_web_auth_2_platform_interface-6.0.0.tar.gz",
+        "sha256": "bb8ddc6344bc9f3b61e6ea9ef6830dd97cd4cc8aeda78281972ccf07e659127d",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/flutter_web_auth_2_platform_interface-6.0.0"
+    },
+    {
+        "type": "inline",
+        "contents": "bb8ddc6344bc9f3b61e6ea9ef6830dd97cd4cc8aeda78281972ccf07e659127d",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "flutter_web_auth_2_platform_interface-6.0.0.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
         "url": "https://pub.dev/api/archives/font_awesome_flutter-11.0.0.tar.gz",
         "sha256": "09dcde8ab90ffae1a7d65ff2ef96fc62a17ad9d0ce7c127b317ded676b0d5935",
         "strip-components": 0,
@@ -684,20 +726,6 @@
         "contents": "09dcde8ab90ffae1a7d65ff2ef96fc62a17ad9d0ce7c127b317ded676b0d5935",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
         "dest-filename": "font_awesome_flutter-11.0.0.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/freezed_annotation-3.1.0.tar.gz",
-        "sha256": "7294967ff0a6d98638e7acb774aac3af2550777accd8149c90af5b014e6d44d8",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/freezed_annotation-3.1.0"
-    },
-    {
-        "type": "inline",
-        "contents": "7294967ff0a6d98638e7acb774aac3af2550777accd8149c90af5b014e6d44d8",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "freezed_annotation-3.1.0.sha256"
     },
     {
         "type": "archive",
@@ -1048,62 +1076,6 @@
         "contents": "89ed75b2f8231fe676808c5564f9590d728024ded7ac782a7ed8474f1c95b72a",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
         "dest-filename": "image-4.12.0.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/in_app_purchase-3.3.1.tar.gz",
-        "sha256": "d8317ec2ed6fe33199957d67ee67e08a4fd4871ef93b91d7611d8ee560892afc",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/in_app_purchase-3.3.1"
-    },
-    {
-        "type": "inline",
-        "contents": "d8317ec2ed6fe33199957d67ee67e08a4fd4871ef93b91d7611d8ee560892afc",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "in_app_purchase-3.3.1.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/in_app_purchase_android-0.5.4.tar.gz",
-        "sha256": "eac857f7408769a68194be99ceb233ad4e3599e55ccd6422afaf0c7fd5066738",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/in_app_purchase_android-0.5.4"
-    },
-    {
-        "type": "inline",
-        "contents": "eac857f7408769a68194be99ceb233ad4e3599e55ccd6422afaf0c7fd5066738",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "in_app_purchase_android-0.5.4.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/in_app_purchase_platform_interface-1.4.1.tar.gz",
-        "sha256": "0b0076cac8ce4fa7048f01e76af8b123aeb6a7c4e0dea2a5206d6664454f3e36",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/in_app_purchase_platform_interface-1.4.1"
-    },
-    {
-        "type": "inline",
-        "contents": "0b0076cac8ce4fa7048f01e76af8b123aeb6a7c4e0dea2a5206d6664454f3e36",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "in_app_purchase_platform_interface-1.4.1.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/in_app_purchase_storekit-0.4.14.tar.gz",
-        "sha256": "0d7506466d3865a2a5a3d414b90fb373f6b8908dbb6654dcb59e665e8a5b1105",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/in_app_purchase_storekit-0.4.14"
-    },
-    {
-        "type": "inline",
-        "contents": "0d7506466d3865a2a5a3d414b90fb373f6b8908dbb6654dcb59e665e8a5b1105",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "in_app_purchase_storekit-0.4.14.sha256"
     },
     {
         "type": "archive",
@@ -2228,48 +2200,6 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/stripe_android-14.2.0.tar.gz",
-        "sha256": "a027548e346821dd591eed596769eb49332155b5b3153340e14b4065ab68ba03",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/stripe_android-14.2.0"
-    },
-    {
-        "type": "inline",
-        "contents": "a027548e346821dd591eed596769eb49332155b5b3153340e14b4065ab68ba03",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "stripe_android-14.2.0.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/stripe_ios-14.2.0.tar.gz",
-        "sha256": "f0d3964a1c60303bd456215944974a0aa6f9d985fbf394cbac451975f42e18db",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/stripe_ios-14.2.0"
-    },
-    {
-        "type": "inline",
-        "contents": "f0d3964a1c60303bd456215944974a0aa6f9d985fbf394cbac451975f42e18db",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "stripe_ios-14.2.0.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/stripe_platform_interface-14.2.0.tar.gz",
-        "sha256": "e35f2a0954d4a8872a61a4f251992cb3e1a3d9bbeed676f598e6206cc9fad270",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/stripe_platform_interface-14.2.0"
-    },
-    {
-        "type": "inline",
-        "contents": "e35f2a0954d4a8872a61a4f251992cb3e1a3d9bbeed676f598e6206cc9fad270",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "stripe_platform_interface-14.2.0.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
         "url": "https://pub.dev/api/archives/sync_http-0.3.1.tar.gz",
         "sha256": "7f0cd72eca000d2e026bcd6f990b81d0ca06022ef4e32fb257b30d3d1014a961",
         "strip-components": 0,
@@ -2662,62 +2592,6 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/webview_flutter-4.14.1.tar.gz",
-        "sha256": "d53e1ccf5516f25017e3c9d44c39034db352d20fa34fe200674270242c2c5111",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/webview_flutter-4.14.1"
-    },
-    {
-        "type": "inline",
-        "contents": "d53e1ccf5516f25017e3c9d44c39034db352d20fa34fe200674270242c2c5111",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "webview_flutter-4.14.1.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/webview_flutter_android-4.14.1.tar.gz",
-        "sha256": "4de8b3d1ff4ebe1bdb42e68a5e4f809194a3cb0117a8f495f590004f00da3964",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/webview_flutter_android-4.14.1"
-    },
-    {
-        "type": "inline",
-        "contents": "4de8b3d1ff4ebe1bdb42e68a5e4f809194a3cb0117a8f495f590004f00da3964",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "webview_flutter_android-4.14.1.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/webview_flutter_platform_interface-2.15.1.tar.gz",
-        "sha256": "1221c1b12f5278791042f2ec2841743784cf25c5a644e23d6680e5d718824f04",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/webview_flutter_platform_interface-2.15.1"
-    },
-    {
-        "type": "inline",
-        "contents": "1221c1b12f5278791042f2ec2841743784cf25c5a644e23d6680e5d718824f04",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "webview_flutter_platform_interface-2.15.1.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/webview_flutter_wkwebview-3.27.0.tar.gz",
-        "sha256": "a9cc3f507ee40127ed0812ca54d00701a27833f51ea0b5820f4b3e7f42518bf3",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/webview_flutter_wkwebview-3.27.0"
-    },
-    {
-        "type": "inline",
-        "contents": "a9cc3f507ee40127ed0812ca54d00701a27833f51ea0b5820f4b3e7f42518bf3",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "webview_flutter_wkwebview-3.27.0.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
         "url": "https://pub.dev/api/archives/win32-6.4.0.tar.gz",
         "sha256": "a0b93865d5644f11cf6a8c3f6db909f1ec168958b5805f6cc684adea957cd63d",
         "strip-components": 0,
@@ -2742,6 +2616,20 @@
         "contents": "05c231fd7b23d2380f14c5cc10b7b93d60d4fa4a2fb4e0f032de27e44b5560e9",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
         "dest-filename": "window_manager-0.5.2.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/window_to_front-1.0.0.tar.gz",
+        "sha256": "fe896421a872360fe38b40ab3371f94fd7ae24bd0413a0b9bbfd14e27d8cba5a",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/window_to_front-1.0.0"
+    },
+    {
+        "type": "inline",
+        "contents": "fe896421a872360fe38b40ab3371f94fd7ae24bd0413a0b9bbfd14e27d8cba5a",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "window_to_front-1.0.0.sha256"
     },
     {
         "type": "archive",
@@ -2966,6 +2854,20 @@
         "contents": "956a3de0725ca232ad353565a8290d3357592bf4250f6f298a185e2d949c5d3d",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
         "dest-filename": "coverage-1.15.1.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/crypto-3.0.7.tar.gz",
+        "sha256": "c8ea0233063ba03258fbcf2ca4d6dadfefe14f02fab57702265467a19f27fadf",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/crypto-3.0.7"
+    },
+    {
+        "type": "inline",
+        "contents": "c8ea0233063ba03258fbcf2ca4d6dadfefe14f02fab57702265467a19f27fadf",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "crypto-3.0.7.sha256"
     },
     {
         "type": "archive",
