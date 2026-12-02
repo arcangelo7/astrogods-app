@@ -96,6 +96,11 @@
   </screenshots>
   <content_rating type="oars-1.1" />
   <releases>
+    <release version="6.0.1" date="2026-12-02">
+      <description>
+        <p>Small fixes to keep the app running smoothly.</p>
+      </description>
+    </release>
     <release version="6.0.0" date="2026-12-02">
       <description>
         <p>Readings now run through your own OpenRouter account: connect it in the settings and choose any LLM from its catalog. You can start right away with the free models. Subscriptions can no longer be bought or renewed, and current subscribers keep their access until the end of the paid period. To get a reading you now need to be signed in to your account.</p>

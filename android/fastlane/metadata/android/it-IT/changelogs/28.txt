@@ -1,0 +1,4 @@
+- Le letture ora passano dal tuo account OpenRouter: collegalo nelle impostazioni e scegli l'LLM che preferisci dal suo catalogo.
+- Puoi iniziare subito con i modelli gratuiti.
+- Gli abbonamenti non si possono più acquistare né rinnovare; chi è già abbonato mantiene l'accesso fino alla fine del periodo pagato.
+- Per ricevere una lettura ora devi aver effettuato l'accesso al tuo account.
