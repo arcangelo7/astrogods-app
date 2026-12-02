@@ -15,8 +15,6 @@ SPDX-License-Identifier = "BSD-3-Clause"
 path = [
     "lib/**",
     "android/fastlane/**",
-    "ios/fastlane/**",
-    "macos/fastlane/**",
     "ios/Runner/Assets.xcassets/AppIcon.appiconset/**",
     "macos/Runner/AppIcon.icns",
     "linux/it.astrogods.AstroGods.desktop",
