@@ -31,6 +31,11 @@ class User {
   @JsonKey(name: 'has_password')
   final bool hasPassword;
   final String? gender;
+  // Users cached by earlier versions lack this field until the next refresh
+  @JsonKey(name: 'openrouter_connected', defaultValue: false)
+  final bool openrouterConnected;
+  @JsonKey(name: 'openrouter_model')
+  final String? openrouterModel;
   @JsonKey(name: 'created_on')
   final DateTime createdOn;
 
@@ -50,6 +55,8 @@ class User {
     this.hasBirthData,
     required this.hasPassword,
     this.gender,
+    required this.openrouterConnected,
+    this.openrouterModel,
     required this.createdOn,
   });
 
@@ -72,6 +79,8 @@ class User {
     bool? hasBirthData,
     bool? hasPassword,
     String? gender,
+    bool? openrouterConnected,
+    String? openrouterModel,
     DateTime? createdOn,
   }) {
     return User(
@@ -90,6 +99,8 @@ class User {
       hasBirthData: hasBirthData ?? this.hasBirthData,
       hasPassword: hasPassword ?? this.hasPassword,
       gender: gender ?? this.gender,
+      openrouterConnected: openrouterConnected ?? this.openrouterConnected,
+      openrouterModel: openrouterModel ?? this.openrouterModel,
       createdOn: createdOn ?? this.createdOn,
     );
   }

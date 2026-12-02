@@ -85,7 +85,7 @@ class _CreateBirthChartDialogState extends State<CreateBirthChartDialog> {
           e is ApiException &&
           formState.birthTime.handle(e.errorKey, e.message);
       if (!handledInForm) {
-        if (e is ApiException && e.isSubscriptionError) {
+        if (e is ApiException && e.isOpenRouterRequired) {
           SnackbarUtils.showInfo(context, e.message);
         } else {
           final errorMessage = e is ApiException && e.message.isNotEmpty

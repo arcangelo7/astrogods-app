@@ -1,35 +1,22 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
+import 'package:provider/provider.dart';
 
 import '../config/router.dart' show AppRouter;
 import '../i18n/translations.g.dart';
+import '../providers/auth_provider.dart';
 
 class ReadingLanguageBanner extends StatelessWidget {
   final String readingLanguage;
-  final bool hasSubscription;
-  final bool hasPremiumSubscription;
-  final bool requiresPremium;
-  final bool isLoadingSubscription;
-  final VoidCallback? onRegenerate;
+  final VoidCallback onRegenerate;
   final bool isRegenerating;
 
   const ReadingLanguageBanner({
     super.key,
     required this.readingLanguage,
-    required this.hasSubscription,
-    this.hasPremiumSubscription = false,
-    this.requiresPremium = false,
-    this.isLoadingSubscription = false,
-    this.onRegenerate,
-    this.isRegenerating = false,
+    required this.onRegenerate,
+    required this.isRegenerating,
   });
-
-  bool get _canRegenerate {
-    if (requiresPremium) {
-      return hasPremiumSubscription;
-    }
-    return hasSubscription;
-  }
 
   String _getLanguageName(BuildContext context, String code) {
     final t = Translations.of(context);
@@ -59,6 +46,7 @@ class ReadingLanguageBanner extends StatelessWidget {
     }
 
     final t = Translations.of(context);
+    final authProvider = context.watch<AuthProvider>();
     final readingLangName = _getLanguageName(context, readingLanguage);
     final currentLangName = _getLanguageName(context, currentLang);
 
@@ -98,8 +86,8 @@ class ReadingLanguageBanner extends StatelessWidget {
                   ),
                 ],
               ),
-              if (_canRegenerate && onRegenerate != null) ...[
-                const SizedBox(height: 8),
+              const SizedBox(height: 8),
+              if (authProvider.canGenerateReadings)
                 SizedBox(
                   width: double.infinity,
                   child: TextButton(
@@ -114,21 +102,12 @@ class ReadingLanguageBanner extends StatelessWidget {
                             ),
                           ),
                   ),
-                ),
-              ],
-              if (isLoadingSubscription) ...[
-                const SizedBox(height: 8),
-                Center(
-                  child: _buildSmallLoader(
-                    Theme.of(context).colorScheme.onSurfaceVariant,
-                  ),
-                ),
-              ] else if (!_canRegenerate) ...[
-                const SizedBox(height: 8),
+                )
+              else ...[
                 Text(
-                  requiresPremium
-                      ? t.ui.premiumRequiredForRegeneration
-                      : t.ui.subscriptionRequiredForRegeneration,
+                  authProvider.isAuthenticated
+                      ? t.ui.openRouterRequiredForRegeneration
+                      : t.ui.signInRequiredForRegeneration,
                   style: TextStyle(
                     fontSize: 14,
                     color: Theme.of(context).colorScheme.onSurfaceVariant,
@@ -138,8 +117,16 @@ class ReadingLanguageBanner extends StatelessWidget {
                 SizedBox(
                   width: double.infinity,
                   child: TextButton(
-                    onPressed: () => context.push(AppRouter.subscriptionPlans),
-                    child: Text(t.ui.viewPlans),
+                    onPressed: () => context.push(
+                      authProvider.isAuthenticated
+                          ? AppRouter.openRouterSettings
+                          : AppRouter.login,
+                    ),
+                    child: Text(
+                      authProvider.isAuthenticated
+                          ? t.ui.connectOpenRouter
+                          : t.ui.signIn,
+                    ),
                   ),
                 ),
               ],

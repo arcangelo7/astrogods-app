@@ -15,15 +15,14 @@ import '../services/api_client.dart';
 import '../utils/snackbar_utils.dart';
 import '../providers/theme_provider.dart';
 import '../config/environment.dart';
-import '../services/subscription_service.dart';
-import '../models/subscription.dart';
-import '../widgets/subscription_card.dart';
+import '../widgets/openrouter_card.dart';
+import '../widgets/paid_access_notice.dart';
 import '../services/newsletter_service.dart';
 import '../widgets/newsletter_subscription_dialog.dart';
 import '../widgets/newsletter_edit_dialog.dart';
 import '../utils/error_utils.dart';
 
-enum SettingsSection { subscriptions, deleteAccount }
+enum SettingsSection { openrouter, deleteAccount }
 
 class SettingsScreen extends StatefulWidget {
   final SettingsSection? section;
@@ -35,16 +34,13 @@ class SettingsScreen extends StatefulWidget {
 }
 
 class _SettingsScreenState extends State<SettingsScreen> {
-  SubscriptionStatusResponse? _subscriptionStatus;
-  bool _isLoadingSubscriptions = false;
-  String? _subscriptionError;
   bool _hasInitialized = false;
 
   NewsletterSubscriptions? _newsletterSubscriptions;
   bool _isLoadingNewsletters = false;
   String? _newsletterError;
 
-  final _subscriptionsKey = GlobalKey();
+  final _openRouterKey = GlobalKey();
   final _deleteAccountKey = GlobalKey();
   bool _revealScheduled = false;
   bool _sectionRevealed = false;
@@ -52,9 +48,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
   @override
   void initState() {
     super.initState();
-    // Defer loading subscriptions until after the first frame
+    // Defer loading newsletters until after the first frame
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      _checkAuthAndLoadSubscriptions();
+      _checkAuthAndLoadNewsletters();
     });
   }
 
@@ -63,35 +59,33 @@ class _SettingsScreenState extends State<SettingsScreen> {
     super.didChangeDependencies();
     // Re-check auth status when dependencies change
     if (!_hasInitialized) {
-      _checkAuthAndLoadSubscriptions();
+      _checkAuthAndLoadNewsletters();
     }
   }
 
-  void _checkAuthAndLoadSubscriptions() {
+  void _checkAuthAndLoadNewsletters() {
     final authProvider = Provider.of<AuthProvider>(context, listen: false);
     if (authProvider.isAuthenticated && !authProvider.isLoading) {
       if (!_hasInitialized) {
         _hasInitialized = true;
-        _loadSubscriptions();
         _loadNewsletters();
       }
     }
   }
 
-  // The sections change height while subscriptions and newsletters load, so
-  // the requested section is scrolled into view only once both have loaded.
+  // The sections change height while newsletters load, so the requested
+  // section is scrolled into view only once they have loaded.
   void _revealSectionWhenLoaded() {
     if (widget.section == null ||
         _revealScheduled ||
         !_hasInitialized ||
-        _isLoadingSubscriptions ||
         _isLoadingNewsletters) {
       return;
     }
     _revealScheduled = true;
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       final key = switch (widget.section!) {
-        SettingsSection.subscriptions => _subscriptionsKey,
+        SettingsSection.openrouter => _openRouterKey,
         SettingsSection.deleteAccount => _deleteAccountKey,
       };
       await Scrollable.ensureVisible(
@@ -101,36 +95,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
       );
       if (mounted) setState(() => _sectionRevealed = true);
     });
-  }
-
-  Future<void> _loadSubscriptions() async {
-    final authProvider = Provider.of<AuthProvider>(context, listen: false);
-    if (!authProvider.isAuthenticated) return;
-
-    setState(() {
-      _isLoadingSubscriptions = true;
-      _subscriptionError = null;
-    });
-
-    try {
-      final subscriptionService = SubscriptionService(context: context);
-      final subscriptionStatus = await subscriptionService
-          .getSubscriptionStatus();
-
-      if (mounted) {
-        setState(() {
-          _subscriptionStatus = subscriptionStatus;
-          _isLoadingSubscriptions = false;
-        });
-      }
-    } catch (e) {
-      if (mounted) {
-        setState(() {
-          _subscriptionError = userErrorMessage(context, e);
-          _isLoadingSubscriptions = false;
-        });
-      }
-    }
   }
 
   Future<void> _loadNewsletters() async {
@@ -164,20 +128,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   Future<void> _showDeleteAccountDialog(BuildContext context) async {
     final t = Translations.of(context);
-    if (_subscriptionStatus?.hasActiveSubscription == true) {
-      if (_subscriptionStatus!.subscription!.isApple) {
-        await _showStandardDeleteAccountDialog(
-          context,
-          warning: t.ui.appleSubscriptionDeleteWarning,
-        );
-        return;
-      }
-      await _showActiveSubscriptionDeleteDialog(context);
-      return;
-    }
+    final hasPaidAccess =
+        Provider.of<AuthProvider>(context, listen: false).paidAccessUntil !=
+        null;
     await _showStandardDeleteAccountDialog(
       context,
-      warning: t.ui.deleteAccountWarning,
+      warning: hasPaidAccess
+          ? t.ui.activeSubscriptionDeleteWarning
+          : t.ui.deleteAccountWarning,
     );
   }
 
@@ -262,57 +220,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
         );
       },
     );
-  }
-
-  Future<void> _showActiveSubscriptionDeleteDialog(BuildContext context) async {
-    final t = Translations.of(context);
-    final result = await _showDeleteConfirmationDialog(
-      context: context,
-      title: t.ui.deleteAccountTitle,
-      warning: t.ui.activeSubscriptionDeleteWarning,
-      confirmButtonText: t.ui.cancelSubscriptionAndDelete,
-    );
-    if (result == true && context.mounted) {
-      await _cancelSubscriptionAndDeleteAccount(context);
-    }
-  }
-
-  Future<void> _cancelSubscriptionAndDeleteAccount(BuildContext context) async {
-    final t = Translations.of(context);
-    final subscriptionService = SubscriptionService(context: context);
-
-    showDialog(
-      context: context,
-      barrierDismissible: false,
-      builder: (context) => AlertDialog(
-        content: Row(
-          children: [
-            const CircularProgressIndicator(),
-            const SizedBox(width: 16),
-            Expanded(child: Text(t.ui.cancellingSubscription)),
-          ],
-        ),
-      ),
-    );
-
-    try {
-      await subscriptionService.cancelSubscription();
-      if (!context.mounted) return;
-      Navigator.of(context).pop();
-      SnackbarUtils.showSuccess(
-        context,
-        t.ui.subscriptionCancelledSuccessfully,
-      );
-      await _deleteAccount(context);
-    } catch (e) {
-      if (!context.mounted) return;
-      Navigator.of(context).pop();
-      if (e is ApiException && e.message.isNotEmpty) {
-        SnackbarUtils.showError(context, e.message);
-      } else {
-        SnackbarUtils.showError(context, t.ui.unknownErrorOccurred);
-      }
-    }
   }
 
   Future<void> _showStandardDeleteAccountDialog(
@@ -478,11 +385,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         _buildNewsletterSection(t),
                       ],
 
-                      // Subscriptions Section
+                      // OpenRouter Section
                       if (authProvider.isAuthenticated) ...[
                         const SizedBox(height: 24),
                         Text(
-                          t.legal.subscriptionsTitle,
+                          t.ui.openRouterTitle,
                           style: AppTextStyles.getCaptionStyle(context)
                               .copyWith(
                                 color: Theme.of(context).colorScheme.onSurface
@@ -491,12 +398,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
                               ),
                         ),
                         const SizedBox(height: 8),
+                        const PaidAccessNotice(),
                         FlashHighlight(
-                          key: _subscriptionsKey,
+                          key: _openRouterKey,
                           active:
                               _sectionRevealed &&
-                              widget.section == SettingsSection.subscriptions,
-                          child: _buildSubscriptionsSection(t),
+                              widget.section == SettingsSection.openrouter,
+                          child: const OpenRouterCard(),
                         ),
                         const SizedBox(height: 8),
                       ],
@@ -762,91 +670,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
           ],
         ),
       ),
-    );
-  }
-
-  Widget _buildSubscriptionsSection(Translations t) {
-    if (_isLoadingSubscriptions) {
-      return Card(
-        color: Theme.of(context).colorScheme.surface,
-        child: Padding(
-          padding: const EdgeInsets.all(24.0),
-          child: Center(
-            child: Column(
-              children: [
-                CircularProgressIndicator(
-                  color: Theme.of(context).colorScheme.primary,
-                ),
-                const SizedBox(height: 16),
-                Text(
-                  t.ui.loadingSubscriptions,
-                  style: AppTextStyles.getBodyStyle(context),
-                ),
-              ],
-            ),
-          ),
-        ),
-      );
-    }
-
-    if (_subscriptionError != null) {
-      return Card(
-        color: Theme.of(context).colorScheme.error.withValues(alpha: 0.1),
-        child: Padding(
-          padding: const EdgeInsets.all(16.0),
-          child: Row(
-            children: [
-              Icon(Icons.error, color: Theme.of(context).colorScheme.error),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Text(
-                  t.ui.failedToLoadSubscriptions,
-                  style: AppTextStyles.getBodyStyle(context)
-                      .copyWith(color: Theme.of(context).colorScheme.error),
-                ),
-              ),
-              TextButton(
-                onPressed: _loadSubscriptions,
-                child: Text(t.ui.retry),
-              ),
-            ],
-          ),
-        ),
-      );
-    }
-
-    if (_subscriptionStatus == null || !_subscriptionStatus!.hasSubscription) {
-      return Card(
-        color: Theme.of(context).colorScheme.surface,
-        child: Padding(
-          padding: const EdgeInsets.all(16.0),
-          child: Column(
-            children: [
-              Icon(
-                Icons.subscriptions_outlined,
-                size: 48,
-                color: Theme.of(context).colorScheme.onSurface
-                    .withValues(alpha: 0.6),
-              ),
-              const SizedBox(height: 12),
-              Text(
-                t.ui.noActiveSubscription,
-                style: AppTextStyles.getBodyStyle(context).copyWith(
-                  color: Theme.of(context).colorScheme.onSurface
-                      .withValues(alpha: 0.6),
-                ),
-                textAlign: TextAlign.center,
-              ),
-            ],
-          ),
-        ),
-      );
-    }
-
-    return SubscriptionCard(
-      subscription: _subscriptionStatus!.subscription!,
-      onPortalClosed: _loadSubscriptions,
-      isExpired: _subscriptionStatus!.isExpired,
     );
   }
 

@@ -24,6 +24,8 @@ User _$UserFromJson(Map<String, dynamic> json) => User(
   hasBirthData: json['has_birth_data'] as bool?,
   hasPassword: json['has_password'] as bool,
   gender: json['gender'] as String?,
+  openrouterConnected: json['openrouter_connected'] as bool? ?? false,
+  openrouterModel: json['openrouter_model'] as String?,
   createdOn: DateTime.parse(json['created_on'] as String),
 );
 
@@ -43,5 +45,7 @@ Map<String, dynamic> _$UserToJson(User instance) => <String, dynamic>{
   'has_birth_data': instance.hasBirthData,
   'has_password': instance.hasPassword,
   'gender': instance.gender,
+  'openrouter_connected': instance.openrouterConnected,
+  'openrouter_model': instance.openrouterModel,
   'created_on': instance.createdOn.toIso8601String(),
 };

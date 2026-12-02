@@ -6,6 +6,7 @@ import 'package:provider/provider.dart';
 
 import '../widgets/accent_icon.dart';
 import '../widgets/choice_chip_group.dart';
+import '../widgets/search_field.dart';
 import '../widgets/starry_night_background.dart';
 import '../constants/text_styles.dart';
 import '../i18n/translations.g.dart';
@@ -15,7 +16,6 @@ import '../services/birth_chart_service.dart';
 import '../services/synastry_service.dart';
 import '../services/transit_service.dart';
 import '../services/reading_state_service.dart';
-import '../services/subscription_service.dart';
 import '../services/api_client.dart';
 import '../utils/snackbar_utils.dart';
 import '../utils/session_utils.dart';
@@ -35,7 +35,6 @@ class _SavedChartsScreenState extends State<SavedChartsScreen> {
   late final SynastryService _synastryService;
   late final TransitService _transitService;
   late final ReadingStateService _readingStateService;
-  late final SubscriptionService _subscriptionService;
   List<AnalysisItem> _savedAnalyses = [];
   List<AnalysisItem> _filteredAnalyses = [];
   bool _isLoading = true;
@@ -52,7 +51,6 @@ class _SavedChartsScreenState extends State<SavedChartsScreen> {
     _synastryService = SynastryService();
     _transitService = TransitService();
     _readingStateService = ReadingStateService();
-    _subscriptionService = SubscriptionService(context: context);
     _readingStateService.readingCompletedNotifier.addListener(
       _onReadingCompleted,
     );
@@ -533,42 +531,11 @@ class _SavedChartsScreenState extends State<SavedChartsScreen> {
           const SizedBox(height: 16),
 
           // Simple search
-          TextField(
+          SearchField(
             controller: _searchController,
-            onChanged: (value) => _debouncedFilter(),
-            style: AppTextStyles.getBodyStyle(context),
-            decoration: InputDecoration(
-              hintText: _getSearchPlaceholder(t),
-              hintStyle: AppTextStyles.getCaptionStyle(context),
-              prefixIcon: Icon(
-                Icons.search,
-                color: Theme.of(context).colorScheme.onSurface
-                    .withValues(alpha: 0.6),
-              ),
-              suffixIcon: _searchController.text.isNotEmpty
-                  ? IconButton(
-                      onPressed: () {
-                        _searchController.clear();
-                        _applyFilters();
-                      },
-                      icon: Icon(
-                        Icons.clear,
-                        color: Theme.of(context).colorScheme.onSurface
-                            .withValues(alpha: 0.6),
-                      ),
-                    )
-                  : null,
-              filled: true,
-              fillColor: Theme.of(context).colorScheme.surface,
-              border: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(12),
-                borderSide: BorderSide.none,
-              ),
-              contentPadding: const EdgeInsets.symmetric(
-                horizontal: 16,
-                vertical: 12,
-              ),
-            ),
+            hintText: _getSearchPlaceholder(t),
+            onChanged: (_) => _debouncedFilter(),
+            onCleared: _applyFilters,
           ),
 
           const SizedBox(height: 12),
@@ -577,28 +544,8 @@ class _SavedChartsScreenState extends State<SavedChartsScreen> {
     );
   }
 
-  bool _isOnlyBirthChartWithReading(AnalysisItem analysis) {
-    if (analysis is! BirthChartAnalysisItem) return false;
-    if (analysis.hasReading != true) return false;
-
-    final count = _savedAnalyses
-        .whereType<BirthChartAnalysisItem>()
-        .where((item) => item.hasReading == true)
-        .length;
-
-    return count == 1;
-  }
-
   Future<void> _showDeleteConfirmation(AnalysisItem analysis) async {
     final t = Translations.of(context);
-
-    bool showFreeReadingWarning = false;
-    if (_isOnlyBirthChartWithReading(analysis)) {
-      final status = await _subscriptionService.getSubscriptionStatus();
-      showFreeReadingWarning = !status.hasActiveSubscription;
-    }
-
-    if (!mounted) return;
 
     showDialog(
       context: context,
@@ -610,15 +557,11 @@ class _SavedChartsScreenState extends State<SavedChartsScreen> {
           return AlertDialog(
             backgroundColor: Theme.of(context).colorScheme.surface,
             title: Text(
-              showFreeReadingWarning
-                  ? t.ui.deleteFreeReadingTitle
-                  : t.ui.removeChart,
+              t.ui.removeChart,
               style: AppTextStyles.getH6Style(context),
             ),
             content: Text(
-              showFreeReadingWarning
-                  ? t.ui.deleteFreeReadingWarning
-                  : t.ui.removeChartConfirmation(name: analysis.title),
+              t.ui.removeChartConfirmation(name: analysis.title),
               style: AppTextStyles.getBodyStyle(context),
             ),
             actions: [

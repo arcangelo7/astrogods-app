@@ -479,7 +479,7 @@ class _PrivacyPolicyScreenState extends State<PrivacyPolicyScreen> {
         t.legal.deviceIdentifiers,
         t.ui.language,
       ],
-      ['Hetzner', 'Stripe'],
+      ['Hetzner'],
       t.legal.howWeUseThem,
       [t.legal.registrationAndAuth, t.legal.hostingAndBackend],
     );
@@ -498,25 +498,14 @@ class _PrivacyPolicyScreenState extends State<PrivacyPolicyScreen> {
         t.ui.birthTime,
         t.ui.birthPlace,
         t.legal.genderOptional,
-        t.legal.phoneNumber,
-        t.legal.billingAddress,
-        t.legal.paymentInformation,
-        t.legal.purchaseHistory,
+        t.legal.openRouterApiKey,
+        t.legal.chosenModel,
       ],
-      [
-        'Stripe',
-        'Apple',
-        'OpenRouter',
-        'Anthropic',
-        'Google OAuth',
-        'Google Maps',
-        'IONOS',
-      ],
+      ['OpenRouter', 'Apple', 'Google OAuth', 'Google Maps', 'IONOS'],
       t.legal.howWeUseThem,
       [
         t.legal.registrationAndAuth,
         t.legal.backendApi,
-        t.legal.paymentManagement,
         t.legal.placeSearchTitle,
         t.legal.emailSendingTitle,
       ],
@@ -780,11 +769,9 @@ class _PrivacyPolicyScreenState extends State<PrivacyPolicyScreen> {
               Translations.of(context).ui.birthTime,
               Translations.of(context).ui.birthPlace,
               Translations.of(context).legal.genderOptional,
-              Translations.of(context).legal.phoneNumber,
               Translations.of(context).ui.language,
-              Translations.of(context).legal.paymentInformation,
-              Translations.of(context).legal.billingAddress,
-              Translations.of(context).legal.purchaseHistory,
+              Translations.of(context).legal.openRouterApiKey,
+              Translations.of(context).legal.chosenModel,
               Translations.of(context).legal.usageData,
               Translations.of(context).legal.communicatedDataDuringService,
               Translations.of(context).legal.ipAddress,
@@ -827,10 +814,6 @@ class _PrivacyPolicyScreenState extends State<PrivacyPolicyScreen> {
           const SizedBox(height: 16),
           _buildCheckItem(
             context,
-            Translations.of(context).legal.paymentManagementTitle,
-          ),
-          _buildCheckItem(
-            context,
             Translations.of(context).legal.hostingBackendTitle,
           ),
           _buildCheckItem(
@@ -867,44 +850,6 @@ class _PrivacyPolicyScreenState extends State<PrivacyPolicyScreen> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             _buildServiceDetailsHeader(context),
-
-            // Payment Management
-            _buildServiceDetailCard(
-              context,
-              Translations.of(context).legal.paymentManagementTitle,
-              Translations.of(context).legal.paymentManagementDescription,
-              [
-                {
-                  'name': 'Stripe',
-                  'provider': 'Stripe Technology Europe Ltd',
-                  'location': Translations.of(context).legal.europeanUnion,
-                  'tags': [
-                    Translations.of(context).ui.name,
-                    Translations.of(context).ui.surname,
-                    Translations.of(context).ui.email,
-                    Translations.of(context).legal.phoneNumber,
-                    Translations.of(context).legal.billingAddress,
-                    Translations.of(context).legal.paymentInformation,
-                    Translations.of(context).legal.purchaseHistory,
-                    Translations.of(context).legal.deviceIdentifiers,
-                  ],
-                  'description': Translations.of(context)
-                      .legal
-                      .stripeDescription,
-                  'privacyUrl': 'https://stripe.com/privacy',
-                },
-                {
-                  'name': 'Apple App Store',
-                  'provider': 'Apple Distribution International Ltd.',
-                  'location': Translations.of(context).legal.ireland,
-                  'tags': [Translations.of(context).legal.purchaseHistory],
-                  'description': Translations.of(context)
-                      .legal
-                      .appStoreDescription,
-                  'privacyUrl': 'https://www.apple.com/legal/privacy/',
-                },
-              ],
-            ),
 
             // Backend Infrastructure
             _buildServiceDetailCard(
@@ -948,20 +893,6 @@ class _PrivacyPolicyScreenState extends State<PrivacyPolicyScreen> {
                       .legal
                       .openRouterDescription,
                   'privacyUrl': 'https://openrouter.ai/privacy',
-                },
-                {
-                  'name': Translations.of(context).legal.anthropicApiName,
-                  'provider': 'Anthropic PBC',
-                  'location': Translations.of(context).legal.unitedStates,
-                  'tags': [
-                    Translations.of(context).legal.planetaryPositions,
-                    Translations.of(context).legal.genderOptional,
-                    Translations.of(context).ui.language,
-                  ],
-                  'description': Translations.of(context)
-                      .legal
-                      .anthropicApiDescription,
-                  'privacyUrl': 'https://www.anthropic.com/legal/privacy',
                 },
               ],
             ),

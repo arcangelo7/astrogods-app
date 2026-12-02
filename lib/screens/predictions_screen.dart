@@ -251,16 +251,11 @@ class _DailyTransitTabState extends State<_DailyTransitTab> {
         _isCreating = false;
       });
       if (e is ApiException) {
-        if (e.isSubscriptionError) {
-          SnackbarUtils.showInfo(context, e.message);
-          context.go('/subscription-plans');
-        } else {
-          SessionUtils.handleApiException(
-            context,
-            e,
-            (message) => SnackbarUtils.showError(context, message),
-          );
-        }
+        SessionUtils.handleApiException(
+          context,
+          e,
+          (message) => SnackbarUtils.showError(context, message),
+        );
       }
     }
   }
@@ -655,16 +650,11 @@ class _MonthlyTransitTabState extends State<_MonthlyTransitTab> {
         _isCreating = false;
       });
       if (e is ApiException) {
-        if (e.isSubscriptionError) {
-          SnackbarUtils.showInfo(context, e.message);
-          context.go('/subscription-plans');
-        } else {
-          SessionUtils.handleApiException(
-            context,
-            e,
-            (message) => SnackbarUtils.showError(context, message),
-          );
-        }
+        SessionUtils.handleApiException(
+          context,
+          e,
+          (message) => SnackbarUtils.showError(context, message),
+        );
       }
     }
   }

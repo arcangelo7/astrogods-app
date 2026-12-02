@@ -2,7 +2,6 @@ import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 import '../i18n/translations.g.dart';
-import '../utils/email_utils.dart';
 import '../widgets/starry_night_background.dart';
 import '../constants/text_styles.dart';
 
@@ -462,7 +461,16 @@ class _AboutFaqScreenState extends State<AboutFaqScreen> {
           const SizedBox(height: 32),
           _buildFaqSubsectionHeader(context, t.about.faqNotSeriousSectionTitle),
           const SizedBox(height: 24),
-          _buildRefundFaqItem(context, t),
+          _buildFaqItem(
+            context,
+            t.about.faqOpenRouterWhyQuestion,
+            t.about.faqOpenRouterWhyAnswer,
+          ),
+          _buildFaqItem(
+            context,
+            t.about.faqOpenRouterCostQuestion,
+            t.about.faqOpenRouterCostAnswer,
+          ),
         ],
       ),
     );
@@ -481,50 +489,6 @@ class _AboutFaqScreenState extends State<AboutFaqScreen> {
         color: Theme.of(context).colorScheme.primary.withValues(alpha: 0.1),
       ),
       child: Text(title, style: AppTextStyles.getH4Style(context)),
-    );
-  }
-
-  Widget _buildRefundFaqItem(BuildContext context, Translations t) {
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 24.0),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(
-            t.about.faqRefundQuestion,
-            style: AppTextStyles.getH5Style(context)
-                .copyWith(fontWeight: FontWeight.bold),
-          ),
-          const SizedBox(height: 12),
-          Text.rich(
-            TextSpan(
-              style: AppTextStyles.getBodyStyle(context),
-              children: [
-                TextSpan(text: t.about.faqRefundAnswerBefore),
-                WidgetSpan(
-                  alignment: PlaceholderAlignment.baseline,
-                  baseline: TextBaseline.alphabetic,
-                  child: GestureDetector(
-                    onTap: () => openEmail(context, 'contact@astrogods.it'),
-                    child: Text(
-                      'contact@astrogods.it',
-                      style: AppTextStyles.getBodyStyle(context).copyWith(
-                        color: Theme.of(context).colorScheme.primary,
-                        decoration: TextDecoration.underline,
-                      ),
-                    ),
-                  ),
-                ),
-                TextSpan(text: t.about.faqRefundAnswerAfter),
-              ],
-            ),
-          ),
-          const SizedBox(height: 16),
-          Divider(
-            color: Theme.of(context).colorScheme.outline.withValues(alpha: 0.2),
-          ),
-        ],
-      ),
     );
   }
 

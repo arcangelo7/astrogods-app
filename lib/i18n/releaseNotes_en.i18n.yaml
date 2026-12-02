@@ -28,4 +28,5 @@ releaseNotes_5_0_1: 'Small fixes to keep the app running smoothly.'
 releaseNotes_5_0_2: 'Small fixes to keep the app running smoothly.'
 releaseNotes_5_0_3: 'Selected options now keep their highlight color.'
 releaseNotes_5_0_4: 'The terms of use now include the app store clauses and the owner''s address and phone number.'
+releaseNotes_6_0_0: 'Readings now run through your own OpenRouter account: connect it in the settings and choose any LLM from its catalog. You can start right away with the free models. Subscriptions can no longer be bought or renewed, and current subscribers keep their access until the end of the paid period. To get a reading you now need to be signed in to your account.'
 version: Version ${version}

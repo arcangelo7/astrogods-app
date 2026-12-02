@@ -74,6 +74,8 @@ class AuthResponse {
   final String? errorKey;
   @JsonKey(includeFromJson: false, includeToJson: false)
   final bool created;
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  final DateTime? paidAccessUntil;
 
   const AuthResponse({
     required this.success,
@@ -82,6 +84,7 @@ class AuthResponse {
     this.token,
     this.errorKey,
     this.created = false,
+    this.paidAccessUntil,
   });
 
   factory AuthResponse.fromJson(Map<String, dynamic> json) =>

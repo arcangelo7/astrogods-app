@@ -8,8 +8,6 @@ import '../widgets/linked_text.dart';
 import '../widgets/starry_night_background.dart';
 import '../constants/text_styles.dart';
 
-const _ownerPhone = '+39 334 280 5123';
-
 class TermsAndConditionsScreen extends StatefulWidget {
   const TermsAndConditionsScreen({super.key});
 
@@ -30,10 +28,7 @@ class _TermsAndConditionsScreenState extends State<TermsAndConditionsScreen> {
       t.legal.astrologicalServiceNatureSection,
       t.legal.termsOfUseSection,
       t.legal.differentiatedLicensingSection,
-      t.legal.salesTermsSection,
-      t.legal.deliverySection,
-      t.legal.contractDurationSection,
-      t.legal.userRightsSection,
+      t.legal.openRouterSection,
       t.legal.liabilitySection,
       t.legal.commonProvisionsSection,
       t.legal.disputeResolutionSection,
@@ -424,69 +419,51 @@ class _TermsAndConditionsScreenState extends State<TermsAndConditionsScreen> {
                                   _buildDifferentiatedLicensingSection(context),
                                 ),
 
-                                // Sales Terms Section
+                                // OpenRouter Section
                                 _buildSectionWithKey(
                                   sections[4],
-                                  _buildSalesTermsSection(context),
-                                ),
-
-                                // Delivery Section
-                                _buildSectionWithKey(
-                                  sections[5],
-                                  _buildDeliverySection(context),
-                                ),
-
-                                // Contract Duration Section
-                                _buildSectionWithKey(
-                                  sections[6],
-                                  _buildContractDurationSection(context),
-                                ),
-
-                                // User Rights Section
-                                _buildSectionWithKey(
-                                  sections[7],
-                                  _buildUserRightsSection(context),
+                                  _buildOpenRouterSection(context),
                                 ),
 
                                 // Liability Section
                                 _buildSectionWithKey(
-                                  sections[8],
+                                  sections[5],
                                   _buildLiabilitySection(context),
                                 ),
 
                                 // Common Provisions Section
                                 _buildSectionWithKey(
-                                  sections[9],
+                                  sections[6],
                                   _buildCommonProvisionsSection(context),
                                 ),
 
                                 // Dispute Resolution Section
                                 _buildSectionWithKey(
-                                  sections[10],
+                                  sections[7],
                                   _buildDisputeResolutionSection(context),
                                 ),
 
                                 // Privacy Policy Section
                                 _buildSectionWithKey(
-                                  sections[11],
+                                  sections[8],
                                   _buildPrivacyPolicySection(context),
                                 ),
 
                                 // Cookies and Tracking Section
                                 _buildSectionWithKey(
-                                  sections[12],
+                                  sections[9],
                                   _buildCookiesAndTrackingSection(context),
                                 ),
 
                                 // Definitions Section
                                 _buildSectionWithKey(
-                                  sections[13],
+                                  sections[10],
                                   _buildDefinitionsSection(context),
                                 ),
 
                                 // Contact Us Section
                                 _buildSectionWithKey(
-                                  sections[14],
+                                  sections[11],
                                   _buildContactUsSection(context),
                                 ),
 
@@ -625,21 +602,6 @@ class _TermsAndConditionsScreenState extends State<TermsAndConditionsScreen> {
           ),
           const SizedBox(height: 8),
           Text(t.legal.ownerName, style: AppTextStyles.getBodyStyle(context)),
-          Text(
-            t.legal.ownerAddress,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 8),
-          Wrap(
-            children: [
-              Text(
-                "${t.legal.ownerPhone} ",
-                style: AppTextStyles.getBodyStyle(context)
-                    .copyWith(fontWeight: FontWeight.bold),
-              ),
-              Text(_ownerPhone, style: AppTextStyles.getBodyStyle(context)),
-            ],
-          ),
           const SizedBox(height: 8),
           Wrap(
             children: [
@@ -769,11 +731,6 @@ class _TermsAndConditionsScreenState extends State<TermsAndConditionsScreen> {
           ),
           const SizedBox(height: 12),
           _buildBulletPoint(context, t.legal.usingAccountClosureTools),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.paidSubscriptionSuspension,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
 
           const SizedBox(height: 24),
 
@@ -786,11 +743,6 @@ class _TermsAndConditionsScreenState extends State<TermsAndConditionsScreen> {
           const SizedBox(height: 16),
           Text(
             t.legal.noCompensationForSuspension,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.paymentObligationRemains,
             style: AppTextStyles.getBodyStyle(context),
           ),
 
@@ -837,476 +789,44 @@ class _TermsAndConditionsScreenState extends State<TermsAndConditionsScreen> {
     );
   }
 
-  Widget _buildSalesTermsSection(BuildContext context) {
+  Widget _buildOpenRouterSection(BuildContext context) {
     final t = Translations.of(context);
     return _buildSection(
       context,
-      Icons.storefront_outlined,
-      t.legal.salesTerms,
+      Icons.key_outlined,
+      t.legal.openRouterTitle,
       Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // Paid Products
-          _buildSubSectionTitle(context, t.legal.paidProducts),
+          _buildSubSectionTitle(context, t.legal.openRouterServiceTitle),
           Text(
-            t.legal.salesTermsIntro,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.salesTermsDetails,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.purchaseRegistrationRequired,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 24),
-
-          // Product Description
-          _buildSubSectionTitle(context, t.legal.productDescription),
-          Text(
-            t.legal.productDescriptionInfo,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.productRepresentationDisclaimer,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.productCharacteristicsSpecified,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 24),
-
-          // Purchase Procedure
-          _buildSubSectionTitle(context, t.legal.purchaseProcedure),
-          Text(
-            t.legal.purchaseProcedureSteps,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 12),
-          _buildBulletPoint(context, t.legal.stripeCheckoutAccess),
-          _buildBulletPoint(context, t.legal.stripePaymentStorage),
-          _buildBulletPoint(context, t.legal.stripeBillingAddress),
-          _buildBulletPoint(context, t.legal.stripeExpressCheckout),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.orderSubmissionRequirement,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 24),
-
-          // Order Submission
-          _buildSubSectionTitle(context, t.legal.orderSubmission),
-          Text(
-            t.legal.orderSubmissionConsequences,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 12),
-          _buildBulletPoint(context, t.legal.contractConclusion),
-          _buildBulletPoint(context, t.legal.userCollaborationObligation),
-          _buildBulletPoint(context, t.legal.orderConfirmationEmail),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.purchaseNotifications,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 24),
-
-          // Pricing
-          _buildSubSectionTitle(context, t.legal.pricing),
-          Text(
-            t.legal.pricingTransparency,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.pricingPolicy,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 24),
-
-          // Promotions and Discounts
-          _buildSubSectionTitle(context, t.legal.promotionsAndDiscounts),
-          Text(
-            t.legal.promotionsDisclaimer,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.promotionsDiscretion,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.promotionsNoRights,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.promotionsTimeLimit,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 24),
-
-          // Vouchers
-          _buildSubSectionTitle(context, t.legal.vouchers),
-          Text(
-            t.legal.vouchersPromoForm,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.vouchersViolationConsequences,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.vouchersAdditionalProvisions,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.vouchersRules,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 12),
-          _buildBulletPoint(context, t.legal.voucherValidityRule),
-          _buildBulletPoint(context, t.legal.voucherFullRedemption),
-          _buildBulletPoint(context, t.legal.voucherSingleUse),
-          _buildBulletPoint(context, t.legal.vouchersNotCumulative),
-          _buildBulletPoint(context, t.legal.voucherExpiration),
-          _buildBulletPoint(context, t.legal.voucherNoCredit),
-          _buildBulletPoint(context, t.legal.voucherNonCommercialUse),
-
-          const SizedBox(height: 24),
-
-          // Payment Methods
-          _buildSubSectionTitle(context, t.legal.paymentMethods),
-          Text(
-            t.legal.paymentMethodsInfo,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.paymentMethodsConditions,
+            t.legal.openRouterFreeService,
             style: AppTextStyles.getBodyStyle(context),
           ),
           const SizedBox(height: 16),
           LinkedText(
-            t.legal.paymentThirdPartyHandling,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.paymentFailureConsequences,
+            t.legal.openRouterCosts,
             style: AppTextStyles.getBodyStyle(context),
           ),
 
           const SizedBox(height: 24),
 
-          // Stripe Recurring Payments
+          _buildSubSectionTitle(context, t.legal.openRouterKeyTitle),
           Text(
-            t.legal.stripeRecurringPayments,
-            style: AppTextStyles.getBodyStyle(context)
-                .copyWith(fontWeight: FontWeight.w600),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.stripeCustomerPortal,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 24),
-
-          // App Store Purchases
-          _buildSubSectionTitle(context, t.legal.purchaseViaAppStore),
-          Text(
-            t.legal.appStorePurchases,
+            t.legal.openRouterKeyStorage,
             style: AppTextStyles.getBodyStyle(context),
           ),
           const SizedBox(height: 16),
           LinkedText(
-            t.legal.appStoreTermsPrecedence,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.appStoreTermsAcceptance,
+            t.legal.openRouterKeyRevocation,
             style: AppTextStyles.getBodyStyle(context),
           ),
 
           const SizedBox(height: 24),
 
-          // Ownership Reservation
-          _buildSubSectionTitle(context, t.legal.ownershipReservationTitle),
+          _buildSubSectionTitle(context, t.legal.openRouterLiabilityTitle),
           Text(
-            t.legal.ownershipReservation,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 24),
-
-          // Usage Rights Reservation
-          _buildSubSectionTitle(context, t.legal.usageRightsReservationTitle),
-          Text(
-            t.legal.usageRightsReservation,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 24),
-
-          // Contractual Withdrawal Right
-          _buildSubSectionTitle(
-            context,
-            t.legal.contractualWithdrawalRightTitle,
-          ),
-          LinkedText(
-            t.legal.contractualWithdrawalRight,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildDeliverySection(BuildContext context) {
-    final t = Translations.of(context);
-    return _buildSection(
-      context,
-      Icons.cloud_download_outlined,
-      t.legal.delivery,
-      Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          // Digital Content Delivery
-          _buildSubSectionTitle(context, t.legal.deliveryOfDigitalContent),
-          Text(
-            t.legal.digitalContentDeliveryDetails,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.deviceRequirements,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.downloadLimitations,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildContractDurationSection(BuildContext context) {
-    final t = Translations.of(context);
-    return _buildSection(
-      context,
-      Icons.access_time_outlined,
-      t.legal.contractDuration,
-      Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          // Trial Period
-          Text(
-            t.legal.trialPeriod,
-            style: AppTextStyles.getBodyStyle(context)
-                .copyWith(fontWeight: FontWeight.w600),
-          ),
-          const SizedBox(height: 12),
-          Text(
-            t.legal.trialPeriodAvailability,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.trialAutoConversion,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 20),
-
-          // Subscriptions
-          Text(
-            t.legal.subscriptions,
-            style: AppTextStyles.getBodyStyle(context)
-                .copyWith(fontWeight: FontWeight.w600),
-          ),
-          const SizedBox(height: 12),
-          Text(
-            t.legal.subscriptionContinuousProduct,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 20),
-
-          // Fixed-term Subscriptions
-          Text(
-            t.legal.fixedTermSubscriptions,
-            style: AppTextStyles.getBodyStyle(context)
-                .copyWith(fontWeight: FontWeight.w600),
-          ),
-          const SizedBox(height: 12),
-          Text(
-            t.legal.fixedTermSubscriptionText,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.fixedTermSubscriptionEnd,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 20),
-
-          // Apple Account Subscriptions
-          Text(
-            t.legal.appleAccountSubscriptionsTitle,
-            style: AppTextStyles.getH4Style(context),
-          ),
-          const SizedBox(height: 12),
-          Text(
-            t.legal.appleAccountSubscriptions,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 12),
-          _buildBulletPoint(context, t.legal.appleAccountPayment),
-          _buildBulletPoint(context, t.legal.appleAccountAutoRenewal),
-          _buildBulletPoint(context, t.legal.appleAccountRenewalCharges),
-          _buildBulletPoint(context, t.legal.appleAccountManagement),
-          _buildBulletPoint(context, t.legal.appleAccountRefunds),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.appleTermsPrecedence,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 20),
-
-          // Automatic Renewal
-          Text(
-            t.legal.automaticRenewal,
-            style: AppTextStyles.getBodyStyle(context)
-                .copyWith(fontWeight: FontWeight.w600),
-          ),
-          const SizedBox(height: 12),
-          Text(
-            t.legal.automaticRenewalPolicy,
-            style: AppTextStyles.getBodyStyle(context)
-                .copyWith(fontWeight: FontWeight.w600),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.renewalDurationMatch,
-            style: AppTextStyles.getBodyStyle(context)
-                .copyWith(fontWeight: FontWeight.w600),
-          ),
-
-          const SizedBox(height: 16),
-
-          // Termination
-          Text(
-            t.legal.cancellation,
-            style: AppTextStyles.getBodyStyle(context)
-                .copyWith(fontWeight: FontWeight.w600),
-          ),
-          const SizedBox(height: 12),
-          LinkedText(
-            t.legal.subscriptionTermination,
-            style: AppTextStyles.getBodyStyle(context)
-                .copyWith(fontWeight: FontWeight.w600),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.cancellationEffectiveTiming,
-            style: AppTextStyles.getBodyStyle(context)
-                .copyWith(fontWeight: FontWeight.w600),
-          ),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildUserRightsSection(BuildContext context) {
-    final t = Translations.of(context);
-    return _buildSection(
-      context,
-      Icons.balance_outlined,
-      t.legal.userRights,
-      Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          // Right of Withdrawal - Main section
-          _buildSubSectionTitle(context, t.legal.rightOfWithdrawal),
-          Text(
-            t.legal.withdrawalRightSummary,
-            style: AppTextStyles.getBodyStyle(context)
-                .copyWith(fontWeight: FontWeight.bold),
-          ),
-
-          const SizedBox(height: 24),
-
-          // Who has withdrawal rights
-          _buildSubSectionTitle(context, t.legal.whoHasWithdrawalRights),
-          Text(
-            t.legal.europeanConsumersWithdrawal,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.nonEuropeanUsersNoRights,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 24),
-
-          // Exercise of withdrawal right
-          _buildSubSectionTitle(context, t.legal.exerciseOfWithdrawalRight),
-          Text(
-            t.legal.withdrawalExercise,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.withdrawalFormInstructions,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.withdrawalDeadlineQuestion,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 8),
-          _buildBulletPoint(context, t.legal.digitalContentWithdrawalDeadline),
-
-          const SizedBox(height: 24),
-
-          // Effects of withdrawal
-          _buildSubSectionTitle(context, t.legal.effectsOfWithdrawal),
-          Text(
-            t.legal.withdrawalEffects,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.deliveryCostException,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            t.legal.refundTimeline,
+            t.legal.openRouterLiability,
             style: AppTextStyles.getBodyStyle(context),
           ),
         ],
@@ -1702,19 +1222,6 @@ class _TermsAndConditionsScreenState extends State<TermsAndConditionsScreen> {
 
           const SizedBox(height: 24),
 
-          // Voucher Definition
-          Text(
-            t.legal.voucherDefinitionTitle,
-            style: AppTextStyles.getH4Style(context),
-          ),
-          const SizedBox(height: 8),
-          Text(
-            t.legal.voucherDefinition,
-            style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 24),
-
           // European Definition
           Text(
             t.legal.europeanDefinitionTitle,
@@ -1724,164 +1231,6 @@ class _TermsAndConditionsScreenState extends State<TermsAndConditionsScreen> {
           Text(
             t.legal.europeanDefinition,
             style: AppTextStyles.getBodyStyle(context),
-          ),
-
-          const SizedBox(height: 24),
-
-          // Withdrawal Form
-          Text(
-            t.legal.withdrawalFormTitle,
-            style: AppTextStyles.getH4Style(context),
-          ),
-          const SizedBox(height: 16),
-          Container(
-            padding: const EdgeInsets.all(24),
-            decoration: BoxDecoration(
-              color: Theme.of(context).colorScheme.surfaceContainerHighest
-                  .withValues(alpha: 0.5),
-              border: Border.all(
-                color: Theme.of(context).colorScheme.outline
-                    .withValues(alpha: 0.3),
-                width: 1.5,
-              ),
-              borderRadius: BorderRadius.circular(12),
-              boxShadow: [
-                BoxShadow(
-                  color: Theme.of(context).colorScheme.shadow
-                      .withValues(alpha: 0.08),
-                  blurRadius: 12,
-                  offset: const Offset(0, 4),
-                ),
-              ],
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    Icon(
-                      Icons.description_outlined,
-                      color: Theme.of(context).colorScheme.primary,
-                      size: 20,
-                    ),
-                    const SizedBox(width: 8),
-                    Expanded(
-                      child: Text(
-                        t.legal.withdrawalFormHeader,
-                        style: AppTextStyles.getBodyStyle(context).copyWith(
-                          fontStyle: FontStyle.italic,
-                          fontWeight: FontWeight.w600,
-                          color: Theme.of(context).colorScheme.primary,
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 12),
-                Text(
-                  t.legal.withdrawalFormAddress,
-                  style: AppTextStyles.getBodyStyle(context).copyWith(
-                    fontStyle: FontStyle.italic,
-                    fontWeight: FontWeight.w500,
-                  ),
-                ),
-                const SizedBox(height: 20),
-                Container(
-                  padding: const EdgeInsets.all(16),
-                  decoration: BoxDecoration(
-                    color: Theme.of(context).colorScheme.primaryContainer
-                        .withValues(alpha: 0.2),
-                    borderRadius: BorderRadius.circular(8),
-                    border: Border.all(
-                      color: Theme.of(context).colorScheme.primary
-                          .withValues(alpha: 0.2),
-                    ),
-                  ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        t.legal.withdrawalFormNotification,
-                        style: AppTextStyles.getBodyStyle(context).copyWith(
-                          fontStyle: FontStyle.italic,
-                          fontWeight: FontWeight.w600,
-                          color: Theme.of(context).colorScheme.primary,
-                        ),
-                      ),
-                      const SizedBox(height: 8),
-                      Text(
-                        t.legal.withdrawalFormDescription,
-                        style: AppTextStyles.getBodyStyle(context)
-                            .copyWith(fontStyle: FontStyle.italic, height: 1.4),
-                      ),
-                    ],
-                  ),
-                ),
-                const SizedBox(height: 20),
-                Container(
-                  padding: const EdgeInsets.all(16),
-                  decoration: BoxDecoration(
-                    color: Theme.of(context).colorScheme.secondaryContainer
-                        .withValues(alpha: 0.2),
-                    borderRadius: BorderRadius.circular(8),
-                  ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      _buildBulletPoint(
-                        context,
-                        t.legal.withdrawalFormOrderDate,
-                      ),
-                      _buildBulletPoint(
-                        context,
-                        t.legal.withdrawalFormReceiveDate,
-                      ),
-                      _buildBulletPoint(
-                        context,
-                        t.legal.withdrawalFormConsumerName,
-                      ),
-                      _buildBulletPoint(
-                        context,
-                        t.legal.withdrawalFormConsumerAddress,
-                      ),
-                      _buildBulletPoint(context, t.legal.withdrawalFormDate),
-                    ],
-                  ),
-                ),
-                const SizedBox(height: 20),
-                Container(
-                  padding: const EdgeInsets.all(12),
-                  decoration: BoxDecoration(
-                    border: Border.all(
-                      color: Theme.of(context).colorScheme.outline
-                          .withValues(alpha: 0.3),
-                    ),
-                    borderRadius: BorderRadius.circular(8),
-                  ),
-                  child: Row(
-                    children: [
-                      Icon(
-                        Icons.edit_outlined,
-                        size: 18,
-                        color: Theme.of(context).colorScheme.onSurfaceVariant,
-                      ),
-                      const SizedBox(width: 8),
-                      Expanded(
-                        child: Text(
-                          t.legal.withdrawalFormSignature,
-                          style: AppTextStyles.getBodyStyle(context).copyWith(
-                            fontStyle: FontStyle.italic,
-                            color: Theme.of(context)
-                                .colorScheme
-                                .onSurfaceVariant,
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ],
-            ),
           ),
 
           const SizedBox(height: 24),
@@ -1899,14 +1248,14 @@ class _TermsAndConditionsScreenState extends State<TermsAndConditionsScreen> {
 
           const SizedBox(height: 24),
 
-          // Product Definition
+          // API Key Definition
           Text(
-            t.legal.productDefinitionTitle,
+            t.legal.apiKeyDefinitionTitle,
             style: AppTextStyles.getH4Style(context),
           ),
           const SizedBox(height: 8),
           Text(
-            t.legal.productDefinition,
+            t.legal.apiKeyDefinition,
             style: AppTextStyles.getBodyStyle(context),
           ),
 
@@ -2194,26 +1543,7 @@ class _TermsAndConditionsScreenState extends State<TermsAndConditionsScreen> {
               style: AppTextStyles.getCaptionStyle(context),
               textAlign: TextAlign.center,
             ),
-            Text(
-              t.legal.ownerAddress,
-              style: AppTextStyles.getCaptionStyle(context),
-              textAlign: TextAlign.center,
-            ),
             const SizedBox(height: 4),
-            Wrap(
-              alignment: WrapAlignment.center,
-              children: [
-                Text(
-                  "${t.legal.ownerPhone} ",
-                  style: AppTextStyles.getCaptionStyle(context)
-                      .copyWith(fontWeight: FontWeight.bold),
-                ),
-                Text(
-                  _ownerPhone,
-                  style: AppTextStyles.getCaptionStyle(context),
-                ),
-              ],
-            ),
             Wrap(
               alignment: WrapAlignment.center,
               children: [

@@ -71,15 +71,6 @@
         "revision" : "f4a19a3c313dc2616c70bb49d29a799fb16be837",
         "version" : "2.4.1"
       }
-    },
-    {
-      "identity" : "stripe-ios-spm",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/stripe/stripe-ios-spm",
-      "state" : {
-        "revision" : "938bad5c435cba09690e6a097c3d7354f89eebf3",
-        "version" : "26.13.0"
-      }
     }
   ],
   "version" : 2

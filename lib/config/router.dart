@@ -19,8 +19,6 @@ import '../screens/codex/domification/understanding_placido/codex_semidiurnal_ar
 import '../screens/codex/domification/understanding_placido/codex_understanding_placido_screen.dart';
 import '../screens/codex/domification/understanding_placido/codex_placido_introduction_screen.dart';
 import '../screens/saved_charts_screen.dart';
-import '../screens/subscription_plans_screen.dart';
-import '../screens/subscription_success_screen.dart';
 import '../screens/settings_screen.dart';
 import '../screens/profile_screen.dart';
 import '../screens/auth/login_screen.dart';
@@ -62,8 +60,8 @@ class AppRouter {
   static const String predictions = '/predictions';
   static const String codex = '/codex';
   static const String savedCharts = '/saved-charts';
-  static const String subscriptionPlans = '/subscription-plans';
   static const String settings = '/settings';
+  static const String openRouterSettings = '/settings?section=openrouter';
   static const String profile = '/profile';
   static const String login = '/login';
   static const String register = '/register';
@@ -72,6 +70,9 @@ class AppRouter {
   static const String termsAndConditions = '/terms-and-conditions';
   static const String aboutFaq = '/about-faq';
   static const String releaseNotes = '/release-notes';
+
+  static String openRouterRequiredRoute(String? errorKey) =>
+      errorKey == 'openrouter.sign_in_required' ? login : openRouterSettings;
 
   static GoRouter createRouter(AuthProvider authProvider) {
     _appRouter = GoRouter(
@@ -268,19 +269,6 @@ class AppRouter {
           name: 'saved-charts',
           builder: (context, state) =>
               const AuthGuard(child: SavedChartsScreen()),
-        ),
-        GoRoute(
-          path: '/subscription-plans',
-          name: 'subscription-plans',
-          builder: (context, state) => const SubscriptionPlansScreen(),
-        ),
-        GoRoute(
-          path: '/subscription-success',
-          name: 'subscription-success',
-          builder: (context, state) {
-            final tier = state.uri.queryParameters['tier'] ?? 'premium';
-            return SubscriptionSuccessScreen(isPremium: tier == 'premium');
-          },
         ),
         GoRoute(
           path: '/settings',
@@ -494,13 +482,6 @@ class AppRouter {
               return const HomeScreen();
             }
             return UnsubscribeScreen(token: token);
-          },
-        ),
-        GoRoute(
-          path: '/customer-portal-return',
-          name: 'customer-portal-return',
-          redirect: (context, state) {
-            return '/settings';
           },
         ),
         GoRoute(

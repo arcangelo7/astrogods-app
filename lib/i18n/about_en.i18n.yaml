@@ -44,9 +44,10 @@ faq6Question: Why Egyptian Astrology?
 faq7Answer: 'No. Astrological elements have multiple symbolic meanings, and interpreting them within a specific energetic constitution requires an exchange between souls, hearts, and sensibilities. Moreover, the birth chart reveals a person''s potentials, but not how much these have been developed or transcended: two individuals with identical charts can live in radically different ways. Only an astrologer, by knowing the person, can calibrate the interpretation.'
 faq7Question: Does this app replace consultation with an astrologer?
 faqNotSeriousSectionTitle: Not serious stuff
-faqRefundAnswerAfter: ' and we''ll refund you. We''ll ask what went wrong because we want to improve, but you don''t have to answer.'
-faqRefundAnswerBefore: 'Yes. Email '
-faqRefundQuestion: I didn't like the service, can I get a refund?
+faqOpenRouterCostAnswer: 'OpenRouter works on a pay-per-use basis: you add credit to your account and each reading uses a small part of it. The cost depends on the model you choose and on the length of the reading; OpenRouter lists the rates of every model on its site. You can also set a spending limit on the key. AstroGods keeps none of it.'
+faqOpenRouterCostQuestion: How much does a reading cost?
+faqOpenRouterWhyAnswer: AstroGods is free and sells nothing. To assemble the interpretations into a reading it uses a language model, and every request to a model has a cost. When you connect your OpenRouter account, you pay that cost directly to OpenRouter and choose the model you prefer. Your key stays encrypted on our servers and you can disconnect it whenever you want.
+faqOpenRouterWhyQuestion: Why do I need an OpenRouter account?
 faqSectionTitle: Frequently asked questions
 faqSeriousSectionTitle: Serious stuff
 missionSectionTitle: Our mission

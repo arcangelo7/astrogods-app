@@ -148,7 +148,7 @@ class SynastryService {
         isComplete: true,
         error: apiException.message,
         errorKey: apiException.errorKey,
-        isSubscriptionRequired: apiException.isSubscriptionError,
+        isOpenRouterRequired: apiException.isOpenRouterRequired,
       );
     }
   }

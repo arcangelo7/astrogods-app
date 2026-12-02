@@ -129,16 +129,11 @@ class _RelationshipsScreenState extends State<RelationshipsScreen> {
         _isCreating = false;
       });
       if (e is ApiException) {
-        if (e.isSubscriptionError) {
-          SnackbarUtils.showInfo(context, e.message);
-          context.go('/subscription-plans');
-        } else {
-          SessionUtils.handleApiException(
-            context,
-            e,
-            (message) => SnackbarUtils.showError(context, message),
-          );
-        }
+        SessionUtils.handleApiException(
+          context,
+          e,
+          (message) => SnackbarUtils.showError(context, message),
+        );
       }
     }
   }

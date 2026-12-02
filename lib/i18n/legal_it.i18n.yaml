@@ -13,20 +13,8 @@ agreementDefinition: Qualsiasi rapporto legalmente vincolante o contrattuale tra
 agreementDefinitionTitle: Accordo
 amicableDisputeComposition: Composizione amichevole delle controversie
 amicableDisputeResolution: Gli Utenti possono segnalare eventuali controversie al Titolare, che cercherà di risolvere in via amichevole.
-anthropicApiDescription: L'API di Anthropic dà accesso a Claude, il modello linguistico di Anthropic PBC che AstroGods usa per scrivere il testo delle letture.
-anthropicApiName: API di Anthropic
-appStoreDescription: L'App Store è il servizio di Apple per l'acquisto di app e abbonamenti. Per gli abbonamenti acquistati su iPhone, iPad e Mac, Apple gestisce il pagamento e comunica ad AstroGods solo i dati dell'abbonamento acquistato, come il prodotto, le date e l'identificativo della transazione.
-appStorePurchases: AstroGods o determinati Prodotti in vendita su AstroGods devono essere acquistati tramite un app store terzo. Per poter effettuare tali acquisti gli Utenti sono pregati di seguire le istruzioni nel relativo app store (ad esempio "Apple App Store" o "Google Play"). Tali informazioni possono variare a seconda dello specifico dispositivo utilizzato.
-appStoreTermsAcceptance: Pertanto, gli Utenti che effettuano acquisti attraverso tali negozi online di terzi sono pregati di leggere attentamente ed accettare i relativi termini e condizioni di vendita.
-appStoreTermsPrecedence: Salvo ove diversamente specificato, gli acquisti effettuati tramite negozi online di terze parti sono soggetti anche ai termini e condizioni di tali terzi, come i [termini dell'App Store](https://www.apple.com/legal/internet-services/itunes/) e i [termini di Google Play](https://play.google.com/about/play-terms/). Tali termini e condizioni prevalgono in ogni caso di incongruenza o conflitto rispetto ai presenti Termini.
-appleAccountAutoRenewal: gli abbonamenti si rinnovano automaticamente per la stessa durata a meno che l'Utente non comunichi disdetta almeno 24 ore prima della scadenza del periodo di abbonamento corrente;
-appleAccountManagement: gli abbonamenti possono essere gestiti o disdetti direttamente tramite le [impostazioni dell'account Apple App Store](https://apps.apple.com/account/subscriptions) dell'Utente.
-appleAccountPayment: qualsiasi pagamento dovuto sarà addebitato all'account Apple;
-appleAccountRefunds: i rimborsi degli acquisti effettuati tramite l'App Store sono gestiti da Apple e vanno richiesti ad Apple secondo la [sua procedura](https://reportaproblem.apple.com).
-appleAccountRenewalCharges: tutti i compensi o pagamenti dovuti per il rinnovo saranno addebitati entro 24 ore prima della scadenza del periodo corrente;
-appleAccountSubscriptions: 'Gli Utenti possono concludere l''abbonamento ad un Prodotto utilizzando l''Apple Account associato al loro account Apple App Store tramite la relativa procedura su AstroGods. Nel fare ciò, gli Utenti riconoscono ed accettano che:'
-appleAccountSubscriptionsTitle: Abbonamenti gestiti tramite Apple Account
-appleTermsPrecedence: Quanto sopra prevale su qualsiasi disposizione contrastante o divergente dei Termini.
+apiKeyDefinition: Il codice segreto che OpenRouter rilascia quando l'Utente collega il proprio account ad AstroGods. Consente ad AstroGods di inviare richieste a OpenRouter per conto dell'Utente, con addebito sull'account OpenRouter dell'Utente.
+apiKeyDefinitionTitle: Chiave API
 applicableLaw: Legge applicabile
 assignmentTermsApplication: Si applicano le disposizioni relative alla modifica di questi Termini.
 astroGodsDefinition: La struttura che consente la fornitura del Servizio.
@@ -48,24 +36,23 @@ authenticationDescription: |-
   Registrando o autenticando, gli Utenti consentono a AstroGods di identificarli e dar loro accesso a servizi dedicati.
   A seconda di quanto indicato di seguito, i servizi di terze parti potrebbero fornire una registrazione e autenticazione semplificata.
 authenticationTitle: Registrazione ed autenticazione
-automaticRenewal: Rinnovo automatico
-automaticRenewalPolicy: 'Gli abbonamenti si rinnovano automaticamente alla scadenza, con addebito sul mezzo di pagamento usato per l''acquisto: per gli acquisti tramite Stripe il mezzo scelto al checkout, per quelli tramite l''App Store l''account Apple.'
 backendApi: Backend API
-backendApiDescription: Per scrivere le letture, AstroGods sostituisce i nomi delle persone nei temi con un segnaposto. I servizi seguenti ricevono solo le posizioni planetarie calcolate dai dati di nascita, la lingua della lettura e il genere grammaticale da usare nel testo, se l'Utente lo ha indicato. Indicare il genere è facoltativo; se manca, la lettura usa un linguaggio neutro, senza accordi di genere. Non ricevono nomi, date o luoghi di nascita, né dati che identifichino l'Utente o le persone nei temi. AstroGods rimette i nomi veri nel testo sui propri server.
+backendApiDescription: |-
+  Per scrivere una lettura, AstroGods invia una richiesta tramite l'account OpenRouter collegato dall'Utente e OpenRouter la inoltra al fornitore dell'LLM scelto. Prima dell'invio, AstroGods sostituisce i nomi delle persone nei temi con un segnaposto. La richiesta contiene solo le posizioni planetarie calcolate dai dati di nascita, la lingua della lettura e il genere grammaticale da usare nel testo, se l'Utente lo ha indicato. Indicare il genere è facoltativo; se manca, la lettura usa un linguaggio neutro, senza accordi di genere. OpenRouter e i fornitori degli LLM non ricevono nomi, date o luoghi di nascita, né dati che identifichino l'Utente o le persone nei temi. AstroGods rimette i nomi veri nel testo sui propri server.
+
+  Quando l'Utente collega il proprio account OpenRouter ad AstroGods, OpenRouter rilascia una chiave API con cui AstroGods può scrivere le letture a spese dell'Utente. AstroGods conserva questa chiave sui propri server, cifrata, insieme all'LLM scelto dall'Utente. La chiave non arriva mai all'app e serve solo alle letture e alle newsletter dell'Utente. AstroGods conserva entrambi finché l'Utente non scollega OpenRouter o non elimina il proprio account; l'Utente può inoltre revocare la chiave dal proprio account OpenRouter in qualsiasi momento.
 backendApiTitle: Backend API
-billingAddress: Indirizzo di fatturazione
 bindingManner: in maniera vincolante. Le espressioni con l'iniziale maiuscola sono definite nella relativa sezione di questo documento.
 botRegistrationProhibited: L'apertura di account tramite bot o altri mezzi automatizzati non è ammessa.
 browserSettingsContent: La maggior parte dei browser web consente di controllare i cookie attraverso le preferenze delle impostazioni. Puoi impostare il tuo browser per rifiutare i cookie o eliminare determinati cookie. In generale, puoi anche gestire tecnologie simili allo stesso modo.
 browserSettingsTitle: Impostazioni del browser
-cancellation: Risoluzione
-cancellationEffectiveTiming: Qualora la comunicazione della disdetta pervenga al Titolare prima della data di rinnovo dell'abbonamento, la risoluzione avrà effetto allo scadere del periodo in corso.
+chosenModel: LLM scelto
 commonProvisions: Disposizioni comuni
 commonProvisionsSection: Disposizioni comuni
 communicatedDataDuringService: Dati comunicati durante l'utilizzo del servizio
 communicationRequirement: Tutte le comunicazioni inerenti all'uso di AstroGods devono essere inviate ai [recapiti indicati in questo documento](mailto:contact@astrogods.it).
 competentJurisdiction: Foro competente
-complaintProcedure: L'Utente può indirizzare un reclamo all'[indirizzo e-mail del Titolare](mailto:contact@astrogods.it) indicato in questo documento, includendo una breve descrizione e, se del caso, i dettagli dell'ordine, acquisto o account interessato.
+complaintProcedure: L'Utente può indirizzare un reclamo all'[indirizzo e-mail del Titolare](mailto:contact@astrogods.it) indicato in questo documento, includendo una breve descrizione e, se del caso, i dettagli dell'account interessato.
 complianceContent: La nostra cookie policy è conforme agli standard di protezione dei dati dell'UE. Non utilizziamo strumenti di tracciamento per statistiche o pubblicità e non condividiamo i tuoi dati con inserzionisti. Per sapere come trattiamo i tuoi dati personali, consulta la [Privacy Policy](/privacy-policy).
 complianceSection: Conformità
 consequencesOfBlockingContent: Se scegli di bloccare o eliminare i cookie, alcune funzionalità del nostro sito web potrebbero non funzionare correttamente.
@@ -79,15 +66,10 @@ contactUs: Contattaci
 contactUsSection: Contattaci
 contacts: Contatti
 contractAssignment: Cessione del contratto
-contractConclusion: L'invio dell'ordine da parte dell'utente determina la conclusione del contratto e fa sorgere in capo all'Utente l'obbligo di pagare prezzo, tasse ed eventuali ulteriori oneri e spese, così come specificato nella pagina dell'ordine.
-contractDuration: Durata del contratto
-contractDurationSection: Durata del contratto
 contractTransferRight: Il Titolare si riserva il diritto di trasferire, cedere, disporre di, novare o appaltare singoli o tutti i diritti e le obbligazioni secondo questi Termini, avendo riguardo per gli interessi legittimi degli Utenti.
-contractualWithdrawalRight: Il Titolare concede agli Utenti il diritto contrattuale di recedere dal contratto d'acquisto secondo i termini e le condizioni esplicitati nella [relativa sezione di AstroGods](/subscription-plans) entro 30 giorni dalla conclusione del contratto. Per gli acquisti effettuati tramite l'App Store si applica la [procedura di rimborso di Apple](https://reportaproblem.apple.com).
-contractualWithdrawalRightTitle: Diritto contrattuale di recesso
 cookiePolicy: Cookie Policy
 cookiePolicyContent: AstroGods usa solo i cookie e la memoria del browser necessari al funzionamento e nessuno strumento di tracciamento per statistiche o pubblicità. Per saperne di più, consulta la [Cookie Policy](/cookie-policy).
-cookiePolicyLastModified: 'Ultima modifica: 19 ottobre 2026'
+cookiePolicyLastModified: 'Ultima modifica: 1 dicembre 2026'
 cookiePolicyPageTitle: Cookie Policy
 cookiePolicySection: Cookie Policy
 cookiePolicyTitle: Cookie Policy
@@ -97,7 +79,7 @@ cookiesAndTrackingSection: Cookie
 cookiesAndTrackingTitle: Cookie
 dataControllerEmail: contact@astrogods.it
 dataControllerEmailLabel: 'Indirizzo email del Titolare: '
-dataControllerName: Arcangelo Massari, Via Ugo La Malfa 7, 40064 Ozzano dell'Emilia (BO), Italia
+dataControllerName: Arcangelo Massari
 dataControllerSection: Titolare del Trattamento dei Dati
 dataTypesDetailedContent: |-
   Dettagli completi su ciascuna tipologia di Dati Personali raccolti sono forniti nelle sezioni dedicate di questa privacy policy o mediante specifici testi informativi visualizzati prima della raccolta dei Dati stessi.
@@ -115,7 +97,7 @@ dataTypesIntro: 'Fra i Dati Personali raccolti da AstroGods, in modo autonomo o 
 dataTypesSection: Tipologie di Dati raccolti
 dataWeCollectAutomatically: Dati che raccogliamo automaticamente
 dataWeCollectAutomaticallyDesc: Raccogliamo automaticamente i tuoi dati, ad esempio quando visiti AstroGods.
-dataYouProvide: Dati che ci fornisce
+dataYouProvide: Dati che ci fornisci
 dataYouProvideDesc: Raccogliamo i dati che ci fornisci, ad esempio quando crei un account su AstroGods.
 definitions: Definizioni e riferimenti legali
 definitionsContent: |-
@@ -163,25 +145,16 @@ definitionsContent: |-
 
   Questa informativa privacy riguarda esclusivamente AstroGods, se non diversamente indicato in questo documento.
 definitionsSection: Definizioni e riferimenti legali
-delivery: Consegna
-deliveryCostException: Tuttavia, il maggior costo derivante dalla scelta di un particolare metodo di consegna diverso dalla consegna standard più economica offerta dal Titolare, resterà a carico dell'Utente.
-deliveryOfDigitalContent: Consegna di contenuti digitali
-deliverySection: Consegna
 deviceIdentifiers: Identificatori del dispositivo
 deviceInformation: Informazioni sul dispositivo
-deviceRequirements: Gli Utenti riconoscono ed accettano che, per scaricare e/o utilizzare il Prodotto, il dispositivo o i dispositivi prescelti ed il rispettivo software (compresi i sistemi operativi) debbano essere legali, d'uso comune, aggiornati e in linea con gli attuali standard di mercato.
 differentiatedLicensing: Licenze differenziate per contenuti
 differentiatedLicensingSection: Licenze differenziate
 differentiatedLicensingText: 'I contenuti di AstroGods sono soggetti a tre regimi di licenza distinti:'
-digitalContentDeliveryDetails: Salvo ove diversamente specificato, i contenuti astrologici acquistati su AstroGods consistono in interpretazioni e analisi testuali (incluse analisi del tema natale, previsioni e rapporti di compatibilità) consegnati digitalmente attraverso l'interfaccia dell'applicazione online. AstroGods funziona principalmente come servizio online accessibile tramite browser web e applicazioni mobili.
-digitalContentWithdrawalDeadline: In caso di contratti d'acquisto di contenuti digitali non forniti su supporto materiale il termine di recesso scade dopo 14 giorni dal giorno di conclusione del contratto, a meno che l'Utente abbia rinunciato al diritto di recesso.
 directRegistration: Registrazione diretta
 directRegistrationDescription: L'Utente si registra compilando il modulo di registrazione e fornendo direttamente a AstroGods i propri Dati Personali.
 disputeResolution: Risoluzione delle controversie
 disputeResolutionSection: Risoluzione delle controversie
 doNotHesitateContact: In tal caso, non esitare a contattarci.
-downloadLimitations: Gli Utenti riconoscono ed accettano che la possibilità di scaricare il Prodotto acquistato potrebbe essere limitata nel tempo e nello spazio.
-effectsOfWithdrawal: Effetti del recesso
 emailSendingDescription: AstroGods invia le email del servizio, come il recupero della password e la conferma del cambio di indirizzo, e, se l'Utente si iscrive, le newsletter con l'oroscopo giornaliero e mensile. Le email partono da un server di posta di AstroGods ospitato da IONOS SE.
 emailSendingTitle: Invio di email
 euExtendedContent: |-
@@ -244,19 +217,14 @@ euInfoSection: Ulteriori informazioni UE
 euInfoTitle: Ulteriori informazioni per gli utenti dell'Unione Europea
 europeanConsumerException: Quanto precede non si applica a Utenti che agiscono come Consumatori Europei o Consumatori situati nel Regno Unito, Svizzera, Norvegia o Islanda.
 europeanConsumerExceptionTitle: Eccezione per Consumatori in Europa
-europeanConsumersWithdrawal: Ove non ricorra una delle eccezioni sotto elencate, gli Utenti che agiscono come Consumatori Europei godono per legge del diritto di recedere dai contratti conclusi online (contratti a distanza) entro il periodo di tempo specificato più avanti per qualsiasi motivo e senza bisogno di giustificazione.
 europeanDefinition: Si applica quando l'Utente, a prescindere dalla nazionalità, si trova nell'Unione Europea.
 europeanDefinitionTitle: Europeo (o Europa)
 europeanSeverability: Qualora una disposizione di questi Termini dovesse essere o divenire nulla, invalida o inefficace, le parti si adopereranno per individuare in via amichevole una disposizione valida ed efficace sostitutiva di quella nulla, invalida o inefficace. In caso di mancato accordo nei termini predetti, se permesso o previsto dalla legge applicabile, la disposizione nulla, invalida o inefficace sarà sostituita dalla disciplina legale applicabile.
 europeanUnion: Unione europea
 europeanUsersTitle: Utenti europei
-exclusiveJurisdiction: La competenza esclusiva a conoscere qualsiasi controversia derivante da o in collegamento con i Termini spetta al giudice del luogo in cui il Titolare è stabilito, così come indicato nella relativa sezione di questo documento.
-exerciseOfWithdrawalRight: Esercizio del diritto di recesso
+exclusiveJurisdiction: La competenza esclusiva a conoscere qualsiasi controversia derivante da o in collegamento con i Termini spetta al giudice italiano competente per il luogo in cui il Titolare è stabilito.
 externalResources: Accesso a risorse esterne
 externalResourcesDisclaimer: Tramite AstroGods gli Utenti potrebbero avere accesso a risorse fornite da terzi. Gli Utenti riconoscono ed accettano che il Titolare non ha alcun controllo su tali risorse.
-fixedTermSubscriptionEnd: Una volta terminata la durata dell'abbonamento, il Prodotto non sarà più accessibile.
-fixedTermSubscriptionText: Gli abbonamenti a pagamento a tempo determinato decorrono dal giorno in cui il Titolare riceve il pagamento e restano attivi per la durata di abbonamento scelta dall'Utente.
-fixedTermSubscriptions: Abbonamenti a tempo determinato
 forceMAjeureExclusion: danni o perdite derivanti da interruzioni o malfunzionamenti di AstroGods dovuti a cause di forza maggiore o eventi imprevisti ed imprevedibili e, in ogni caso, indipendenti dalla volontà e fuori dal controllo del Titolare, quali, a mero titolo esemplificativo, guasti o interruzioni delle linee telefoniche o elettriche, della connessione Internet e/o di altri mezzi di trasmissione, inaccessibilità di siti web, scioperi, calamità naturali, virus e attacchi informatici, interruzioni di fornitura dei prodotti, servizi o applicazioni di terzi;
 forceMAjeureUnavailability: Inoltre, il Servizio potrebbe non essere disponibile per cause che si sottraggono al ragionevole controllo del Titolare, quali cause di forza maggiore (p. es. malfunzionamenti infrastrutturali, blackout etc.).
 genderOptional: Genere (facoltativo)
@@ -265,7 +233,7 @@ generalSeverability: Qualora alcuna delle disposizioni di questi Termini dovesse
 germany: Germania
 googleMapsDescription: Google Maps Platform è un servizio di mappe e ricerca dei luoghi fornito da Google Ireland Limited.
 googleOAuthDescription: Google OAuth è un servizio di autenticazione fornito da Google Inc.
-governingLaw: I Termini sono disciplinati dalla legge del luogo in cui è stabilito il Titolare, così come indicato nella relativa sezione di questo documento a prescindere dalle norme di conflitto.
+governingLaw: I Termini sono disciplinati dalla legge italiana, a prescindere dalle norme di conflitto.
 hetznerDescription: Hetzner è un servizio di hosting fornito da Hetzner Online GmbH.
 hostingAndBackend: Hosting ed infrastruttura backend
 hostingBackendDescription: |-
@@ -284,8 +252,8 @@ ipAddress: Indirizzo IP
 ireland: Irlanda
 italy: Italia
 judicialRightsPreservation: Per quanto resti impregiudicato il diritto degli Utenti di promuovere un'azione in giudizio, in caso di controversie inerenti all'uso di AstroGods o al Servizio, gli Utenti sono pregati di contattare il Titolare ai [recapiti indicati in questo documento](mailto:contact@astrogods.it).
-lastModified: 'Ultima modifica: 11 novembre 2026'
-lastModifiedTerms: 'Ultima modifica: 11 novembre 2026'
+lastModified: 'Ultima modifica: 2 dicembre 2026'
+lastModifiedTerms: 'Ultima modifica: 2 dicembre 2026'
 legalRelationship: qualsiasi altro Accordo o rapporto giuridico con il Titolare
 liabilityAndIndemnification: Limitazione di responsabilità e manleva
 liabilityExceptions: Quanto precede non limita la responsabilità del Titolare per morte, danno alla persona o all'integrità fisica o mentale, danni derivanti dalla violazione di obblighi contrattuali essenziali, quali gli obblighi strettamente necessari al raggiungimento della causa del contratto, e/o ai danni provocati con dolo o colpa grave, a condizione che l'utilizzo di AstroGods da parte dell'Utente sia stato idoneo e corretto.
@@ -299,59 +267,39 @@ nationalLawPrevails: Se la legge del paese in cui si trova l'Utente prevede un l
 nationalLawPrevalence: Prevalenza della legge nazionale
 necessaryCookiesDescription: Questi cookie sono essenziali per il corretto funzionamento del sito web. Abilitano funzionalità di base come sicurezza, gestione della rete e accessibilità.
 necessaryCookiesTitle: Cookie necessari
-noCompensationForSuspension: La sospensione o cancellazione dell'account non da all'Utente alcun diritto di risarcimento, rimborso o indennizzo.
+noCompensationForSuspension: La sospensione o cancellazione dell'account non dà all'Utente alcun diritto di risarcimento, rimborso o indennizzo.
 noImplicitWaiver: Il mancato esercizio di diritti di legge o pretese derivanti da questi Termini da parte del Titolare non costituisce rinuncia agli stessi. Nessuna rinuncia può essere considerata definitiva in relazione ad uno specifico diritto o a qualsiasi altro diritto.
 noResponsibilityIntro: 'In particolare, nei limiti sopra riportati, il Titolare non si assume alcuna responsabilità per quanto riguarda:'
 noWaiverImplied: Nessuna rinuncia implicita
 nonDirectLossExclusion: eventuali perdite che non siano conseguenza diretta di una violazione dei Termini da parte del Titolare;
-nonEuropeanUsersNoRights: Gli Utenti che non soddisfano tali requisiti non godono dei diritti descritti in questa sezione. Il Consumatore sarà responsabile nei confronti del Venditore solo per la diminuzione del valore dei beni risultante da una manipolazione dei beni diversa da quella necessaria per stabilire la natura, le caratteristiche e il funzionamento dei beni.
 notOnProhibitedList: L'Utente non è inserito in alcuna lista di contraenti non ammessi da parte del governo degli Stati Uniti d'America
 notUnderEmbargo: L'Utente non è situato in un paese soggetto ad embargo governativo da parte degli Stati Uniti d'America o in un paese inserito nella lista degli stati che sponsorizzano il terrorismo
 offensesToOwnerOrThird: offese al Titolare o a un terzo.
 oneAccountPerUser: Salvo ove diversamente specificato, ciascun Utente può creare un solo account.
-openRouterDescription: OpenRouter è un servizio di OpenRouter, Inc. che inoltra le richieste di AstroGods all'API di Anthropic.
-orderConfirmation: Una volta inoltrato l'ordine, agli Utenti sarà inviata una conferma di ricezione dell'ordine.
-orderConfirmationEmail: Una volta inoltrato l'ordine, agli Utenti sarà inviata una conferma di ricezione dell'ordine.
-orderSubmission: Invio dell'ordine
-orderSubmissionConsequences: 'L''invio dell''ordine comporta quanto segue:'
-orderSubmissionRequirement: Per inoltrare l'ordine, gli Utenti sono tenuti ad accettare i presenti Termini e ad utilizzare il rispettivo pulsante o meccanismo su AstroGods, in tal modo, impegnandosi a pagare il prezzo concordato.
-ownerAddress: Via Ugo La Malfa 7, 40064 Ozzano dell'Emilia (BO), Italia
+openRouterApiKey: Chiave API di OpenRouter (cifrata)
+openRouterCosts: OpenRouter, Inc. addebita ogni lettura sull'account OpenRouter dell'Utente, al costo dell'LLM scelto. Questi costi, il credito dell'account e l'uso di OpenRouter sono regolati dai [termini di OpenRouter](https://openrouter.ai/terms), che vincolano solo l'Utente e OpenRouter. Il Titolare non riceve alcuna parte di questi costi.
+openRouterDescription: OpenRouter è un servizio di OpenRouter, Inc. presso cui l'Utente ha un proprio account, collegato ad AstroGods. Inoltra ogni richiesta al fornitore dell'LLM scelto dall'Utente, come Anthropic, OpenAI o Google, e ne addebita il costo sull'account OpenRouter dell'Utente.
+openRouterFreeService: 'AstroGods è gratuito. Senza account si può calcolare un tema natale e vederne il grafico. Le letture scritte, di qualsiasi tipo, richiedono invece un account AstroGods collegato al proprio account OpenRouter tramite il pulsante "Collega OpenRouter". L''Utente sceglie poi l''LLM tra quelli disponibili su OpenRouter.'
+openRouterKeyRevocation: 'L''Utente può revocare la chiave in qualsiasi momento: scollegando OpenRouter dalle [Impostazioni](/settings) la chiave viene cancellata da AstroGods, mentre dal proprio account su [openrouter.ai](https://openrouter.ai) l''Utente può revocarla direttamente. Anche l''eliminazione dell''account AstroGods cancella la chiave.'
+openRouterKeyStorage: Quando l'Utente collega il proprio account OpenRouter ad AstroGods, OpenRouter rilascia una chiave API con cui AstroGods può scrivere le letture a spese dell'Utente. AstroGods conserva questa chiave cifrata sui propri server e non la rimanda mai all'app. AstroGods usa la chiave solo per le letture dell'Utente e, se l'Utente vi si iscrive, per le newsletter con l'oroscopo giornaliero e mensile.
+openRouterKeyTitle: Chiave API
+openRouterLiability: OpenRouter e i fornitori degli LLM sono terzi che sfuggono al controllo del Titolare. Il Titolare non risponde degli addebiti che OpenRouter applica all'Utente, dei suoi termini né di interruzioni, ritardi ed errori di OpenRouter o dell'LLM scelto. Se OpenRouter rifiuta una richiesta, per esempio perché il credito dell'account è esaurito, la lettura non viene generata.
+openRouterLiabilityTitle: Responsabilità per OpenRouter
+openRouterSection: Account OpenRouter
+openRouterServiceTitle: Un servizio gratuito
+openRouterTitle: Uso di AstroGods con un account OpenRouter
 ownerDefinition: Indica la persona fisica o giuridica che fornisce AstroGods e/o offre il Servizio agli Utenti.
 ownerDefinitionTitle: Titolare (o Noi)
 ownerEmail: 'Indirizzo email del Titolare:'
 ownerName: Arcangelo Massari
-ownerPhone: 'Numero di telefono del Titolare:'
 ownerProtectiveRights: 'Pertanto, il Titolare si riserva il diritto di adottare ogni misura idonea a proteggere i propri interessi legittimi, ed in particolare di negare all''Utente l''accesso a AstroGods o al Servizio, risolvere contratti, denunciare ogni attività censurabile svolta tramite AstroGods o il Servizio alle autorità competenti – p. es. l''autorità giudiziaria o amministrativa – ogniqualvolta l''Utente ponga in essere o vi sia il sospetto che ponga in essere:'
-ownershipReservation: Fino alla ricezione del pagamento del prezzo integrale di acquisto da parte del Titolare, l'Utente non acquista la proprietà dei Prodotti ordinati.
-ownershipReservationTitle: Riserva di proprietà
-paidProducts: Prodotti a pagamento
-paidSubscriptionSuspension: La chiusura dell'account Utente sarà tuttavia sospesa fino alla scadenza di eventuali servizi a pagamento in abbonamento acquistati dall'Utente.
 passwordSecurity: È responsabilità degli Utenti conservare le proprie credenziali d'accesso in modo sicuro e preservarne la confidenzialità. A tal fine, gli Utenti devono scegliere una password che corrisponda al più alto livello di sicurezza disponibile su AstroGods.
-paymentFailed: Pagamento Fallito
-paymentFailedDescription: Il pagamento del tuo abbonamento non è stato elaborato. Aggiorna il metodo di pagamento per continuare a utilizzare i nostri servizi.
-paymentFailureConsequences: Nel caso in cui il pagamento effettuato con uno dei mezzi disponibili fallisca o venga rifiutato dal fornitore di servizi di pagamento, il Titolare non è obbligato a eseguire l'ordine. Nel caso in cui il pagamento non vada a buon fine, il Titolare si riserva il diritto di richiedere all'Utente il rimborso di qualsiasi spesa o danno correlato.
-paymentInformation: Informazioni di pagamento
-paymentManagement: Gestione dei pagamenti
-paymentManagementDescription: |-
-  Se non diversamente specificato, AstroGods elabora tutti i pagamenti con carta di credito, bonifico bancario o altri mezzi tramite fornitori esterni di servizi di pagamento. In generale, e salvo diversa indicazione, gli Utenti sono pregati di fornire i dettagli di pagamento e le informazioni personali direttamente a tali fornitori di servizi di pagamento.
-  AstroGods non è coinvolta nella raccolta e nell'elaborazione di tali informazioni: riceverà invece solo una notifica da parte del fornitore di servizi di pagamento in questione circa l'avvenuto pagamento.
-paymentManagementTitle: Gestione dei pagamenti
-paymentMethods: Mezzi di pagamento
-paymentMethodsConditions: Stripe Technology Europe Ltd gestisce i pagamenti effettuati tramite Stripe, mentre Apple gestisce quelli effettuati tramite l'App Store. AstroGods non memorizza né ha accesso ai dettagli delle tue carte di pagamento.
-paymentMethodsInfo: Sul sito web e nelle app per Android, Windows e Linux, AstroGods elabora i pagamenti tramite Stripe, un processore di pagamenti certificato conforme PCI DSS. I metodi di pagamento accettati includono le principali carte di credito e debito (Visa, Mastercard, American Express), portafogli digitali (Apple Pay, Google Pay) e altri metodi disponibili tramite Stripe nella tua regione. Nelle app per iPhone, iPad e Mac gli abbonamenti si acquistano tramite l'App Store di Apple, come descritto nella sezione sugli abbonamenti gestiti tramite Apple Account.
-paymentObligationRemains: La sospensione o cancellazione di un account per cause addebitabili all'Utente non esonera l'Utente dal pagamento dei compensi o prezzi eventualmente applicabili.
-paymentProcessingError: Si è verificato un errore nel processo di pagamento
-paymentThirdPartyHandling: Tutti i pagamenti vengono gestiti autonomamente da servizi terzi. Pertanto, AstroGods non raccoglie dati relativi al pagamento – quali numeri di carta di credito – ma riceve una notifica una volta che il pagamento è andato a buon fine. Per ricevere ulteriori informazioni sul trattamento dei dati personali e sui relativi diritti, l'Utente può fare riferimento alla [privacy policy di AstroGods](/privacy-policy).
 permittedUse: Uso ammesso
 permittedUseText: AstroGods ed il Servizio possono essere utilizzati solo per gli scopi per i quali sono offerti, secondo questi Termini ed ai sensi della legge applicabile.
-phoneNumber: Numero di telefono
 placeSearchDescription: Quando l'Utente cerca un luogo di nascita, i server di AstroGods inviano il testo digitato a Google Maps Platform per suggerire i luoghi e ricavarne le coordinate. Google riceve la richiesta dai server di AstroGods, quindi non riceve l'indirizzo IP dell'Utente né i dati del suo account.
 placeSearchTitle: Ricerca dei luoghi
 planetaryPositions: Posizioni planetarie
 previousVersionValidity: La versione precedente continua a disciplinare il rapporto fino all'accettazione delle modifiche da parte dell'Utente. Tale versione può essere richiesta al Titolare.
-pricing: Prezzi
-pricingPolicy: I prezzi su AstroGods includono tutte le commissioni, tasse e costi applicabili.
-pricingTransparency: Durante la procedura d'acquisto e prima dell'inoltro dell'ordine, gli Utenti vengono debitamente informati di tutte le commissioni, tasse e costi (comprese eventuali spese di spedizione) che saranno loro addebitati.
 privacyPolicy: Privacy Policy
 privacyPolicyReference: Privacy policy
 privacyPolicyReferenceContent: Per informazioni dettagliate su come raccogliamo, utilizziamo e proteggiamo i tuoi dati personali, consulta la nostra Privacy Policy completa.
@@ -380,43 +328,19 @@ processingMethodsContent: |-
   Salvo quanto diversamente specificato in questo documento, i Dati Personali sono trattati e conservati per il tempo richiesto dalle finalità per le quali sono stati raccolti e potrebbero essere conservati per un periodo più lungo a causa di eventuali obbligazioni legali o sulla base del consenso degli Utenti.
 processingMethodsSection: Modalità e luogo del trattamento
 processingMethodsTitle: Modalità e luogo del trattamento dei Dati raccolti
-productCharacteristicsSpecified: Le caratteristiche del Prodotto selezionato saranno specificate durante la procedura d'acquisto.
-productDefinition: 'Un bene o servizio disponibile tramite AstroGods, inclusi specificatamente: interpretazioni astrologiche, analisi del tema natale, previsioni e pronostici astrologici, rapporti di compatibilità, contenuti educativi astrologici e qualsiasi altro servizio astrologico o contenuto digitale definito separatamente nel presente documento.'
-productDefinitionTitle: Prodotto
-productDescription: Descrizione del prodotto
-productDescriptionInfo: Prezzi, descrizioni e disponibilità dei Prodotti astrologici (incluse letture del tema natale, analisi di compatibilità, previsioni giornaliere e mensili e approfondimenti sulle relazioni) sono specificati nelle rispettive sezioni di AstroGods e sono soggetti a modifica senza preavviso.
-productRepresentationDisclaimer: Sebbene i Prodotti su AstroGods siano presentati con la massima accuratezza tecnicamente possibile, la rappresentazione su AstroGods tramite qualsiasi mezzo (inclusi, a seconda dei casi, materiali grafici, immagini, colori, suoni) è da intendersi come mero riferimento e non implica alcuna garanzia in merito alle caratteristiche del Prodotto acquistato.
-promotionsAndDiscounts: Promozioni e sconti
-promotionsDisclaimer: Il Titolare potrebbe offrire sconti o promozioni speciali per l'acquisto dei Prodotti. Tali promozioni o sconti sono sempre soggetti ai requisiti ed a termini e condizioni previste nella relativa sezione di AstroGods.
-promotionsDiscretion: Promozioni e offerte sono sempre concesse a sola discrezione del Titolare.
-promotionsNoRights: Promozioni o sconti ripetuti o periodici non costituiscono alcuna pretesa o diritto azionabili dagli Utenti in futuro.
-promotionsTimeLimit: A seconda dei casi, sconti e promozioni valgono per un determinato periodo di tempo o fino ad esaurimento scorte. Salvo ove diversamente specificato, le limitazioni di tempo di promozioni e sconti si intendono riferite al fuso orario della sede del Titolare, come indicata nei recapiti in questo documento.
 proprietaryContentStandard: A) Licenza del software
 proprietaryContentStandardTextAfter: . Il backend, gli algoritmi, i marchi, il database degli utenti e tutti gli elementi lato server rimangono di proprietà esclusiva del Titolare con tutti i diritti riservati.
 proprietaryContentStandardTextBefore: 'Il codice sorgente dell''applicazione (frontend) è rilasciato sotto licenza GNU Affero General Public License v3.0 (AGPL-3.0) ed è disponibile su '
 providedByLabel: 'Servizio fornito da: '
-purchaseHistory: Cronologia acquisti
-purchaseNotifications: Tutte le notifiche relative alla procedura d'acquisto sopra descritta saranno inviate all'indirizzo di posta elettronica fornito dall'Utente a tal fine.
-purchaseProcedure: Procedura d'acquisto
-purchaseProcedureSteps: 'Ogni fase, dalla scelta del prodotto fino all''inoltro dell''ordine, fa parte della procedura d''acquisto. La procedura d''acquisto comprende i seguenti passaggi:'
-purchaseRegistrationRequired: Per acquistare i Prodotti, l'Utente è tenuto a registrarsi o ad effettuare l'accesso a AstroGods.
-purchaseViaAppStore: Acquisto su app store
 purposesDetailedInfoText: Per ottenere informazioni dettagliate sulle finalità del trattamento e sui Dati Personali concretamente rilevanti per ciascuna finalità, l'Utente può fare riferimento alla sezione "Dettagli sul trattamento dei Dati Personali".
 purposesIntroText: 'I Dati dell''Utente sono raccolti per consentire al Titolare di fornire il Servizio, adempiere agli obblighi di legge, rispondere a richieste o azioni esecutive, tutelare i propri diritti ed interessi (o quelli di Utenti o di terze parti), individuare eventuali attività dolose o fraudolente, nonché per le seguenti finalità:'
 purposesSection: Finalità del Trattamento
-refundTimeline: Il rimborso avviene senza indebito ritardo ed in ogni caso entro 14 giorni dal giorno in cui il Titolare è stato informato della decisione dell'Utente di recedere dal contratto. Salvo ove diversamente pattuito con l'Utente, il rimborso è effettuato utilizzando lo stesso mezzo di pagamento utilizzato per la transazione iniziale. L'Utente non deve sostenere alcun costo quale conseguenza del recesso.
 registration: Registrazione
 registrationAndAuth: Registrazione ed autenticazione
-registrationRequired: Per usufruire del Servizio l'Utente può aprire un account indicando tutti i dati e le informazioni richieste in maniera completa e veritiera. Non è possibile usufruire del Servizio senza aprire un account Utente.
+registrationRequired: 'Senza account l''Utente può calcolare un tema natale e vederne il grafico. Per tutto il resto serve un account Utente: la lettura scritta del tema natale, la sinastria, i transiti e il salvataggio dei temi. L''Utente si impegna a fornire dati veritieri quando apre l''account.'
 registrationRequirementsText: La registrazione di un account Utente su AstroGods è soggetta alle condizioni sotto specificate. Registrando un account, l'Utente conferma di soddisfare tali condizioni.
 registrationSuccessful: Registrazione completata con successo!
-renewalDurationMatch: Il rinnovo ha durata uguale al periodo di abbonamento originario.
 responseTimeline: Il Titolare provvederà ad evadere la richiesta senza indebito ritardo ed entro 14 giorni dalla sua ricezione.
-rightOfWithdrawal: Diritto di recesso
-salesTerms: Termini e condizioni di vendita
-salesTermsDetails: Le tariffe, la durata e le condizioni applicabili alla vendita di tali Prodotti sono descritte di seguito e nelle rispettive sezioni di AstroGods.
-salesTermsIntro: Alcuni dei Prodotti offerti su AstroGods come parte del servizio sono a pagamento.
-salesTermsSection: Termini e condizioni di vendita
 serviceDefinition: Il servizio offerto tramite AstroGods così come descritto nei Termini e su AstroGods.
 serviceDefinitionTitle: Servizio
 serviceInterruption: Interruzione del Servizio
@@ -435,18 +359,7 @@ storeProductClaims: Spetta al Titolare, non allo store, rispondere a qualsiasi p
 storeSupport: La manutenzione e l'assistenza di AstroGods spettano solo al Titolare, come descritto nei presenti Termini o come richiesto dalla legge. Lo store non ha alcun obbligo di fornire manutenzione o assistenza.
 storeThirdPartyBeneficiary: Sebbene i presenti Termini siano conclusi solo tra il Titolare e l'Utente, l'Utente riconosce e accetta che il gestore dello store da cui ha scaricato AstroGods e le sue società controllate sono terzi beneficiari dei presenti Termini. Una volta che l'Utente li ha accettati, il gestore dello store ha il diritto di farli valere nei suoi confronti.
 storeThirdPartyTerms: Nell'usare AstroGods, l'Utente deve rispettare i termini dei terzi coinvolti, come lo store e il proprio fornitore di connessione internet o di traffico dati mobile.
-storeWarranty: "Il Titolare è l'unico responsabile delle garanzie su AstroGods, espresse o previste dalla legge, nella misura in cui non siano validamente escluse. Se AstroGods non è conforme a una garanzia applicabile, l'Utente può segnalarlo allo store, che gli rimborserà il prezzo d'acquisto secondo le proprie procedure. Nei limiti massimi consentiti dalla legge, lo store non ha altri obblighi di garanzia: ogni altra pretesa, perdita, responsabilità, danno, costo o spesa dovuti alla mancata conformità a una garanzia è a carico esclusivo del Titolare."
-stripeBillingAddress: All'interno dell'area di checkout di Stripe, potrebbe essere richiesto agli Utenti di specificare anche il loro indirizzo di fatturazione e di spedizione.
-stripeCheckoutAccess: Cliccando sul pulsante di checkout, gli Utenti accedono all'area di checkout di Stripe dove verrà richiesto loro di indicare i propri recapiti e un mezzo di pagamento a loro scelta.
-stripeCustomerPortal: Gli utenti possono accedere al Portale Clienti Stripe per visualizzare la cronologia di fatturazione, scaricare fatture, aggiornare i metodi di pagamento e gestire le impostazioni degli abbonamenti. Questo portale è fornito direttamente da Stripe e garantisce l'accesso sicuro alle informazioni di pagamento e fatturazione.
-stripeDescription: Stripe è un servizio di pagamento fornito da Stripe Technology Europe Ltd.
-stripeExpressCheckout: All'interno dell'area di checkout di Stripe, gli Utenti avranno la possibilità di scegliere il checkout diretto. Il checkout diretto consente agli Utenti di completare l'acquisto direttamente, utilizzando le informazioni di pagamento e i recapiti memorizzati dai più comuni servizi online di gestione dei pagamenti (come "ApplePay", "Google Pay", "Microsoft Pay").
-stripePaymentStorage: Gli Utenti che non lo hanno ancora fatto, possono richiedere a Stripe di memorizzare le loro informazioni di pagamento per acquisti futuri su AstroGods o su altri siti che utilizzano Stripe come portale di pagamento. Per ricevere informazioni sul trattamento dei dati personali ed i relativi diritti, l'Utente può consultare la [privacy policy di Stripe](https://stripe.com/privacy) e quella di [AstroGods](/privacy-policy).
-stripeRecurringPayments: Per gli abbonamenti acquistati tramite Stripe, Stripe memorizza in sicurezza le informazioni del metodo di pagamento per elaborare automaticamente i pagamenti ricorrenti. Gli utenti possono gestire, aggiornare o annullare i loro metodi di pagamento e abbonamenti tramite il portale clienti accessibile dalle impostazioni del loro account.
-subscriptionContinuousProduct: Grazie all'abbonamento, l'Utente riceve un Prodotto in via continuativa o periodica. I dettagli riguardanti il tipo di abbonamento e la risoluzione sono descritti di seguito.
-subscriptionTermination: 'Gli abbonamenti possono essere disdetti: (1) per gli acquisti tramite Stripe, dal Portale Clienti Stripe accessibile dalle [impostazioni dell''account](/settings?section=subscriptions); (2) per gli acquisti tramite l''App Store, dalle [impostazioni dell''account Apple](https://apps.apple.com/account/subscriptions); (3) inviando una comunicazione di disdetta chiara al Titolare tramite i [recapiti riportati in questo documento](mailto:contact@astrogods.it).'
-subscriptions: Abbonamenti
-subscriptionsTitle: Abbonamenti
+storeWarranty: 'Il Titolare è l''unico responsabile delle garanzie su AstroGods, espresse o previste dalla legge, nella misura in cui non siano validamente escluse. Nei limiti massimi consentiti dalla legge, lo store non ha alcun obbligo di garanzia relativo ad AstroGods: ogni pretesa, perdita, responsabilità, danno, costo o spesa dovuti alla mancata conformità a una garanzia è a carico esclusivo del Titolare.'
 summary: Sommario
 summarySection: Riepilogo
 termsAcceptanceRequired: L'Utente è pregato di leggere attentamente questo documento.
@@ -458,7 +371,7 @@ termsGovernText: Questi Termini disciplinano
 termsIntroduction: Introduzione
 termsIntroductionSection: Introduzione
 termsModification: Modifiche dei Termini
-termsModificationAcceptance: L'utilizzo continuato del Servizio implica l'accettazione dell'Utente dei Termini aggiornati. Se l'Utente non desidera accettare le modifiche, deve cessare l'utilizzo del Servizio e può recedere dall'Accordo.
+termsModificationAcceptance: L'utilizzo continuato del Servizio implica l'accettazione dell'Utente dei Termini aggiornati. Se l'Utente non desidera accettare le modifiche, deve cessare l'utilizzo del Servizio e può chiudere il proprio account.
 termsModificationRight: Il Titolare si riserva il diritto di modificare i Termini in ogni momento. In tal caso, il Titolare darà opportuna notizia delle modifiche agli Utenti.
 termsOfUse: Condizioni d'uso
 termsOfUseGeneralValidity: Salvo ove diversamente specificato, le condizioni d'uso di AstroGods esposte in questa sezione hanno validità generale.
@@ -468,61 +381,19 @@ thirdPartyResourcesDisclaimer: Le condizioni applicabili alle risorse fornite da
 thisSiteDescription: questo sito web, accessibile tramite browser, inclusi i relativi sottodomini ed ogni altro sito attraverso i quali il Titolare offre il Servizio;
 trackingToolsIntro: AstroGods non utilizza strumenti di tracciamento per statistiche o pubblicità. Usa solo i cookie e la memoria del browser necessari al funzionamento, ad esempio per mantenere l'accesso.
 trackingToolsSection: Nessun tracciamento
-trialAutoConversion: Alla scadenza, il periodo di prova si trasformerà automaticamente nell'equivalente Prodotto a pagamento, a meno che l'Utente non disdica l'acquisto prima che il periodo di prova scada.
-trialPeriod: Periodo di prova
-trialPeriodAvailability: Gli Utenti hanno la possibilità di provare AstroGods o singoli Prodotti gratuitamente per un periodo di prova di 7 giorni, non rinnovabile. Alcune funzioni o funzionalità di AstroGods potrebbero non essere disponibili durante il periodo di prova. Ulteriori condizioni applicabili al periodo di prova saranno esplicitate su AstroGods.
 trustedThirdParties: Terze parti affidabili che ci aiutano a trattarli
 typesOfCookiesSection: Tipi di cookie che utilizziamo
 unauthorizedResale: Gli Utenti non sono autorizzati a riprodurre, duplicare, copiare, vendere, rivendere o sfruttare AstroGods o il Servizio in toto o in parte senza previo consenso scritto del Titolare, espresso direttamente o attraverso un legittimo programma di rivendite.
 unitedStates: Stati Uniti
 usageData: Dati di utilizzo
-usageRightsReservation: Fino alla ricezione del pagamento del prezzo integrale di acquisto da parte del Titolare, l'Utente non acquista i diritti d'uso dei Prodotti ordinati.
-usageRightsReservationTitle: Riserva dei diritti d'uso
 useOfService: l'utilizzo di AstroGods e
 userActivityLiabilityLimitation: Limitazione della responsabilità per le attività dell'Utente su AstroGods
 userAssignmentRestriction: L'Utente non è autorizzato a cedere o trasferire i propri diritti e le proprie obbligazioni secondo i Termini senza il consenso scritto del Titolare.
-userCollaborationObligation: Nel caso in cui il Prodotto acquistato richieda un'azione da parte dell'Utente, come la fornitura di informazioni o dati personali, specificazioni o richieste particolari, l'inoltro dell'ordine costituisce in capo all'Utente anche l'obbligo di collaborare di conseguenza.
 userExclusiveResponsibility: È responsabilità esclusiva dell'Utente di far sì che l'uso di AstroGods e/o del Servizio non violi la legge, i regolamenti o i diritti di terzi.
-userRights: Diritti dell'Utente
-userRightsSection: Diritti dell'Utente
 usingAccountClosureTools: Usando gli [strumenti di chiusura dell'account](/settings?section=deleteAccount) disponibili su AstroGods.
 usingAstroGodsUserDeclares: 'Utilizzando AstroGods l''Utente dichiara di soddisfare i seguenti requisiti:'
 viewCookiePolicy: Visualizza Cookie Policy
 viewPrivacyPolicy: Visualizza Privacy Policy
 violationsOfLaw: violazioni di legge, regolamenti e/o dei Termini;
-voucherDefinition: Qualsiasi codice o voucher digitale o cartaceo che consenta all'Utente di acquistare il Prodotto ad un prezzo scontato.
-voucherDefinitionTitle: Buono
-voucherExpiration: Il Buono deve essere utilizzato entro il termine di validità specificato. Scaduto il termine, il Buono sarà automaticamente annullato. Resta esclusa qualsiasi possibilità di rivendicare diritti, compreso al rimborso del valore del Buono;
-voucherFullRedemption: Il Buono può essere riscattato solo integralmente al momento dell'acquisto – non è consentito l'utilizzo parziale;
-voucherNoCredit: L'Utente non ha diritto ad alcun accredito/rimborso/compensazione nel caso vi sia differenza tra il valore del Buono e il valore riscattato;
-voucherNonCommercialUse: Il Buono è da intendersi esclusivamente ad uso non commerciale. La riproduzione, contraffazione e commercializzazione del Buono sono severamente vietate, così come qualsiasi attività illecita connessa all'acquisto e/o utilizzo del Buono.
-voucherSingleUse: Salvo ove diversamente specificato, i Buoni monouso possono essere riscattati una sola volta per acquisto e possono pertanto essere riscattati una sola volta anche nel caso di acquisti rateizzati;
-voucherValidityRule: Ciascun Buono è valido solo se utilizzato secondo le modalità e nel periodo di tempo specificati sul sito web e/o sul Buono;
-vouchers: Buoni
-vouchersAdditionalProvisions: Eventuali disposizioni aggiuntive o divergenti applicabili all'utilizzo dei Buoni riportate nella relativa pagina informativa o sul Buono stesso prevalgono in ogni caso, a prescindere dalle disposizioni che seguono.
-vouchersNotCumulative: I Buoni non sono cumulabili;
-vouchersPromoForm: Promozioni e sconti possono essere offerti sotto forma di Buoni.
-vouchersRules: 'Salvo ove diversamente specificato, le seguenti regole si applicano all''utilizzo dei Buoni:'
-vouchersViolationConsequences: In caso di violazione delle condizioni applicabili ai Buoni, il Titolare può legittimamente rifiutare di adempiere ai propri obblighi contrattuali e si riserva espressamente il diritto di agire nelle opportune sedi anche giudiziarie al fine di tutelare i propri diritti e interessi.
 whatAreCookiesContent: I cookie sono piccoli file di dati che vengono memorizzati sul tuo computer o dispositivo mobile quando visiti un sito web. Sono ampiamente utilizzati per far funzionare i siti web in modo più efficiente, fornire una migliore esperienza utente e fornire informazioni di reporting.
 whatAreCookiesSection: Cosa sono i cookie?
-whoHasWithdrawalRights: Chi gode del diritto di recesso
-withdrawalDeadlineQuestion: Quando scade il termine di recesso?
-withdrawalEffects: Il Titolare rimborsa tutti i pagamenti ricevuti compresi, se effettuati, quelli relativi alle spese di consegna agli Utenti che abbiano correttamente esercitato il diritto di recesso.
-withdrawalExercise: Per esercitare il diritto di recesso l'Utente deve inviare al Titolare una comunicazione inequivocabile della propria intenzione di recedere dal contratto.
-withdrawalFormAddress: |-
-  Arcangelo Massari
-  Via Ugo La Malfa 7, 40064 Ozzano dell'Emilia (BO), Italia
-  contact@astrogods.it
-withdrawalFormConsumerAddress: Indirizzo del/dei consumatore/i:_____________________________________________
-withdrawalFormConsumerName: Nome del/dei consumatore/i:_____________________________________________
-withdrawalFormDate: 'Data: _____________________________________________'
-withdrawalFormDescription: _____________________________________________ (inserire qui una descrizione dei beni/servizi dal cui acquisto si intende recedere)
-withdrawalFormHeader: 'Indirizzato a:'
-withdrawalFormInstructions: A tal fine, l'Utente può utilizzare il modulo di recesso tipo reperibile nella sezione delle definizioni di questo documento. L'Utente è tuttavia libero di esprimere la propria intenzione di recedere dal contratto in ogni altra forma idonea. Al fine di rispettare il periodo entro il quale dev'essere esercitato il diritto, l'Utente deve inviare la dichiarazione di recesso prima che scada il termine di recesso.
-withdrawalFormNotification: 'Con la presente io/noi notifichiamo il recesso dal mio/nostro contratto di vendita dei seguenti beni/servizi:'
-withdrawalFormOrderDate: 'Ordinato il: _____________________________________________ (inserire la data)'
-withdrawalFormReceiveDate: 'Ricevuto il: _____________________________________________ (inserire la data)'
-withdrawalFormSignature: (firmare solamente se il presente modulo è notificato in versione cartacea)
-withdrawalFormTitle: Modulo di recesso tipo
-withdrawalRightSummary: A meno che non ricorra un'eccezione, l'Utente potrebbe godere del diritto di recedere dal contratto entro il termine sotto specificato (di norma 14 giorni) per qualsiasi motivo e senza giustificazione. L'Utente può trovare ulteriori informazioni sul diritto di recesso in questa sezione.

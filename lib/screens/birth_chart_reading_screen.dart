@@ -4,7 +4,8 @@ import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
-import '../mixins/subscription_loader_mixin.dart';
+import '../config/router.dart' show AppRouter;
+import '../mixins/reading_regeneration_mixin.dart';
 import '../models/birth_chart.dart';
 import '../providers/theme_provider.dart';
 import '../services/birth_chart_service.dart';
@@ -36,7 +37,7 @@ class BirthChartReadingScreen extends StatefulWidget {
 }
 
 class _BirthChartReadingScreenState extends State<BirthChartReadingScreen>
-    with SubscriptionLoaderMixin {
+    with ReadingRegenerationMixin {
   late final BirthChartService _service;
   late final ReadingStateService _readingStateService;
   bool _wasGenerating = false;
@@ -49,8 +50,6 @@ class _BirthChartReadingScreenState extends State<BirthChartReadingScreen>
 
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       if (widget.chartOnly) return;
-
-      loadSubscriptionStatus();
 
       // If state says generating but SSE subscription is dead, reset and restart
       // Check BEFORE _loadExistingReading to avoid HTTP interference
@@ -66,10 +65,14 @@ class _BirthChartReadingScreenState extends State<BirthChartReadingScreen>
 
       // Check if subscription is required and redirect immediately
       if (mounted &&
-          _readingStateService.isSubscriptionRequired(widget.birthChart.id)) {
+          _readingStateService.isOpenRouterRequired(widget.birthChart.id)) {
         final error = _readingStateService.getError(widget.birthChart.id);
         SnackbarUtils.showInfo(context, error!);
-        context.push('/subscription-plans');
+        context.push(
+          AppRouter.openRouterRequiredRoute(
+            _readingStateService.getErrorKey(widget.birthChart.id),
+          ),
+        );
         return;
       }
 
@@ -99,11 +102,15 @@ class _BirthChartReadingScreenState extends State<BirthChartReadingScreen>
 
       // Check for subscription errors first - always redirect automatically
       if (_readingStateService.hasError(chartId) &&
-          _readingStateService.isSubscriptionRequired(chartId)) {
+          _readingStateService.isOpenRouterRequired(chartId)) {
         final error = _readingStateService.getError(chartId);
         if (!mounted) return;
         SnackbarUtils.showInfo(context, error!);
-        context.go('/subscription-plans');
+        context.go(
+          AppRouter.openRouterRequiredRoute(
+            _readingStateService.getErrorKey(chartId),
+          ),
+        );
         return;
       }
 
@@ -119,7 +126,7 @@ class _BirthChartReadingScreenState extends State<BirthChartReadingScreen>
           SnackbarUtils.showCopyableErrorSnackBar(context, error);
         }
         _wasGenerating = false;
-        onRegenerationError();
+        finishRegeneration();
         return;
       }
 
@@ -132,7 +139,7 @@ class _BirthChartReadingScreenState extends State<BirthChartReadingScreen>
           context,
           Translations.of(context).ui.readingGeneratedSuccessfully,
         );
-        onRegenerationComplete();
+        finishRegeneration();
       }
 
       _wasGenerating = isCurrentlyGenerating;
@@ -236,11 +243,6 @@ class _BirthChartReadingScreenState extends State<BirthChartReadingScreen>
         if (showBanner)
           ReadingLanguageBanner(
             readingLanguage: reading.language!,
-            hasSubscription: subscriptionStatus?.hasActiveSubscription ?? false,
-            hasPremiumSubscription:
-                subscriptionStatus?.hasPremiumSubscription ?? false,
-            requiresPremium: false,
-            isLoadingSubscription: subscriptionStatus == null,
             onRegenerate: _handleRegenerate,
             isRegenerating: isRegenerating,
           ),
@@ -255,7 +257,7 @@ class _BirthChartReadingScreenState extends State<BirthChartReadingScreen>
           errorStateBuilder: (error) => _buildErrorState(error),
           birthChart: widget.birthChart,
           readingModel: reading,
-          isSubscriptionRequired: _readingStateService.isSubscriptionRequired(
+          isOpenRouterRequired: _readingStateService.isOpenRouterRequired(
             chartId,
           ),
         ),

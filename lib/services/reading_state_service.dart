@@ -129,7 +129,7 @@ class ReadingStateService extends ChangeNotifier {
             hasError: true,
             error: chunk.error,
             errorKey: chunk.errorKey,
-            isSubscriptionRequired: chunk.isSubscriptionRequired,
+            isOpenRouterRequired: chunk.isOpenRouterRequired,
           );
           _activeSubscription?.cancel();
           _activeSubscription = null;
@@ -197,7 +197,7 @@ class ReadingStateService extends ChangeNotifier {
             isGenerating: false,
             hasError: true,
             error: (error as ApiException).message,
-            isSubscriptionRequired: error.isSubscriptionError,
+            isOpenRouterRequired: error.isOpenRouterRequired,
           );
         }
         _activeSubscription?.cancel();
@@ -247,8 +247,8 @@ class ReadingStateService extends ChangeNotifier {
   String? getError(int chartId) => _readingStates[chartId]?.error;
 
   String? getErrorKey(int chartId) => _readingStates[chartId]?.errorKey;
-  bool isSubscriptionRequired(int chartId) =>
-      _readingStates[chartId]?.isSubscriptionRequired ?? false;
+  bool isOpenRouterRequired(int chartId) =>
+      _readingStates[chartId]?.isOpenRouterRequired ?? false;
 
   @override
   void dispose() {
@@ -271,7 +271,7 @@ class _ReadingState {
   final bool hasError;
   final String? error;
   final String? errorKey;
-  final bool isSubscriptionRequired;
+  final bool isOpenRouterRequired;
 
   const _ReadingState({
     this.reading,
@@ -281,7 +281,7 @@ class _ReadingState {
     this.hasError = false,
     this.error,
     this.errorKey,
-    this.isSubscriptionRequired = false,
+    this.isOpenRouterRequired = false,
   });
 
   _ReadingState copyWith({
@@ -292,7 +292,7 @@ class _ReadingState {
     bool? hasError,
     String? error,
     String? errorKey,
-    bool? isSubscriptionRequired,
+    bool? isOpenRouterRequired,
   }) {
     return _ReadingState(
       reading: reading ?? this.reading,
@@ -302,8 +302,7 @@ class _ReadingState {
       hasError: hasError ?? this.hasError,
       error: error ?? this.error,
       errorKey: errorKey ?? this.errorKey,
-      isSubscriptionRequired:
-          isSubscriptionRequired ?? this.isSubscriptionRequired,
+      isOpenRouterRequired: isOpenRouterRequired ?? this.isOpenRouterRequired,
     );
   }
 }

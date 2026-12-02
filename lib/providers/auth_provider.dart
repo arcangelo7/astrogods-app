@@ -1,15 +1,20 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../models/user.dart';
 import '../models/auth_request.dart';
 import '../services/auth_service.dart';
+import '../services/openrouter_service.dart';
 import 'language_provider.dart';
 import 'theme_provider.dart';
 
 class AuthProvider extends ChangeNotifier {
   final AuthService _authService;
+  final OpenRouterService _openRouterService = OpenRouterService();
 
   User? _currentUser;
+  DateTime? _paidAccessUntil;
   bool _isAuthenticated = false;
   bool _isLoading = false;
   bool _hasInitialized = false;
@@ -32,6 +37,10 @@ class AuthProvider extends ChangeNotifier {
   }
 
   User? get currentUser => _currentUser;
+  DateTime? get paidAccessUntil => _paidAccessUntil;
+  bool get canGenerateReadings =>
+      _currentUser != null &&
+      (_currentUser!.openrouterConnected || _paidAccessUntil != null);
   bool get isAuthenticated => _isAuthenticated;
   bool get isLoading => _isLoading || !_hasInitialized;
   String? get errorMessage => _errorMessage;
@@ -62,6 +71,7 @@ class AuthProvider extends ChangeNotifier {
         _currentUser = user;
         _isAuthenticated = true;
         _syncUserWithProviders();
+        unawaited(refreshUserData());
       } else {
         await _authService.clearUserSession();
         _isAuthenticated = false;
@@ -186,6 +196,7 @@ class AuthProvider extends ChangeNotifier {
       await _authService.logout();
 
       _currentUser = null;
+      _paidAccessUntil = null;
       _isAuthenticated = false;
 
       notifyListeners();
@@ -201,6 +212,7 @@ class AuthProvider extends ChangeNotifier {
 
     try {
       _currentUser = null;
+      _paidAccessUntil = null;
       _isAuthenticated = false;
 
       notifyListeners();
@@ -218,6 +230,7 @@ class AuthProvider extends ChangeNotifier {
       final response = await _authService.refreshUserData();
       if (response.success && response.user != null) {
         _currentUser = response.user;
+        _paidAccessUntil = response.paidAccessUntil;
         _syncUserWithProviders();
         notifyListeners();
       }
@@ -225,6 +238,25 @@ class AuthProvider extends ChangeNotifier {
       _errorMessage = AuthService.extractUserMessage(e);
       notifyListeners();
     }
+  }
+
+  Future<void> connectOpenRouter() async {
+    final user = await _openRouterService.connect();
+    if (user != null) await _replaceUser(user);
+  }
+
+  Future<void> chooseOpenRouterModel(String modelId) async {
+    await _replaceUser(await _openRouterService.chooseModel(modelId));
+  }
+
+  Future<void> disconnectOpenRouter() async {
+    await _replaceUser(await _openRouterService.disconnect());
+  }
+
+  Future<void> _replaceUser(User user) async {
+    await _authService.saveUserData(user);
+    _currentUser = user;
+    notifyListeners();
   }
 
   Future<bool> updateProfile(Map<String, dynamic> profileData) async {

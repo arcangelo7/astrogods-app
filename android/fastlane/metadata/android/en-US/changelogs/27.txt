@@ -1,0 +1,4 @@
+- Readings now run through your own OpenRouter account: connect it in the settings and choose any LLM from its catalog.
+- You can start right away with the free models.
+- Subscriptions can no longer be bought or renewed, and current subscribers keep their access until the end of the paid period.
+- To get a reading you now need to be signed in to your account.

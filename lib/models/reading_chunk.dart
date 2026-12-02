@@ -9,7 +9,7 @@ class ReadingChunk {
   final String? language;
   final String? error;
   final String? errorKey;
-  final bool isSubscriptionRequired;
+  final bool isOpenRouterRequired;
 
   const ReadingChunk({
     required this.content,
@@ -22,7 +22,7 @@ class ReadingChunk {
     this.language,
     this.error,
     this.errorKey,
-    this.isSubscriptionRequired = false,
+    this.isOpenRouterRequired = false,
   });
 
   bool get hasError => error != null;

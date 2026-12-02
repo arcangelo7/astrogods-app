@@ -177,17 +177,12 @@ class _PersonalityScreenState extends State<PersonalityScreen> {
     } catch (e) {
       if (mounted) {
         if (e is ApiException && !_birthTime.handle(e.errorKey, e.message)) {
-          if (e.isSubscriptionError) {
-            SnackbarUtils.showInfo(context, e.message);
-            context.go('/subscription-plans');
-          } else {
-            SessionUtils.handleApiException(
-              context,
-              e,
-              (message) =>
-                  SnackbarUtils.showCopyableErrorSnackBar(context, message),
-            );
-          }
+          SessionUtils.handleApiException(
+            context,
+            e,
+            (message) =>
+                SnackbarUtils.showCopyableErrorSnackBar(context, message),
+          );
         }
       }
     } finally {

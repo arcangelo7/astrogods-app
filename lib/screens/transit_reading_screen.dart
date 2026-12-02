@@ -4,7 +4,8 @@ import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
-import '../mixins/subscription_loader_mixin.dart';
+import '../config/router.dart' show AppRouter;
+import '../mixins/reading_regeneration_mixin.dart';
 import '../models/birth_chart.dart';
 import '../models/transit.dart';
 import '../models/reading_chunk.dart';
@@ -52,12 +53,12 @@ class TransitReadingScreen extends StatefulWidget {
 }
 
 class _TransitReadingScreenState extends State<TransitReadingScreen>
-    with SubscriptionLoaderMixin {
+    with ReadingRegenerationMixin {
   late final transit.TransitService _service;
   late final ReadingStateService _readingStateService;
   bool _isGenerating = false;
   bool _hasError = false;
-  bool _isSubscriptionRequired = false;
+  bool _isOpenRouterRequired = false;
   String? _errorMessage;
   String _generatedContent = '';
   StreamSubscription<ReadingChunk>? _subscription;
@@ -93,8 +94,6 @@ class _TransitReadingScreenState extends State<TransitReadingScreen>
     _readingStateService = ReadingStateService();
 
     if (widget.chartOnly) return;
-
-    loadSubscriptionStatus();
 
     // If we have an existing reading, use it
     if (widget.existingReading != null) {
@@ -243,15 +242,15 @@ class _TransitReadingScreenState extends State<TransitReadingScreen>
 
     _hasError = true;
     _isGenerating = false;
-    onRegenerationError();
+    finishRegeneration();
     final apiError = error as ApiException;
-    _isSubscriptionRequired = apiError.isSubscriptionError;
+    _isOpenRouterRequired = apiError.isOpenRouterRequired;
     _errorMessage = apiError.message;
     _flushUpdate();
 
-    if (_isSubscriptionRequired) {
+    if (_isOpenRouterRequired) {
       SnackbarUtils.showInfo(context, _errorMessage!);
-      context.go('/subscription-plans');
+      context.go(AppRouter.openRouterRequiredRoute(apiError.errorKey));
     } else {
       SnackbarUtils.showError(context, _errorMessage!);
     }
@@ -261,7 +260,7 @@ class _TransitReadingScreenState extends State<TransitReadingScreen>
     if (!mounted) return;
 
     _isGenerating = false;
-    onRegenerationComplete();
+    finishRegeneration();
     _flushUpdate();
   }
 
@@ -321,11 +320,6 @@ class _TransitReadingScreenState extends State<TransitReadingScreen>
         if (showBanner)
           ReadingLanguageBanner(
             readingLanguage: _currentReadingLanguage!,
-            hasSubscription: subscriptionStatus?.hasActiveSubscription ?? false,
-            hasPremiumSubscription:
-                subscriptionStatus?.hasPremiumSubscription ?? false,
-            requiresPremium: true,
-            isLoadingSubscription: subscriptionStatus == null,
             onRegenerate: _handleRegenerate,
             isRegenerating: isRegenerating,
           ),
@@ -342,7 +336,7 @@ class _TransitReadingScreenState extends State<TransitReadingScreen>
           readingModel: null,
           dailyTransit: _dailyTransitReading,
           monthlyTransit: _monthlyTransitReading,
-          isSubscriptionRequired: _isSubscriptionRequired,
+          isOpenRouterRequired: _isOpenRouterRequired,
         ),
       ],
     );

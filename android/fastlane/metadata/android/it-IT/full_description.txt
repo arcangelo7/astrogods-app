@@ -2,6 +2,6 @@ AstroGods parte dalla posizione dei pianeti nel momento della tua nascita per of
 
 Qui l'Astrologia si fa sul serio. I calcoli astronomici sono i più precisi disponibili, la metodologia aderisce alla tradizione egizia originale, le interpretazioni sono approfondite. Niente oroscopi generici: ogni lettura entra nel dettaglio della tua configurazione unica.
 
-La prima lettura del tema natale è completamente gratuita. Temi natali aggiuntivi richiedono un abbonamento Standard (da 1,99 €/mese). Sinastrie e letture dei transiti richiedono un abbonamento Premium (da 2,99 €/mese). Tutti gli abbonamenti includono una prova gratuita di 7 giorni.
+AstroGods è gratuito e scrive le tue letture con l'LLM che scegli su OpenRouter. Il costo dipende dal modello e da quanto lo usi; puoi cominciare con i modelli gratuiti.
 
 Termini di utilizzo: https://astrogods.it/terms-and-conditions

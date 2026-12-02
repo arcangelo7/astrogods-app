@@ -175,10 +175,17 @@ class AuthService {
     try {
       final response = await _apiClient.get('/me');
       final user = User.fromJson(response['user']);
+      final paidAccessUntil = response['paid_access_until'] as String?;
 
-      await _saveUserData(user);
+      await saveUserData(user);
 
-      return AuthResponse(success: true, user: user);
+      return AuthResponse(
+        success: true,
+        user: user,
+        paidAccessUntil: paidAccessUntil == null
+            ? null
+            : DateTime.parse(paidAccessUntil),
+      );
     } catch (e) {
       return _failureResponse(e);
     }
@@ -192,7 +199,7 @@ class AuthService {
       );
       final user = User.fromJson(response['user']);
 
-      await _saveUserData(user);
+      await saveUserData(user);
 
       return AuthResponse(success: true, user: user);
     } catch (e) {
@@ -215,10 +222,10 @@ class AuthService {
       await prefs.setString(_tokenKey, token);
     }
 
-    await _saveUserData(user);
+    await saveUserData(user);
   }
 
-  Future<void> _saveUserData(User user) async {
+  Future<void> saveUserData(User user) async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setString(_userKey, json.encode(user.toJson()));
   }

@@ -4,7 +4,8 @@ import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
-import '../mixins/subscription_loader_mixin.dart';
+import '../config/router.dart' show AppRouter;
+import '../mixins/reading_regeneration_mixin.dart';
 import '../models/synastry.dart';
 import '../providers/theme_provider.dart';
 import '../services/synastry_service.dart';
@@ -35,7 +36,7 @@ class SynastryReadingScreen extends StatefulWidget {
 }
 
 class _SynastryReadingScreenState extends State<SynastryReadingScreen>
-    with SubscriptionLoaderMixin {
+    with ReadingRegenerationMixin {
   late final SynastryService _service;
   late final ReadingStateService _readingStateService;
   bool _wasGenerating = false;
@@ -48,8 +49,6 @@ class _SynastryReadingScreenState extends State<SynastryReadingScreen>
 
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       if (widget.chartOnly) return;
-
-      loadSubscriptionStatus();
 
       // If state says generating but SSE subscription is dead, reset and restart
       // Check BEFORE _loadExistingReading to avoid HTTP interference
@@ -90,9 +89,13 @@ class _SynastryReadingScreenState extends State<SynastryReadingScreen>
       if (_readingStateService.hasError(synastryId) && _wasGenerating) {
         final error = _readingStateService.getError(synastryId);
 
-        if (_readingStateService.isSubscriptionRequired(synastryId)) {
+        if (_readingStateService.isOpenRouterRequired(synastryId)) {
           SnackbarUtils.showInfo(context, error!);
-          context.go('/subscription-plans');
+          context.go(
+            AppRouter.openRouterRequiredRoute(
+              _readingStateService.getErrorKey(synastryId),
+            ),
+          );
         } else {
           final errorKey = _readingStateService.getErrorKey(widget.synastry.id);
           if (!SessionUtils.handleSessionExpirationByKey(
@@ -104,7 +107,7 @@ class _SynastryReadingScreenState extends State<SynastryReadingScreen>
           }
         }
         _wasGenerating = false;
-        onRegenerationError();
+        finishRegeneration();
         return;
       }
 
@@ -112,7 +115,7 @@ class _SynastryReadingScreenState extends State<SynastryReadingScreen>
           !isCurrentlyGenerating &&
           _readingStateService.getReading(synastryId) != null) {
         _wasGenerating = false;
-        onRegenerationComplete();
+        finishRegeneration();
       }
 
       setState(() {});
@@ -224,11 +227,6 @@ class _SynastryReadingScreenState extends State<SynastryReadingScreen>
         if (showBanner)
           ReadingLanguageBanner(
             readingLanguage: reading.language!,
-            hasSubscription: subscriptionStatus?.hasActiveSubscription ?? false,
-            hasPremiumSubscription:
-                subscriptionStatus?.hasPremiumSubscription ?? false,
-            requiresPremium: true,
-            isLoadingSubscription: subscriptionStatus == null,
             onRegenerate: _handleRegenerate,
             isRegenerating: isRegenerating,
           ),
@@ -243,7 +241,7 @@ class _SynastryReadingScreenState extends State<SynastryReadingScreen>
           errorStateBuilder: (error) => _buildErrorState(error),
           synastry: widget.synastry,
           readingModel: reading,
-          isSubscriptionRequired: _readingStateService.isSubscriptionRequired(
+          isOpenRouterRequired: _readingStateService.isOpenRouterRequired(
             synastryId,
           ),
         ),

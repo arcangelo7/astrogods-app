@@ -2,33 +2,22 @@ about: About
 account: Account
 accountDeleted: Account deleted successfully
 activeSubscriptionDeleteWarning: |-
-  You have an active subscription. To delete your account, your subscription will be cancelled first.
+  You have an active subscription. Deleting your account cancels it, along with the time left in the current period.
 
   This action cannot be undone. All your data and saved charts will be permanently deleted.
 addEmail: Add email
 addNewsletter: Add horoscope by email
 allNewsletters: All newsletters
-allPremiumFeatures: All Premium features
 alreadyHaveAccount: Already have an account?
 analyzing: ANALYZING...
-annual: Annual
 anticipateYourDayWithTransits: Anticipate your day with transit analysis
 anticipateYourMonthWithTransits: Anticipate your month with transit analysis
-appleAutoRenewNotice: "The subscription renews automatically at the price shown unless you cancel it at least 24 hours before the current period ends. Payment is charged to your Apple account. You can manage or cancel it in your App Store account settings."
-appleSubscriptionDeleteWarning: |-
-  Deleting your account does not cancel your App Store subscription. To stop the renewals, cancel it in your App Store account settings.
-
-  This action cannot be undone. All your data and saved charts will be permanently deleted.
 appTitle: AstroGods
 appVersion: App Version
 at: at
 authenticationRequired: Authentication required
 backToForm: Back to form
 backToLogin: Back to login
-billedAnnually: Billed annually
-billedAnnuallyAt: billed ${amount}/year
-billedMonthly: Billed monthly
-billedSemiannually: Billed every 6 months
 birthChart: Birth chart
 birthChartCreated: Birth chart created successfully
 birthChartDescription: The birth chart is the symbolic representation of the positions of celestial bodies at the moment of birth.
@@ -38,7 +27,6 @@ birthChartNotFound: Birth chart not found
 birthChartOf: Birth chart of ${name}
 birthChartPreview: Birth chart preview
 birthChartReading: Birth Chart Reading
-birthChartReadings: Birth chart readings
 birthChartUpdated: Birth chart updated successfully
 birthChartsCountPlural: ${count} saved birth charts
 birthChartsCountSingular: 1 saved birth chart
@@ -51,10 +39,7 @@ birthPlace: Birth place
 birthTime: Birth time
 birthTimeRequired: Enter time or check unknown time
 cancel: Cancel
-cancelSubscriptionAndDelete: Cancel subscription and delete account
-cancellingSubscription: Cancelling subscription...
 changePassword: Change password
-changePlan: Change plan
 chartNotAvailable: Chart not available.
 chartOnlyMode: Chart only, without reading
 chartRemovedFromPersonal: Chart removed from personal
@@ -64,17 +49,16 @@ chartsCountPlural: ${count} saved analyses
 chartsCountSingular: 1 saved analysis
 checkSpamFolder: Please also check your spam or junk folder
 checkYourEmail: Check your email
-checkoutCancelledMessage: You can close this window and return to the app
-checkoutCancelledTitle: Checkout cancelled
 compatibilityAnalysis: Compatibility Analysis
 confirmNewPassword: Confirm new password
 confirmPassword: Confirm Password
-confirmingSubscription: Confirming your subscription...
+changeOpenRouterModel: Change model
+clearSearch: Clear search
+connectOpenRouter: Connect OpenRouter
 connectionError: Connection failed. Check your network and try again.
 connectionTimeout: The request took too long. Please try again.
 continueWithApple: Continue with Apple
 continueWithGoogle: Continue with Google
-couplesChartReadings: Couple's chart readings
 create: Create
 createAccount: Create your account
 createBirthChart: Create birth chart
@@ -84,9 +68,7 @@ createSynastry: Create synastry
 creating: Creating...
 currentLocation: Current location
 currentPassword: Current password
-currentPlan: Current plan
 daily: Daily
-dailyMonthlyTransits: Daily and monthly transits
 dailyPredictions: Daily predictions
 dailyPredictionsContent: Your daily astrological predictions.
 dailyPredictionsTitle: Daily Predictions
@@ -106,19 +88,38 @@ deleteAccountConfirmation: Are you absolutely sure you want to delete your accou
 deleteAccountTitle: Delete Account
 deleteAccountWarning: This action cannot be undone. All your data and saved charts will be permanently deleted.
 deleteConfirmationWord: DELETE
-deleteFreeReadingTitle: Delete your only reading?
-deleteFreeReadingWarning: This is your only saved reading. An active subscription is required to generate new readings.
 didntReceiveEmail: Didn't receive the email?
+disconnectOpenRouter: Disconnect
 discoverHeartOfRelationship: Discover the heart of a relationship through its synastry
 dontHaveAccount: Don't have an account?
 dontKnowBirthTime: I don't know the birth time
 emailAddressCopied: 'No email app available. Address copied to the clipboard: ${email}'
-noPurchasesToRestore: No App Store subscription to restore
+openRouterAllProviders: All
+openRouterConnected: Your OpenRouter account is connected
+openRouterConnectedSuccessfully: OpenRouter account connected
+openRouterExplanation: "AstroGods writes your readings with the model you choose on OpenRouter. The cost depends on the model and on how much you use it.\n\nIn our experience Claude Sonnet 5.5 offers the best value for money, but you can also experiment with the free models and, when they are no longer enough, add credit on OpenRouter."
+openRouterModel: Model
+openRouterEstimateNote: Estimates assume a typical birth chart reading.
+openRouterFreeModel: Free
+openRouterModelPickerTitle: Choose a model
+openRouterNoModelsFound: No model matches your search
+openRouterReadingCost: About ${cost} per reading
+openRouterReadingCostBelow: Less than ${cost} per reading
+openRouterRecommended: Recommended
+openRouterSearchModels: Search by name or provider
+openRouterSort: Sort
+openRouterSortCheapest: Cheapest first
+openRouterSortName: By name
+openRouterSortNewest: Newest first
+openRouterSortPriciest: Most expensive first
+openRouterTokenPrices: 'Per million tokens: ${input} in, ${output} out'
+openRouterRequiredForRegeneration: Connect your OpenRouter account to generate the reading in this language
+openRouterTitle: OpenRouter
+paidAccessNotice: Your subscription stays active until ${date} and will not renew. From then on, AstroGods will write readings through OpenRouter, which you can already connect below
 passwordChanged: Password changed
 passwordSetupLinkSent: Link sent to ${email}
 repeatedTimeFirst: The first time, during daylight saving time
 repeatedTimeSecond: The second time, during standard time
-downgrade: Downgrade to Standard
 downloadPdf: Download PDF
 edit: Edit
 editBirthChart: Edit Birth Chart
@@ -136,15 +137,12 @@ errorLoadingSavedCharts: Error loading saved charts
 errorMessageCopied: Error message copied to clipboard
 errorOpeningUrl: Error opening URL
 errorTitle: Error
-exploreOtherPlans: Explore other plans
-failedToLoadSubscriptions: Failed to load subscriptions
 familyNameRequired: Last name is required
 finish: Finish
 firstName: First name
 firstQuarter: First quarter
 forSearchTerm: for "${term}"
 forgotPassword: Forgot Password?
-fourMonthsFree: 4 months FREE
 fullMoon: Full moon
 gender: Gender
 genderMan: Man
@@ -177,9 +175,7 @@ googleSignInError: 'Google Sign-In error: ${error}'
 googleSignInSuccessful: Successfully signed in with Google
 googleSignUpError: 'Google Sign-Up error: ${error}'
 googleSignUpSuccessful: Successfully signed up with Google
-hideOtherPlans: Hide other plans
 homeTitle: Home
-horoscopeNewsletter: Daily and monthly horoscope newsletter
 invalidEmail: Please enter a valid email address
 invalidResetToken: Invalid or expired reset token
 italian: Italian
@@ -190,18 +186,13 @@ lastName: Last name
 lastQuarter: Last quarter
 lightMode: Light
 loadingImage: Loading image...
-loadingSubscriptions: Loading subscriptions...
 login: Login
 loginRequiredForFullReading: Please login to get your complete reading
-loginRequiredForSubscription: Sign in or create an account to subscribe
 loginSuccessful: Login successful!
 loginToAccount: Login to your account
 logout: Logout
 logoutSuccessful: Logout successful
 lunarPhase: Lunar phase
-manageSubscription: Manage subscription
-moneyBackGuarantee: 30-day money-back guarantee
-monthPeriod: month
 monthly: Monthly
 monthlyPredictions: Monthly predictions
 monthlyPredictionsContent: Your monthly astrological predictions.
@@ -223,8 +214,6 @@ newMoon: New moon
 newPassword: New password
 newsletterType: Newsletter type
 next: Next
-nextRenewal: Next renewal
-noActiveSubscription: No subscription
 noNewsletterSubscriptions: No active horoscope by email
 noResultsFound: No results found
 noSavedAnalyses: No saved analyses
@@ -240,7 +229,6 @@ noSavedMonthlyTransitsDescription: Monthly transits you generate will appear her
 noSavedSynastries: No saved synastries
 noSavedSynastriesDescription: Synastries you create will appear here.
 notProvided: Not provided
-oneMonthFree: 1 month FREE
 oneMoreChartNeeded: You have one chart. Create a second for synastry
 or: OR
 password: Password
@@ -267,17 +255,8 @@ pleaseSelectBirthPlace: Please select a birth place
 pleaseSelectBirthTime: Please select birth time
 pleaseSelectDate: Please select a date
 pleaseSelectLocation: Please select a location
-portalReturnMessage: You can close this window and return to the app.
-portalReturnTitle: Done
 predictionsTitle: Forecast
 preferences: Preferences
-premiumAnnual: Premium - annual
-premiumMonthly: Premium - monthly
-premiumRequiredForDailyTransit: Premium subscription required to generate daily transit readings
-premiumRequiredForMonthlyTransit: Premium subscription required to generate monthly transit readings
-premiumRequiredForRegeneration: To regenerate this reading in another language you need a premium subscription
-premiumRequiredForSynastry: Premium subscription required to create couple compatibility analyses
-premiumSemiannual: Premium - semiannual
 preparingReading: Preparing reading...
 previewDescription: Sign in or create an account to access your complete reading
 previewTitle: Your birth chart awaits
@@ -286,12 +265,10 @@ processingUnsubscribeRequest: Processing unsubscribe request...
 profile: Profile
 profileTitle: Profile
 profileUpdatedSuccessfully: Profile updated successfully
-reactivateSubscription: Reactivate
 read: Read
 readingAvailable: Reading available
 readingGeneratedIn: This reading was generated in ${language}
 readingGeneratedSuccessfully: Reading generated successfully!
-recommendedPlan: BEST VALUE
 regenerateInLanguage: Regenerate in ${language}
 regenerateReading: Regenerate reading
 register: Register
@@ -305,13 +282,8 @@ resendEmail: Resend email
 resetLinkSent: We've sent a password reset link to ${email}
 resetPassword: Reset password
 resetPasswordTitle: Reset your password
-restorePurchases: Restore purchases
 retry: Retry
 save: Save
-save20Percent: Save 20%
-save33Percent: Save 33%
-save40Percent: Save 40%
-saveAmount: SAVE ${amount}/YEAR
 saveChanges: Save changes
 savePassword: Save password
 savePdfDialogTitle: Save PDF
@@ -327,7 +299,6 @@ selectChart: Select chart
 selectDate: Select Date
 selectLocation: Select location
 selectMonth: Select Month
-semiannual: Semiannual
 sendConfirmationLink: Send confirmation link
 sendLink: Send link
 sendResetLink: Send reset link
@@ -337,42 +308,14 @@ setPassword: Set password
 setPasswordDescription: We will send a link to ${email} to choose a password. Then you can also sign in with your email.
 setPasswordNeedsEmail: Add an email to your account first, so we can send you the link to choose a password.
 settingsTitle: Settings
-sevenDaysFreeTrial: 7 days of free trial
 sharePdf: Share PDF
 signIn: Sign in
+signInRequiredForRegeneration: Sign in to generate the reading in this language
 signUp: Sign up
-sixMonthsPeriod: 6 months
-standardAnnual: Standard - annual
-standardMonthly: Standard - monthly
-standardSemiannual: Standard - semiannual
-startFreeSevenDays: START FREE - 7 DAYS
 startNow: Start now
 subscribeSuccess: Successfully subscribed to newsletter
 subscribeToDaily: Subscribe to daily horoscope
 subscribeToMonthly: Subscribe to monthly horoscope
-subscriptionActivated: Subscription activated successfully!
-subscriptionActive: Active
-subscriptionAmount: Amount
-subscriptionCancelledSuccessfully: Subscription cancelled successfully
-subscriptionCancelsOn: Ends on
-subscriptionConfirmationFailed: Failed to confirm subscription. Please contact support
-subscriptionEndDate: Renews on
-subscriptionIncomplete: Payment Incomplete
-subscriptionManagedElsewhere: 'This subscription was purchased outside the App Store: you can manage it on the website'
-subscriptionPastDue: Payment Overdue
-subscriptionPurchasedOnAndroid: 'This subscription was purchased in the Android app: you can manage it there or on the website'
-subscriptionPurchasedOnLinux: 'This subscription was purchased in the Linux app: you can manage it there or on the website'
-subscriptionPurchasedOnWeb: 'This subscription was purchased on the website: you can manage it there'
-subscriptionPurchasedOnWindows: 'This subscription was purchased in the Windows app: you can manage it there or on the website'
-subscriptionRequiredForRegeneration: To regenerate this reading in another language you need a subscription (standard is enough)
-subscriptionStartDate: Started on
-subscriptionSuccessGoHome: Go to home
-subscriptionSuccessMessagePremium: Thank you for your support. You now have access to all features.
-subscriptionSuccessMessageStandard: Thank you for your support. You can now read unlimited birth charts.
-subscriptionSuccessTitle: Welcome to AstroGods!
-subscriptionSuccessTrialInfo: Your 7-day trial has started
-subscriptionTrialing: Trial
-subscriptionUnpaid: Payment Failed
 subtitlePart1: Align
 subtitlePart2: with your
 subtitlePart3: sky
@@ -390,7 +333,6 @@ synastryRemovedFromSaved: Synastry removed from saved
 systemMode: System
 termsOfService: Terms of Service
 theme: Theme
-thenPrice: Then ${price}/${period}
 timeOfBirth: Time of Birth
 transitDate: Transit date
 transitDescription: Transits are the movements of planets that, passing over natal sky positions, activate temporary astrological influences.
@@ -410,15 +352,12 @@ unsubscribeSuccess: Successfully unsubscribed from newsletter
 unsubscribeSuccessMessage: You will no longer receive these emails. You can resubscribe anytime from your account settings.
 unveilHeart: Unveil the heart of a person through their birth chart
 updateNow: Update
-updatePaymentMethod: Update Payment Method
 updateRequired: Just a moment!
 updateSuccess: Newsletter updated successfully
-upgrade: Upgrade to Premium
 userDefinition: Indicates any natural person who uses AstroGods.
 userDefinitionTitle: User (or You)
 userNotFound: User not found
 viewChart: View chart
-viewPlans: View plans
 viewReading: View reading
 visitSource: Visit source
 waningCrescent: Waning crescent
@@ -427,4 +366,3 @@ waxingCrescent: Waxing crescent
 waxingGibbous: Waxing gibbous
 welcomeBack: Welcome back!
 withoutBirthTimeWarning: Without the time of birth the reading will not take the Ascendant into account
-yearPeriod: year

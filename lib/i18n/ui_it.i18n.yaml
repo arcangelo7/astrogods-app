@@ -2,33 +2,22 @@ about: Informazioni
 account: Account
 accountDeleted: Account eliminato con successo
 activeSubscriptionDeleteWarning: |-
-  Hai un abbonamento attivo. Per eliminare il tuo account, il tuo abbonamento verrà prima annullato.
+  Hai un abbonamento attivo. Eliminando l'account lo annulli insieme al tempo che resta nel periodo in corso.
 
   Questa azione non può essere annullata. Tutti i tuoi dati e le analisi salvate saranno eliminati per sempre.
 addEmail: Aggiungi email
 addNewsletter: Aggiungi oroscopo via email
 allNewsletters: Tutte le newsletter
-allPremiumFeatures: Tutte le funzioni Premium
 alreadyHaveAccount: Hai già un account?
 analyzing: ANALIZZANDO...
-annual: Annuale
 anticipateYourDayWithTransits: Anticipa la tua giornata con l'analisi dei transiti
 anticipateYourMonthWithTransits: Anticipa il tuo mese con l'analisi dei transiti
-appleAutoRenewNotice: "L'abbonamento si rinnova automaticamente al prezzo indicato, a meno che tu non lo disdica almeno 24 ore prima della fine del periodo in corso. Il pagamento viene addebitato sul tuo account Apple. Puoi gestirlo o disdirlo dalle impostazioni del tuo account App Store."
-appleSubscriptionDeleteWarning: |-
-  Eliminare l'account non disdice l'abbonamento App Store. Per fermare i rinnovi, disdicilo dalle impostazioni del tuo account App Store.
-
-  Questa azione non può essere annullata. Tutti i tuoi dati e le analisi salvate saranno eliminati per sempre.
 appTitle: AstroGods
 appVersion: Versione App
 at: alle
 authenticationRequired: Autenticazione richiesta
 backToForm: Torna al modulo
 backToLogin: Torna al login
-billedAnnually: Fatturati annualmente
-billedAnnuallyAt: fatturati ${amount}/anno
-billedMonthly: Addebito mensile
-billedSemiannually: Fatturati ogni 6 mesi
 birthChart: Tema natale
 birthChartCreated: Tema natale creato con successo
 birthChartDescription: Il tema natale è la raffigurazione simbolica delle posizioni dei corpi celesti al momento della nascita.
@@ -38,7 +27,6 @@ birthChartNotFound: Tema natale non trovato
 birthChartOf: Tema natale di ${name}
 birthChartPreview: Anteprima tema natale
 birthChartReading: Lettura del tema natale
-birthChartReadings: Letture del tema natale
 birthChartUpdated: Tema natale aggiornato con successo
 birthChartsCountPlural: ${count} temi natali salvati
 birthChartsCountSingular: 1 tema natale salvato
@@ -51,10 +39,7 @@ birthPlace: Luogo di nascita
 birthTime: Ora di nascita
 birthTimeRequired: Inserisci ora o spunta ora sconosciuta
 cancel: Annulla
-cancelSubscriptionAndDelete: Annulla abbonamento ed elimina account
-cancellingSubscription: Cancellazione in corso...
 changePassword: Cambia password
-changePlan: Cambia piano
 chartNotAvailable: Grafico non disponibile.
 chartOnlyMode: Solo grafico, senza lettura
 chartRemovedFromPersonal: Tema rimosso dai personali
@@ -64,17 +49,16 @@ chartsCountPlural: ${count} analisi salvate
 chartsCountSingular: 1 analisi salvata
 checkSpamFolder: Controlla anche la cartella spam o posta indesiderata
 checkYourEmail: Controlla la tua email
-checkoutCancelledMessage: Puoi chiudere questa finestra e tornare all'app
-checkoutCancelledTitle: Checkout annullato
 compatibilityAnalysis: Analisi di Compatibilità
 confirmNewPassword: Conferma nuova password
 confirmPassword: Conferma password
-confirmingSubscription: Conferma dell'abbonamento in corso...
+changeOpenRouterModel: Cambia modello
+clearSearch: Cancella la ricerca
+connectOpenRouter: Collega OpenRouter
 connectionError: Connessione non riuscita. Controlla la rete e riprova.
 connectionTimeout: La richiesta ha impiegato troppo tempo. Riprova.
 continueWithApple: Continua con Apple
 continueWithGoogle: Continua con Google
-couplesChartReadings: Letture del tema di coppia
 create: Crea
 createAccount: Crea il tuo account
 createBirthChart: Crea tema natale
@@ -84,9 +68,7 @@ createSynastry: Crea sinastria
 creating: Creazione in corso...
 currentLocation: Posizione attuale
 currentPassword: Password attuale
-currentPlan: Piano attuale
 daily: Giornaliere
-dailyMonthlyTransits: Transiti giornalieri e mensili
 dailyPredictions: Previsioni del giorno
 dailyPredictionsContent: Le tue previsioni astrologiche giornaliere.
 dailyPredictionsTitle: Previsioni del giorno
@@ -106,19 +88,38 @@ deleteAccountConfirmation: Sei assolutamente sicuro di voler eliminare il tuo ac
 deleteAccountTitle: Elimina Account
 deleteAccountWarning: Questa azione non può essere annullata. Tutti i tuoi dati e le analisi salvate saranno eliminati per sempre.
 deleteConfirmationWord: ELIMINA
-deleteFreeReadingTitle: Eliminare l'unica lettura?
-deleteFreeReadingWarning: Questa è la tua unica lettura salvata. Per generare nuove letture è necessario un abbonamento attivo.
 didntReceiveEmail: Non hai ricevuto l'email?
+disconnectOpenRouter: Scollega
 discoverHeartOfRelationship: Scopri il cuore di una relazione attraverso la sua sinastria
 dontHaveAccount: Non hai un account?
 dontKnowBirthTime: Non conosco l'ora di nascita
 emailAddressCopied: 'Nessuna app email disponibile. Indirizzo copiato negli appunti: ${email}'
-noPurchasesToRestore: Nessun abbonamento App Store da ripristinare
+openRouterAllProviders: Tutti
+openRouterConnected: Il tuo account OpenRouter è collegato
+openRouterConnectedSuccessfully: Account OpenRouter collegato
+openRouterExplanation: "AstroGods scrive le tue letture con il modello che scegli su OpenRouter. Il costo dipende dal modello e da quanto lo usi.\n\nNella nostra esperienza Claude Sonnet 5.5 offre il miglior rapporto qualità-prezzo, ma puoi anche sperimentare con i modelli gratuiti e, quando non ti bastano più, caricare il credito su OpenRouter."
+openRouterModel: Modello
+openRouterEstimateNote: Le stime si basano su una lettura tipica del tema natale.
+openRouterFreeModel: Gratuito
+openRouterModelPickerTitle: Scegli il modello
+openRouterNoModelsFound: Nessun modello corrisponde alla ricerca
+openRouterReadingCost: Circa ${cost} a lettura
+openRouterReadingCostBelow: Meno di ${cost} a lettura
+openRouterRecommended: Consigliato
+openRouterSearchModels: Cerca per nome o fornitore
+openRouterSort: Ordina
+openRouterSortCheapest: Prima i più economici
+openRouterSortName: Per nome
+openRouterSortNewest: Prima i più recenti
+openRouterSortPriciest: Prima i più costosi
+openRouterTokenPrices: 'Per milione di token: ${input} in ingresso, ${output} in uscita'
+openRouterRequiredForRegeneration: Collega il tuo account OpenRouter per generare la lettura in questa lingua
+openRouterTitle: OpenRouter
+paidAccessNotice: Il tuo abbonamento resta attivo fino al ${date} e non si rinnoverà. Da quel giorno AstroGods scriverà le letture tramite OpenRouter, che puoi già collegare qua sotto
 passwordChanged: Password cambiata
 passwordSetupLinkSent: Link inviato a ${email}
 repeatedTimeFirst: La prima volta, durante l'ora legale
 repeatedTimeSecond: La seconda volta, durante l'ora solare
-downgrade: Passa a Standard
 downloadPdf: Scarica PDF
 edit: Modifica
 editBirthChart: Modifica tema natale
@@ -136,15 +137,12 @@ errorLoadingSavedCharts: Errore caricando le analisi salvate
 errorMessageCopied: Messaggio di errore copiato negli appunti
 errorOpeningUrl: Errore nell'aprire l'URL
 errorTitle: Errore
-exploreOtherPlans: Esplora altri piani
-failedToLoadSubscriptions: Impossibile caricare gli abbonamenti
 familyNameRequired: Il cognome è obbligatorio
 finish: Termina
 firstName: Nome
 firstQuarter: Primo quarto
 forSearchTerm: per "${term}"
 forgotPassword: Password dimenticata?
-fourMonthsFree: 4 mesi GRATIS
 fullMoon: Luna piena
 gender: Genere
 genderMan: Uomo
@@ -177,9 +175,7 @@ googleSignInError: 'Errore accesso Google: ${error}'
 googleSignInSuccessful: Accesso con Google completato con successo
 googleSignUpError: 'Errore registrazione Google: ${error}'
 googleSignUpSuccessful: Registrazione con Google completata con successo
-hideOtherPlans: Nascondi altri piani
 homeTitle: Home
-horoscopeNewsletter: Newsletter oroscopo giornaliero e mensile
 invalidEmail: Inserisci un indirizzo email valido
 invalidResetToken: Token di reset non valido o scaduto
 italian: Italiano
@@ -190,18 +186,13 @@ lastName: Cognome
 lastQuarter: Ultimo quarto
 lightMode: Chiaro
 loadingImage: Caricamento immagine...
-loadingSubscriptions: Caricamento abbonamenti...
 login: Accedi
 loginRequiredForFullReading: Accedi per ottenere la tua lettura completa
-loginRequiredForSubscription: Accedi o crea un account per abbonarti
 loginSuccessful: Accesso effettuato con successo!
 loginToAccount: Accedi al tuo account
 logout: Esci
 logoutSuccessful: Logout effettuato con successo
 lunarPhase: Fase lunare
-manageSubscription: Gestisci abbonamento
-moneyBackGuarantee: Garanzia di rimborso di 30 giorni
-monthPeriod: mese
 monthly: Mensile
 monthlyPredictions: Previsioni del mese
 monthlyPredictionsContent: Le tue previsioni astrologiche mensili.
@@ -223,8 +214,6 @@ newMoon: Luna nuova
 newPassword: Nuova password
 newsletterType: Tipo newsletter
 next: Avanti
-nextRenewal: Prossimo rinnovo
-noActiveSubscription: Nessun abbonamento
 noNewsletterSubscriptions: Nessun oroscopo via email attivo
 noResultsFound: Nessun risultato trovato
 noSavedAnalyses: Nessuna analisi salvata
@@ -240,7 +229,6 @@ noSavedMonthlyTransitsDescription: I transiti mensili che generi appariranno qui
 noSavedSynastries: Nessuna sinastria salvata
 noSavedSynastriesDescription: Le sinastrie che crei appariranno qui.
 notProvided: Non fornito
-oneMonthFree: 1 mese GRATIS
 oneMoreChartNeeded: Hai già un tema. Creane un secondo per la sinastria
 or: OPPURE
 password: Password
@@ -267,17 +255,8 @@ pleaseSelectBirthPlace: Seleziona un luogo di nascita
 pleaseSelectBirthTime: Seleziona l'ora di nascita
 pleaseSelectDate: Seleziona una data
 pleaseSelectLocation: Seleziona una località
-portalReturnMessage: Puoi chiudere questa finestra e tornare all'app.
-portalReturnTitle: Fatto
 predictionsTitle: Previsioni
 preferences: Preferenze
-premiumAnnual: Premium - annuale
-premiumMonthly: Premium - mensile
-premiumRequiredForDailyTransit: Abbonamento Premium richiesto per generare letture di transiti giornalieri
-premiumRequiredForMonthlyTransit: Abbonamento Premium richiesto per generare letture di transiti mensili
-premiumRequiredForRegeneration: Per rigenerare questa lettura in un'altra lingua è necessario un abbonamento premium
-premiumRequiredForSynastry: Abbonamento Premium richiesto per creare analisi di coppia
-premiumSemiannual: Premium - semestrale
 preparingReading: Preparazione lettura...
 previewDescription: Accedi o crea un account per la tua lettura completa
 previewTitle: Il tuo tema natale ti attende
@@ -286,12 +265,10 @@ processingUnsubscribeRequest: Elaborazione richiesta di disiscrizione...
 profile: Profilo
 profileTitle: Profilo
 profileUpdatedSuccessfully: Profilo aggiornato con successo
-reactivateSubscription: Riattiva
 read: Leggi
 readingAvailable: Lettura disponibile
 readingGeneratedIn: Questa lettura è stata generata in ${language}
 readingGeneratedSuccessfully: Lettura generata con successo!
-recommendedPlan: MIGLIOR VALORE
 regenerateInLanguage: Rigenera in ${language}
 regenerateReading: Rigenera lettura
 register: Registrati
@@ -305,13 +282,8 @@ resendEmail: Reinvia email
 resetLinkSent: Abbiamo inviato un link per reimpostare la password a ${email}
 resetPassword: Reimposta password
 resetPasswordTitle: Reimposta la tua password
-restorePurchases: Ripristina acquisti
 retry: Riprova
 save: Salva
-save20Percent: Risparmia 20%
-save33Percent: Risparmia 33%
-save40Percent: Risparmia 40%
-saveAmount: RISPARMI ${amount}/ANNO
 saveChanges: Salva modifiche
 savePassword: Salva password
 savePdfDialogTitle: Salva PDF
@@ -327,7 +299,6 @@ selectChart: Seleziona tema
 selectDate: Seleziona data
 selectLocation: Seleziona località
 selectMonth: Seleziona mese
-semiannual: Semestrale
 sendConfirmationLink: Invia link di conferma
 sendLink: Invia link
 sendResetLink: Invia link di reset
@@ -337,42 +308,14 @@ setPassword: Imposta password
 setPasswordDescription: Ti invieremo un link a ${email} per scegliere una password. Poi potrai accedere anche con la tua email.
 setPasswordNeedsEmail: Aggiungi prima un'email al tuo account, così potremo inviarti il link per scegliere una password.
 settingsTitle: Impostazioni
-sevenDaysFreeTrial: 7 giorni di prova gratuita
 sharePdf: Condividi PDF
 signIn: Accedi
+signInRequiredForRegeneration: Accedi per generare la lettura in questa lingua
 signUp: Registrati
-sixMonthsPeriod: 6 mesi
-standardAnnual: Standard - annuale
-standardMonthly: Standard - mensile
-standardSemiannual: Standard - semestrale
-startFreeSevenDays: INIZIA GRATIS - 7 GIORNI
 startNow: Inizia ora
 subscribeSuccess: Iscrizione alla newsletter completata con successo
 subscribeToDaily: Iscriviti all'oroscopo giornaliero
 subscribeToMonthly: Iscriviti all'oroscopo mensile
-subscriptionActivated: Abbonamento attivato con successo!
-subscriptionActive: Attivo
-subscriptionAmount: Importo
-subscriptionCancelledSuccessfully: Abbonamento annullato con successo
-subscriptionCancelsOn: Termina il
-subscriptionConfirmationFailed: Impossibile confermare l'abbonamento. Contatta l'assistenza
-subscriptionEndDate: Si rinnova il
-subscriptionIncomplete: Pagamento Incompleto
-subscriptionManagedElsewhere: 'Questo abbonamento è stato acquistato fuori dall''App Store: puoi gestirlo dal sito'
-subscriptionPastDue: Pagamento Scaduto
-subscriptionPurchasedOnAndroid: 'Questo abbonamento è stato acquistato nell''app per Android: puoi gestirlo da lì o dal sito'
-subscriptionPurchasedOnLinux: 'Questo abbonamento è stato acquistato nell''app per Linux: puoi gestirlo da lì o dal sito'
-subscriptionPurchasedOnWeb: 'Questo abbonamento è stato acquistato sul sito: puoi gestirlo da lì'
-subscriptionPurchasedOnWindows: 'Questo abbonamento è stato acquistato nell''app per Windows: puoi gestirlo da lì o dal sito'
-subscriptionRequiredForRegeneration: Per rigenerare questa lettura in un'altra lingua è necessario un abbonamento (va bene anche lo standard)
-subscriptionStartDate: Iniziato il
-subscriptionSuccessGoHome: Vai alla home
-subscriptionSuccessMessagePremium: Grazie per il tuo supporto. Ora hai accesso a tutte le funzionalità.
-subscriptionSuccessMessageStandard: Grazie per il tuo supporto. Ora puoi leggere infiniti temi natali.
-subscriptionSuccessTitle: Benvenuto in AstroGods!
-subscriptionSuccessTrialInfo: Il tuo periodo di prova di 7 giorni è iniziato
-subscriptionTrialing: Prova
-subscriptionUnpaid: Pagamento Fallito
 subtitlePart1: Allineati
 subtitlePart2: al tuo
 subtitlePart3: cielo
@@ -390,7 +333,6 @@ synastryRemovedFromSaved: Sinastria rimossa dalle salvate
 systemMode: Sistema
 termsOfService: Termini di Servizio
 theme: Tema
-thenPrice: Poi ${price}/${period}
 timeOfBirth: Ora di Nascita
 transitDate: Data del transito
 transitDescription: I transiti sono i movimenti dei pianeti che, passando sulle posizioni del cielo natale, attivano influenze astrologiche temporanee.
@@ -410,15 +352,12 @@ unsubscribeSuccess: Cancellazione dalla newsletter completata con successo
 unsubscribeSuccessMessage: Non riceverai più queste email. Puoi iscriverti nuovamente dalle impostazioni del tuo account.
 unveilHeart: Scopri il cuore di una persona attraverso il suo tema di nascita
 updateNow: Aggiorna
-updatePaymentMethod: Aggiorna Metodo di Pagamento
 updateRequired: Un attimo!
 updateSuccess: Newsletter aggiornata con successo
-upgrade: Passa a Premium
 userDefinition: Indica qualsiasi persona fisica che utilizzi AstroGods.
 userDefinitionTitle: Utente (o Tu)
 userNotFound: Utente non trovato
 viewChart: Visualizza grafico
-viewPlans: Visualizza piani
 viewReading: Visualizza lettura
 visitSource: Apri fonte
 waningCrescent: Luna calante
@@ -427,4 +366,3 @@ waxingCrescent: Luna crescente
 waxingGibbous: Gibbosa crescente
 welcomeBack: Bentornato!
 withoutBirthTimeWarning: Senza l'ora di nascita la lettura non prenderà in considerazione l'Ascendente
-yearPeriod: anno

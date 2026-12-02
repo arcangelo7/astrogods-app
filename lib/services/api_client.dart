@@ -484,24 +484,6 @@ class ApiClient {
     }
   }
 
-  Future<Map<String, dynamic>> getSubscriptionStatus() async {
-    return await get('/subscription-status');
-  }
-
-  Future<Map<String, dynamic>> createPortalSession({
-    String? priceId,
-    String? returnUrl,
-  }) async {
-    final body = <String, dynamic>{};
-    if (priceId != null) {
-      body['price_id'] = priceId;
-    }
-    if (returnUrl != null) {
-      body['return_url'] = returnUrl;
-    }
-    return await post('/create-portal-session', body: body);
-  }
-
   void dispose() {
     _client.close();
   }
@@ -522,7 +504,9 @@ class ApiException implements Exception {
 
   String get userMessage => message;
 
-  bool get isSubscriptionError => errorKey?.startsWith('subscription.') == true;
+  bool get isOpenRouterRequired =>
+      errorKey == 'openrouter.not_connected' ||
+      errorKey == 'openrouter.sign_in_required';
 
   @override
   String toString() =>

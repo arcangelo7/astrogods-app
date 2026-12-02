@@ -44,9 +44,10 @@ faq6Question: Perché l'Astrologia egizia?
 faq7Answer: 'No. Gli elementi astrologici hanno molteplici significati simbolici e declinarli nell''ambito di una determinata costituzione energetica richiede uno scambio tra anime, cuori e sensibilità. Inoltre, il Tema Natale rivela le potenzialità di una persona, ma non quanto queste siano state sviluppate o trascese: due individui con temi identici possono vivere in modi radicalmente diversi. Solo un astrologo, conoscendo la persona, può calibrare l''interpretazione.'
 faq7Question: Questa app sostituisce il confronto con un astrologo?
 faqNotSeriousSectionTitle: Cose non serie
-faqRefundAnswerAfter: ' e ti rimborsiamo. Ti chiederemo cosa è andato storto perché vogliamo migliorare, ma non sei obbligato a rispondere.'
-faqRefundAnswerBefore: 'Sì. Scrivi a '
-faqRefundQuestion: Non mi è piaciuto il servizio, posso ottenere un rimborso?
+faqOpenRouterCostAnswer: 'OpenRouter funziona a consumo: aggiungi credito al tuo account e ogni lettura ne usa una piccola parte. Il costo dipende dal modello che scegli e dalla lunghezza della lettura; OpenRouter indica le tariffe di ogni modello sul proprio sito. Puoi anche fissare un limite di spesa sulla chiave. Ad AstroGods non va nulla.'
+faqOpenRouterCostQuestion: Quanto costa una lettura?
+faqOpenRouterWhyAnswer: AstroGods è gratuito e non vende nulla. Per comporre le interpretazioni in una lettura usa un modello linguistico e ogni richiesta a un modello ha un costo. Collegando il tuo account OpenRouter paghi quel costo direttamente a OpenRouter e scegli il modello che preferisci. La tua chiave resta cifrata sui nostri server e puoi scollegarla quando vuoi.
+faqOpenRouterWhyQuestion: Perché mi serve un account OpenRouter?
 faqSectionTitle: Domande frequenti
 faqSeriousSectionTitle: Cose serie
 missionSectionTitle: La nostra missione

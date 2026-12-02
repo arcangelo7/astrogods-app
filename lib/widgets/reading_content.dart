@@ -22,7 +22,7 @@ class ReadingContent extends StatelessWidget {
   final Reading? readingModel;
   final DailyTransitReading? dailyTransit;
   final MonthlyTransitReading? monthlyTransit;
-  final bool isSubscriptionRequired;
+  final bool isOpenRouterRequired;
 
   const ReadingContent({
     super.key,
@@ -39,7 +39,7 @@ class ReadingContent extends StatelessWidget {
     this.readingModel,
     this.dailyTransit,
     this.monthlyTransit,
-    this.isSubscriptionRequired = false,
+    this.isOpenRouterRequired = false,
   });
 
   Widget _buildPdfDownloadWidget() {
@@ -84,7 +84,7 @@ class ReadingContent extends StatelessWidget {
         !isGenerating &&
         !hasError) {
       return emptyStateWidget ?? const SizedBox.shrink();
-    } else if (hasError && !isGenerating && !isSubscriptionRequired) {
+    } else if (hasError && !isGenerating && !isOpenRouterRequired) {
       return errorStateBuilder(error!);
     } else {
       return Column(

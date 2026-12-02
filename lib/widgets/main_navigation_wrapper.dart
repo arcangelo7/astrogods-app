@@ -225,14 +225,6 @@ class MainNavigationWrapper extends StatelessWidget {
             },
           ),
           ListTile(
-            leading: const Icon(Icons.payment_outlined),
-            title: Text(Translations.of(context).ui.viewPlans),
-            onTap: () {
-              Navigator.pop(context);
-              context.push('/subscription-plans');
-            },
-          ),
-          ListTile(
             leading: const Icon(Icons.settings_outlined),
             title: Text(Translations.of(context).ui.settingsTitle),
             onTap: () {

@@ -120,14 +120,17 @@ class Translations$about$en {
 	/// en: 'Not serious stuff'
 	String get faqNotSeriousSectionTitle => 'Not serious stuff';
 
-	/// en: ' and we'll refund you. We'll ask what went wrong because we want to improve, but you don't have to answer.'
-	String get faqRefundAnswerAfter => ' and we\'ll refund you. We\'ll ask what went wrong because we want to improve, but you don\'t have to answer.';
+	/// en: 'OpenRouter works on a pay-per-use basis: you add credit to your account and each reading uses a small part of it. The cost depends on the model you choose and on the length of the reading; OpenRouter lists the rates of every model on its site. You can also set a spending limit on the key. AstroGods keeps none of it.'
+	String get faqOpenRouterCostAnswer => 'OpenRouter works on a pay-per-use basis: you add credit to your account and each reading uses a small part of it. The cost depends on the model you choose and on the length of the reading; OpenRouter lists the rates of every model on its site. You can also set a spending limit on the key. AstroGods keeps none of it.';
 
-	/// en: 'Yes. Email '
-	String get faqRefundAnswerBefore => 'Yes. Email ';
+	/// en: 'How much does a reading cost?'
+	String get faqOpenRouterCostQuestion => 'How much does a reading cost?';
 
-	/// en: 'I didn't like the service, can I get a refund?'
-	String get faqRefundQuestion => 'I didn\'t like the service, can I get a refund?';
+	/// en: 'AstroGods is free and sells nothing. To assemble the interpretations into a reading it uses a language model, and every request to a model has a cost. When you connect your OpenRouter account, you pay that cost directly to OpenRouter and choose the model you prefer. Your key stays encrypted on our servers and you can disconnect it whenever you want.'
+	String get faqOpenRouterWhyAnswer => 'AstroGods is free and sells nothing. To assemble the interpretations into a reading it uses a language model, and every request to a model has a cost. When you connect your OpenRouter account, you pay that cost directly to OpenRouter and choose the model you prefer. Your key stays encrypted on our servers and you can disconnect it whenever you want.';
+
+	/// en: 'Why do I need an OpenRouter account?'
+	String get faqOpenRouterWhyQuestion => 'Why do I need an OpenRouter account?';
 
 	/// en: 'Frequently asked questions'
 	String get faqSectionTitle => 'Frequently asked questions';
@@ -909,47 +912,11 @@ class Translations$legal$en {
 	/// en: 'Users may report any disputes to the Owner, who will seek to resolve them amicably.'
 	String get amicableDisputeResolution => 'Users may report any disputes to the Owner, who will seek to resolve them amicably.';
 
-	/// en: 'The Anthropic API gives access to Claude, the language model by Anthropic PBC that AstroGods uses to write the text of the readings.'
-	String get anthropicApiDescription => 'The Anthropic API gives access to Claude, the language model by Anthropic PBC that AstroGods uses to write the text of the readings.';
+	/// en: 'The secret code that OpenRouter issues when the User connects their account to AstroGods. It lets AstroGods send requests to OpenRouter on the User's behalf, charged to the User's OpenRouter account.'
+	String get apiKeyDefinition => 'The secret code that OpenRouter issues when the User connects their account to AstroGods. It lets AstroGods send requests to OpenRouter on the User\'s behalf, charged to the User\'s OpenRouter account.';
 
-	/// en: 'Anthropic API'
-	String get anthropicApiName => 'Anthropic API';
-
-	/// en: 'The App Store is Apple's service for buying apps and subscriptions. For subscriptions bought on iPhone, iPad and Mac, Apple handles the payment and shares with AstroGods only the details of the purchased subscription, such as the product, the dates and the transaction identifier.'
-	String get appStoreDescription => 'The App Store is Apple\'s service for buying apps and subscriptions. For subscriptions bought on iPhone, iPad and Mac, Apple handles the payment and shares with AstroGods only the details of the purchased subscription, such as the product, the dates and the transaction identifier.';
-
-	/// en: 'AstroGods or certain Products sold on AstroGods must be purchased through a third-party app store. To make such purchases, Users are asked to follow the instructions in the relevant app store (for example "Apple App Store" or "Google Play"). This information may vary depending on the specific device used.'
-	String get appStorePurchases => 'AstroGods or certain Products sold on AstroGods must be purchased through a third-party app store. To make such purchases, Users are asked to follow the instructions in the relevant app store (for example "Apple App Store" or "Google Play"). This information may vary depending on the specific device used.';
-
-	/// en: 'Therefore, Users who make purchases through such third-party online stores are asked to carefully read and accept the related terms and conditions of sale.'
-	String get appStoreTermsAcceptance => 'Therefore, Users who make purchases through such third-party online stores are asked to carefully read and accept the related terms and conditions of sale.';
-
-	/// en: 'Unless otherwise specified, purchases made through third-party online stores are also subject to the terms and conditions of such third parties, such as the [App Store terms](https://www.apple.com/legal/internet-services/itunes/) and the [Google Play terms](https://play.google.com/about/play-terms/). Such terms and conditions prevail in any case of inconsistency or conflict with respect to these Terms.'
-	String get appStoreTermsPrecedence => 'Unless otherwise specified, purchases made through third-party online stores are also subject to the terms and conditions of such third parties, such as the [App Store terms](https://www.apple.com/legal/internet-services/itunes/) and the [Google Play terms](https://play.google.com/about/play-terms/). Such terms and conditions prevail in any case of inconsistency or conflict with respect to these Terms.';
-
-	/// en: 'subscriptions automatically renew for the same duration unless the User communicates cancellation at least 24 hours before the expiration of the current subscription period;'
-	String get appleAccountAutoRenewal => 'subscriptions automatically renew for the same duration unless the User communicates cancellation at least 24 hours before the expiration of the current subscription period;';
-
-	/// en: 'subscriptions can be managed or canceled directly through the User's [Apple App Store account settings](https://apps.apple.com/account/subscriptions).'
-	String get appleAccountManagement => 'subscriptions can be managed or canceled directly through the User\'s [Apple App Store account settings](https://apps.apple.com/account/subscriptions).';
-
-	/// en: 'any payment due will be charged to the Apple account;'
-	String get appleAccountPayment => 'any payment due will be charged to the Apple account;';
-
-	/// en: 'refunds for purchases made through the App Store are handled by Apple and must be requested from Apple through [its procedure](https://reportaproblem.apple.com).'
-	String get appleAccountRefunds => 'refunds for purchases made through the App Store are handled by Apple and must be requested from Apple through [its procedure](https://reportaproblem.apple.com).';
-
-	/// en: 'all fees or payments due for renewal will be charged within 24 hours before the expiration of the current period;'
-	String get appleAccountRenewalCharges => 'all fees or payments due for renewal will be charged within 24 hours before the expiration of the current period;';
-
-	/// en: 'Users can subscribe to a Product using the Apple Account associated with their Apple App Store account through the related procedure on AstroGods. In doing so, Users acknowledge and accept that:'
-	String get appleAccountSubscriptions => 'Users can subscribe to a Product using the Apple Account associated with their Apple App Store account through the related procedure on AstroGods. In doing so, Users acknowledge and accept that:';
-
-	/// en: 'Subscriptions managed through Apple Account'
-	String get appleAccountSubscriptionsTitle => 'Subscriptions managed through Apple Account';
-
-	/// en: 'The above prevails over any conflicting or divergent provision of the Terms.'
-	String get appleTermsPrecedence => 'The above prevails over any conflicting or divergent provision of the Terms.';
+	/// en: 'API key'
+	String get apiKeyDefinitionTitle => 'API key';
 
 	/// en: 'Applicable Law'
 	String get applicableLaw => 'Applicable Law';
@@ -1008,23 +975,14 @@ class Translations$legal$en {
 	/// en: 'Registration and authentication'
 	String get authenticationTitle => 'Registration and authentication';
 
-	/// en: 'Automatic Renewal'
-	String get automaticRenewal => 'Automatic Renewal';
-
-	/// en: 'Subscriptions renew automatically when they expire and are charged to the payment method used for the purchase: the method chosen at checkout for purchases through Stripe, or the Apple Account for purchases through the App Store.'
-	String get automaticRenewalPolicy => 'Subscriptions renew automatically when they expire and are charged to the payment method used for the purchase: the method chosen at checkout for purchases through Stripe, or the Apple Account for purchases through the App Store.';
-
 	/// en: 'Backend API'
 	String get backendApi => 'Backend API';
 
-	/// en: 'To write readings, AstroGods replaces the names of the people in the charts with a placeholder. The services below receive only the planetary positions calculated from the birth data, the language of the reading and the grammatical gender to use in the text, if the User gave one. Giving a gender is optional; without it, the reading uses neutral wording, with no gendered agreement. They receive no names, birth dates or birth places, and no data that identifies the User or the people in the charts. AstroGods puts the real names back into the text on its own servers.'
-	String get backendApiDescription => 'To write readings, AstroGods replaces the names of the people in the charts with a placeholder. The services below receive only the planetary positions calculated from the birth data, the language of the reading and the grammatical gender to use in the text, if the User gave one. Giving a gender is optional; without it, the reading uses neutral wording, with no gendered agreement. They receive no names, birth dates or birth places, and no data that identifies the User or the people in the charts. AstroGods puts the real names back into the text on its own servers.';
+	/// en: 'To write a reading, AstroGods sends a request through the OpenRouter account the User has connected, and OpenRouter forwards it to the provider of the chosen LLM. Before sending, AstroGods replaces the names of the people in the charts with a placeholder. The request carries only the planetary positions calculated from the birth data, the language of the reading and the grammatical gender to use in the text, if the User gave one. Giving a gender is optional; without it, the reading uses neutral wording, with no gendered agreement. OpenRouter and the LLM providers receive no names, birth dates or birth places, and no data that identifies the User or the people in the charts. AstroGods puts the real names back into the text on its own servers. When the User connects their OpenRouter account to AstroGods, OpenRouter issues an API key that lets AstroGods write readings at the User's expense. AstroGods stores this key on its servers, encrypted, together with the LLM the User chose. The key never reaches the app and serves only the User's own readings and newsletters. AstroGods keeps both until the User disconnects OpenRouter or deletes their account, and the User can also revoke the key from their OpenRouter account at any time.'
+	String get backendApiDescription => 'To write a reading, AstroGods sends a request through the OpenRouter account the User has connected, and OpenRouter forwards it to the provider of the chosen LLM. Before sending, AstroGods replaces the names of the people in the charts with a placeholder. The request carries only the planetary positions calculated from the birth data, the language of the reading and the grammatical gender to use in the text, if the User gave one. Giving a gender is optional; without it, the reading uses neutral wording, with no gendered agreement. OpenRouter and the LLM providers receive no names, birth dates or birth places, and no data that identifies the User or the people in the charts. AstroGods puts the real names back into the text on its own servers.\n\nWhen the User connects their OpenRouter account to AstroGods, OpenRouter issues an API key that lets AstroGods write readings at the User\'s expense. AstroGods stores this key on its servers, encrypted, together with the LLM the User chose. The key never reaches the app and serves only the User\'s own readings and newsletters. AstroGods keeps both until the User disconnects OpenRouter or deletes their account, and the User can also revoke the key from their OpenRouter account at any time.';
 
 	/// en: 'Backend API'
 	String get backendApiTitle => 'Backend API';
-
-	/// en: 'Billing address'
-	String get billingAddress => 'Billing address';
 
 	/// en: 'in a binding manner. Capitalized terms are defined in the relevant section of this document.'
 	String get bindingManner => 'in a binding manner. Capitalized terms are defined in the relevant section of this document.';
@@ -1038,11 +996,8 @@ class Translations$legal$en {
 	/// en: 'Browser settings'
 	String get browserSettingsTitle => 'Browser settings';
 
-	/// en: 'Cancellation'
-	String get cancellation => 'Cancellation';
-
-	/// en: 'If the cancellation notice reaches the Owner before the subscription renewal date, the termination will take effect at the end of the current period.'
-	String get cancellationEffectiveTiming => 'If the cancellation notice reaches the Owner before the subscription renewal date, the termination will take effect at the end of the current period.';
+	/// en: 'Chosen LLM'
+	String get chosenModel => 'Chosen LLM';
 
 	/// en: 'Common Provisions'
 	String get commonProvisions => 'Common Provisions';
@@ -1059,8 +1014,8 @@ class Translations$legal$en {
 	/// en: 'Competent Jurisdiction'
 	String get competentJurisdiction => 'Competent Jurisdiction';
 
-	/// en: 'Users may address a complaint to the [Owner's email address](mailto:contact@astrogods.it) indicated in this document, including a brief description and, if applicable, details of the affected order, purchase, or account.'
-	String get complaintProcedure => 'Users may address a complaint to the [Owner\'s email address](mailto:contact@astrogods.it) indicated in this document, including a brief description and, if applicable, details of the affected order, purchase, or account.';
+	/// en: 'Users may address a complaint to the [Owner's email address](mailto:contact@astrogods.it) indicated in this document, including a brief description and, if applicable, details of the account concerned.'
+	String get complaintProcedure => 'Users may address a complaint to the [Owner\'s email address](mailto:contact@astrogods.it) indicated in this document, including a brief description and, if applicable, details of the account concerned.';
 
 	/// en: 'Our cookie policy complies with EU data protection standards. We do not use tracking tools for statistics or advertising and do not share your data with advertisers. To learn how we process your personal data, consult the [Privacy Policy](/privacy-policy).'
 	String get complianceContent => 'Our cookie policy complies with EU data protection standards. We do not use tracking tools for statistics or advertising and do not share your data with advertisers. To learn how we process your personal data, consult the [Privacy Policy](/privacy-policy).';
@@ -1101,23 +1056,8 @@ class Translations$legal$en {
 	/// en: 'Contract Assignment'
 	String get contractAssignment => 'Contract Assignment';
 
-	/// en: 'Order submission by the user determines the conclusion of the contract and gives rise to the User's obligation to pay the price, taxes and any additional charges and expenses, as specified in the order page.'
-	String get contractConclusion => 'Order submission by the user determines the conclusion of the contract and gives rise to the User\'s obligation to pay the price, taxes and any additional charges and expenses, as specified in the order page.';
-
-	/// en: 'Contract Duration'
-	String get contractDuration => 'Contract Duration';
-
-	/// en: 'Contract Duration'
-	String get contractDurationSection => 'Contract Duration';
-
 	/// en: 'The Owner reserves the right to transfer, assign, dispose of, novate, or subcontract any or all rights and obligations under these Terms, having regard for the legitimate interests of Users.'
 	String get contractTransferRight => 'The Owner reserves the right to transfer, assign, dispose of, novate, or subcontract any or all rights and obligations under these Terms, having regard for the legitimate interests of Users.';
-
-	/// en: 'The Owner grants Users the contractual right to withdraw from the purchase contract according to the terms and conditions set out in the [relevant section of AstroGods](/subscription-plans) within 30 days of the conclusion of the contract. For purchases made through the App Store, [Apple's refund procedure](https://reportaproblem.apple.com) applies.'
-	String get contractualWithdrawalRight => 'The Owner grants Users the contractual right to withdraw from the purchase contract according to the terms and conditions set out in the [relevant section of AstroGods](/subscription-plans) within 30 days of the conclusion of the contract. For purchases made through the App Store, [Apple\'s refund procedure](https://reportaproblem.apple.com) applies.';
-
-	/// en: 'Contractual withdrawal right'
-	String get contractualWithdrawalRightTitle => 'Contractual withdrawal right';
 
 	/// en: 'Cookie Policy'
 	String get cookiePolicy => 'Cookie Policy';
@@ -1125,8 +1065,8 @@ class Translations$legal$en {
 	/// en: 'AstroGods only uses the cookies and browser storage needed for it to work and no tracking tools for statistics or advertising. To learn more, consult the [Cookie Policy](/cookie-policy).'
 	String get cookiePolicyContent => 'AstroGods only uses the cookies and browser storage needed for it to work and no tracking tools for statistics or advertising. To learn more, consult the [Cookie Policy](/cookie-policy).';
 
-	/// en: 'Last modified: October 19, 2026'
-	String get cookiePolicyLastModified => 'Last modified: October 19, 2026';
+	/// en: 'Last modified: December 1, 2026'
+	String get cookiePolicyLastModified => 'Last modified: December 1, 2026';
 
 	/// en: 'Cookie Policy'
 	String get cookiePolicyPageTitle => 'Cookie Policy';
@@ -1155,8 +1095,8 @@ class Translations$legal$en {
 	/// en: 'Data Controller email address: '
 	String get dataControllerEmailLabel => 'Data Controller email address: ';
 
-	/// en: 'Arcangelo Massari, Via Ugo La Malfa 7, 40064 Ozzano dell'Emilia (BO), Italy'
-	String get dataControllerName => 'Arcangelo Massari, Via Ugo La Malfa 7, 40064 Ozzano dell\'Emilia (BO), Italy';
+	/// en: 'Arcangelo Massari'
+	String get dataControllerName => 'Arcangelo Massari';
 
 	/// en: 'Data Controller'
 	String get dataControllerSection => 'Data Controller';
@@ -1191,26 +1131,11 @@ class Translations$legal$en {
 	/// en: 'Definitions and Legal References'
 	String get definitionsSection => 'Definitions and Legal References';
 
-	/// en: 'Delivery'
-	String get delivery => 'Delivery';
-
-	/// en: 'However, the additional cost arising from the choice of a particular delivery method other than the cheapest standard delivery offered by the Owner will remain the User's responsibility.'
-	String get deliveryCostException => 'However, the additional cost arising from the choice of a particular delivery method other than the cheapest standard delivery offered by the Owner will remain the User\'s responsibility.';
-
-	/// en: 'Delivery of Digital Content'
-	String get deliveryOfDigitalContent => 'Delivery of Digital Content';
-
-	/// en: 'Delivery'
-	String get deliverySection => 'Delivery';
-
 	/// en: 'Device identifiers'
 	String get deviceIdentifiers => 'Device identifiers';
 
 	/// en: 'Device information'
 	String get deviceInformation => 'Device information';
-
-	/// en: 'Users acknowledge and accept that, to download and/or use the Product, the chosen device(s) and their respective software (including operating systems) must be legal, commonly used, updated and in line with current market standards.'
-	String get deviceRequirements => 'Users acknowledge and accept that, to download and/or use the Product, the chosen device(s) and their respective software (including operating systems) must be legal, commonly used, updated and in line with current market standards.';
 
 	/// en: 'Differentiated licensing for content'
 	String get differentiatedLicensing => 'Differentiated licensing for content';
@@ -1220,12 +1145,6 @@ class Translations$legal$en {
 
 	/// en: 'The contents of AstroGods are subject to three distinct licensing regimes:'
 	String get differentiatedLicensingText => 'The contents of AstroGods are subject to three distinct licensing regimes:';
-
-	/// en: 'Unless otherwise specified, astrological content purchased on AstroGods consists of textual interpretations and analyses (including birth chart analyses, predictions, and compatibility reports) delivered digitally through the online application interface. AstroGods functions primarily as an online service accessible through web browsers and mobile applications.'
-	String get digitalContentDeliveryDetails => 'Unless otherwise specified, astrological content purchased on AstroGods consists of textual interpretations and analyses (including birth chart analyses, predictions, and compatibility reports) delivered digitally through the online application interface. AstroGods functions primarily as an online service accessible through web browsers and mobile applications.';
-
-	/// en: 'In the case of contracts for the purchase of digital content not provided on a material medium, the withdrawal deadline expires 14 days after the day of conclusion of the contract, unless the User has waived the right of withdrawal.'
-	String get digitalContentWithdrawalDeadline => 'In the case of contracts for the purchase of digital content not provided on a material medium, the withdrawal deadline expires 14 days after the day of conclusion of the contract, unless the User has waived the right of withdrawal.';
 
 	/// en: 'Direct registration'
 	String get directRegistration => 'Direct registration';
@@ -1241,12 +1160,6 @@ class Translations$legal$en {
 
 	/// en: 'In such cases, do not hesitate to contact us.'
 	String get doNotHesitateContact => 'In such cases, do not hesitate to contact us.';
-
-	/// en: 'Users acknowledge and accept that the possibility of downloading the purchased Product may be limited in time and space.'
-	String get downloadLimitations => 'Users acknowledge and accept that the possibility of downloading the purchased Product may be limited in time and space.';
-
-	/// en: 'Effects of withdrawal'
-	String get effectsOfWithdrawal => 'Effects of withdrawal';
 
 	/// en: 'AstroGods sends service emails, such as password recovery and email change confirmation, and, if the User subscribes, newsletters with the daily and monthly horoscope. The emails are sent from an AstroGods mail server hosted by IONOS SE.'
 	String get emailSendingDescription => 'AstroGods sends service emails, such as password recovery and email change confirmation, and, if the User subscribes, newsletters with the daily and monthly horoscope. The emails are sent from an AstroGods mail server hosted by IONOS SE.';
@@ -1272,9 +1185,6 @@ class Translations$legal$en {
 	/// en: 'Exception for Consumers in Europe'
 	String get europeanConsumerExceptionTitle => 'Exception for Consumers in Europe';
 
-	/// en: 'Where none of the exceptions listed below apply, Users acting as European Consumers have the legal right to withdraw from contracts concluded online (distance contracts) within the time period specified below for any reason and without justification.'
-	String get europeanConsumersWithdrawal => 'Where none of the exceptions listed below apply, Users acting as European Consumers have the legal right to withdraw from contracts concluded online (distance contracts) within the time period specified below for any reason and without justification.';
-
 	/// en: 'Applies when the User, regardless of nationality, is located in the European Union.'
 	String get europeanDefinition => 'Applies when the User, regardless of nationality, is located in the European Union.';
 
@@ -1290,26 +1200,14 @@ class Translations$legal$en {
 	/// en: 'European Users'
 	String get europeanUsersTitle => 'European Users';
 
-	/// en: 'Exclusive jurisdiction to hear any dispute arising from or in connection with the Terms belongs to the court of the place where the Owner is established, as indicated in the relevant section of this document.'
-	String get exclusiveJurisdiction => 'Exclusive jurisdiction to hear any dispute arising from or in connection with the Terms belongs to the court of the place where the Owner is established, as indicated in the relevant section of this document.';
-
-	/// en: 'Exercise of the right of withdrawal'
-	String get exerciseOfWithdrawalRight => 'Exercise of the right of withdrawal';
+	/// en: 'Exclusive jurisdiction to hear any dispute arising from or in connection with the Terms belongs to the Italian court competent for the place where the Owner is established.'
+	String get exclusiveJurisdiction => 'Exclusive jurisdiction to hear any dispute arising from or in connection with the Terms belongs to the Italian court competent for the place where the Owner is established.';
 
 	/// en: 'Access to External Resources'
 	String get externalResources => 'Access to External Resources';
 
 	/// en: 'Through AstroGods, Users may have access to resources provided by third parties. Users acknowledge and accept that the Owner has no control over such resources.'
 	String get externalResourcesDisclaimer => 'Through AstroGods, Users may have access to resources provided by third parties. Users acknowledge and accept that the Owner has no control over such resources.';
-
-	/// en: 'Once the subscription duration has ended, the Product will no longer be accessible.'
-	String get fixedTermSubscriptionEnd => 'Once the subscription duration has ended, the Product will no longer be accessible.';
-
-	/// en: 'Paid fixed-term subscriptions start from the day the Owner receives payment and remain active for the duration of the subscription chosen by the User.'
-	String get fixedTermSubscriptionText => 'Paid fixed-term subscriptions start from the day the Owner receives payment and remain active for the duration of the subscription chosen by the User.';
-
-	/// en: 'Fixed-term Subscriptions'
-	String get fixedTermSubscriptions => 'Fixed-term Subscriptions';
 
 	/// en: 'damages or losses arising from interruptions or malfunctions of AstroGods due to force majeure or unforeseen and unforeseeable events and, in any case, independent of the will and beyond the control of the Owner, such as, by way of example only, failures or interruptions of telephone or electrical lines, Internet connection and/or other means of transmission, inaccessibility of websites, strikes, natural disasters, viruses and computer attacks, interruptions in the supply of third-party products, services or applications;'
 	String get forceMAjeureExclusion => 'damages or losses arising from interruptions or malfunctions of AstroGods due to force majeure or unforeseen and unforeseeable events and, in any case, independent of the will and beyond the control of the Owner, such as, by way of example only, failures or interruptions of telephone or electrical lines, Internet connection and/or other means of transmission, inaccessibility of websites, strikes, natural disasters, viruses and computer attacks, interruptions in the supply of third-party products, services or applications;';
@@ -1335,8 +1233,8 @@ class Translations$legal$en {
 	/// en: 'Google OAuth is an authentication service provided by Google Inc.'
 	String get googleOAuthDescription => 'Google OAuth is an authentication service provided by Google Inc.';
 
-	/// en: 'The Terms are governed by the law of the place where the Owner is established, as indicated in the relevant section of this document, regardless of conflict of law rules.'
-	String get governingLaw => 'The Terms are governed by the law of the place where the Owner is established, as indicated in the relevant section of this document, regardless of conflict of law rules.';
+	/// en: 'The Terms are governed by Italian law, regardless of conflict of law rules.'
+	String get governingLaw => 'The Terms are governed by Italian law, regardless of conflict of law rules.';
 
 	/// en: 'Hetzner is a hosting service provided by Hetzner Online GmbH.'
 	String get hetznerDescription => 'Hetzner is a hosting service provided by Hetzner Online GmbH.';
@@ -1383,11 +1281,11 @@ class Translations$legal$en {
 	/// en: 'Without prejudice to the Users' right to bring legal action, in case of disputes concerning the use of AstroGods or the Service, Users are requested to contact the Owner at the [contact details indicated in this document](mailto:contact@astrogods.it).'
 	String get judicialRightsPreservation => 'Without prejudice to the Users\' right to bring legal action, in case of disputes concerning the use of AstroGods or the Service, Users are requested to contact the Owner at the [contact details indicated in this document](mailto:contact@astrogods.it).';
 
-	/// en: 'Last modified: November 11, 2026'
-	String get lastModified => 'Last modified: November 11, 2026';
+	/// en: 'Last modified: December 2, 2026'
+	String get lastModified => 'Last modified: December 2, 2026';
 
-	/// en: 'Last modified: November 11, 2026'
-	String get lastModifiedTerms => 'Last modified: November 11, 2026';
+	/// en: 'Last modified: December 2, 2026'
+	String get lastModifiedTerms => 'Last modified: December 2, 2026';
 
 	/// en: 'any other Agreement or legal relationship with the Owner'
 	String get legalRelationship => 'any other Agreement or legal relationship with the Owner';
@@ -1443,9 +1341,6 @@ class Translations$legal$en {
 	/// en: 'any losses that are not a direct consequence of a breach of the Terms by the Owner;'
 	String get nonDirectLossExclusion => 'any losses that are not a direct consequence of a breach of the Terms by the Owner;';
 
-	/// en: 'Users who do not meet these requirements do not have the rights described in this section. The Consumer will be liable to the Seller only for any diminished value of the goods resulting from handling of the goods other than what is necessary to establish the nature, characteristics and functioning of the goods.'
-	String get nonEuropeanUsersNoRights => 'Users who do not meet these requirements do not have the rights described in this section. The Consumer will be liable to the Seller only for any diminished value of the goods resulting from handling of the goods other than what is necessary to establish the nature, characteristics and functioning of the goods.';
-
 	/// en: 'User is not listed on any US government list of prohibited contractors'
 	String get notOnProhibitedList => 'User is not listed on any US government list of prohibited contractors';
 
@@ -1458,26 +1353,41 @@ class Translations$legal$en {
 	/// en: 'Unless otherwise specified, each User may create only one account.'
 	String get oneAccountPerUser => 'Unless otherwise specified, each User may create only one account.';
 
-	/// en: 'OpenRouter is a service by OpenRouter, Inc. that forwards the requests of AstroGods to the Anthropic API.'
-	String get openRouterDescription => 'OpenRouter is a service by OpenRouter, Inc. that forwards the requests of AstroGods to the Anthropic API.';
+	/// en: 'OpenRouter API key (encrypted)'
+	String get openRouterApiKey => 'OpenRouter API key (encrypted)';
 
-	/// en: 'Once the order is submitted, Users will receive an order receipt confirmation.'
-	String get orderConfirmation => 'Once the order is submitted, Users will receive an order receipt confirmation.';
+	/// en: 'OpenRouter, Inc. charges every reading to the User's OpenRouter account, at the cost of the chosen LLM. These costs, the credit on the account and the use of OpenRouter are governed by the [OpenRouter terms](https://openrouter.ai/terms), which bind only the User and OpenRouter. The Owner receives no part of these costs.'
+	String get openRouterCosts => 'OpenRouter, Inc. charges every reading to the User\'s OpenRouter account, at the cost of the chosen LLM. These costs, the credit on the account and the use of OpenRouter are governed by the [OpenRouter terms](https://openrouter.ai/terms), which bind only the User and OpenRouter. The Owner receives no part of these costs.';
 
-	/// en: 'Once the order is submitted, Users will receive an order receipt confirmation.'
-	String get orderConfirmationEmail => 'Once the order is submitted, Users will receive an order receipt confirmation.';
+	/// en: 'OpenRouter is a service by OpenRouter, Inc. where the User holds their own account, connected to AstroGods. It forwards each request to the provider of the LLM the User chose, such as Anthropic, OpenAI or Google, and charges the cost to the User's OpenRouter account.'
+	String get openRouterDescription => 'OpenRouter is a service by OpenRouter, Inc. where the User holds their own account, connected to AstroGods. It forwards each request to the provider of the LLM the User chose, such as Anthropic, OpenAI or Google, and charges the cost to the User\'s OpenRouter account.';
 
-	/// en: 'Order Submission'
-	String get orderSubmission => 'Order Submission';
+	/// en: 'AstroGods is free. Without an account, anyone can calculate a birth chart and view its chart wheel. Written readings of any kind require an AstroGods account connected to the User's own OpenRouter account through the "Connect OpenRouter" button. The User then chooses an LLM from those available on OpenRouter.'
+	String get openRouterFreeService => 'AstroGods is free. Without an account, anyone can calculate a birth chart and view its chart wheel. Written readings of any kind require an AstroGods account connected to the User\'s own OpenRouter account through the "Connect OpenRouter" button. The User then chooses an LLM from those available on OpenRouter.';
 
-	/// en: 'Order submission entails the following:'
-	String get orderSubmissionConsequences => 'Order submission entails the following:';
+	/// en: 'The User can revoke the key at any time. Disconnecting OpenRouter in the [Settings](/settings) deletes it from AstroGods, and the User can also revoke it directly from their account on [openrouter.ai](https://openrouter.ai). Deleting the AstroGods account deletes the key as well.'
+	String get openRouterKeyRevocation => 'The User can revoke the key at any time. Disconnecting OpenRouter in the [Settings](/settings) deletes it from AstroGods, and the User can also revoke it directly from their account on [openrouter.ai](https://openrouter.ai). Deleting the AstroGods account deletes the key as well.';
 
-	/// en: 'To submit the order, Users are required to accept these Terms and use the respective button or mechanism on AstroGods, thereby committing to pay the agreed price.'
-	String get orderSubmissionRequirement => 'To submit the order, Users are required to accept these Terms and use the respective button or mechanism on AstroGods, thereby committing to pay the agreed price.';
+	/// en: 'When the User connects their OpenRouter account to AstroGods, OpenRouter issues an API key that lets AstroGods write readings at the User's expense. AstroGods stores this key encrypted on its servers and never sends it back to the app. AstroGods uses the key only for the User's own readings and, if the User subscribes to them, for the daily and monthly horoscope newsletters.'
+	String get openRouterKeyStorage => 'When the User connects their OpenRouter account to AstroGods, OpenRouter issues an API key that lets AstroGods write readings at the User\'s expense. AstroGods stores this key encrypted on its servers and never sends it back to the app. AstroGods uses the key only for the User\'s own readings and, if the User subscribes to them, for the daily and monthly horoscope newsletters.';
 
-	/// en: 'Via Ugo La Malfa 7, 40064 Ozzano dell'Emilia (BO), Italy'
-	String get ownerAddress => 'Via Ugo La Malfa 7, 40064 Ozzano dell\'Emilia (BO), Italy';
+	/// en: 'API key'
+	String get openRouterKeyTitle => 'API key';
+
+	/// en: 'OpenRouter and the LLM providers are third parties beyond the Owner's control. The Owner takes no responsibility for the charges OpenRouter makes to the User, for its terms or for outages, delays and errors of OpenRouter or of the chosen LLM. When OpenRouter rejects a request, for example because the account has run out of credit, the reading is not generated.'
+	String get openRouterLiability => 'OpenRouter and the LLM providers are third parties beyond the Owner\'s control. The Owner takes no responsibility for the charges OpenRouter makes to the User, for its terms or for outages, delays and errors of OpenRouter or of the chosen LLM. When OpenRouter rejects a request, for example because the account has run out of credit, the reading is not generated.';
+
+	/// en: 'Responsibility for OpenRouter'
+	String get openRouterLiabilityTitle => 'Responsibility for OpenRouter';
+
+	/// en: 'OpenRouter account'
+	String get openRouterSection => 'OpenRouter account';
+
+	/// en: 'A free service'
+	String get openRouterServiceTitle => 'A free service';
+
+	/// en: 'Using AstroGods with an OpenRouter account'
+	String get openRouterTitle => 'Using AstroGods with an OpenRouter account';
 
 	/// en: 'Indicates the natural or legal person who provides AstroGods and/or offers the Service to Users.'
 	String get ownerDefinition => 'Indicates the natural or legal person who provides AstroGods and/or offers the Service to Users.';
@@ -1491,74 +1401,17 @@ class Translations$legal$en {
 	/// en: 'Arcangelo Massari'
 	String get ownerName => 'Arcangelo Massari';
 
-	/// en: 'Owner's phone number:'
-	String get ownerPhone => 'Owner\'s phone number:';
-
 	/// en: 'Therefore, the Owner reserves the right to adopt any suitable measure to protect their legitimate interests, and in particular to deny the User access to AstroGods or the Service, terminate contracts, report any objectionable activity carried out through AstroGods or the Service to competent authorities - e.g. judicial or administrative authority - whenever the User implements or there is suspicion that they implement:'
 	String get ownerProtectiveRights => 'Therefore, the Owner reserves the right to adopt any suitable measure to protect their legitimate interests, and in particular to deny the User access to AstroGods or the Service, terminate contracts, report any objectionable activity carried out through AstroGods or the Service to competent authorities - e.g. judicial or administrative authority - whenever the User implements or there is suspicion that they implement:';
 
-	/// en: 'Until receipt of payment of the full purchase price by the Owner, the User does not acquire ownership of the ordered Products.'
-	String get ownershipReservation => 'Until receipt of payment of the full purchase price by the Owner, the User does not acquire ownership of the ordered Products.';
-
-	/// en: 'Ownership reservation'
-	String get ownershipReservationTitle => 'Ownership reservation';
-
-	/// en: 'Paid Products'
-	String get paidProducts => 'Paid Products';
-
-	/// en: 'However, the closure of the User account will be suspended until the expiry of any paid subscription services purchased by the User.'
-	String get paidSubscriptionSuspension => 'However, the closure of the User account will be suspended until the expiry of any paid subscription services purchased by the User.';
-
 	/// en: 'It is the Users' responsibility to keep their access credentials secure and confidential. To this end, Users must choose a password that corresponds to the highest level of security available on AstroGods.'
 	String get passwordSecurity => 'It is the Users\' responsibility to keep their access credentials secure and confidential. To this end, Users must choose a password that corresponds to the highest level of security available on AstroGods.';
-
-	/// en: 'Payment Failed'
-	String get paymentFailed => 'Payment Failed';
-
-	/// en: 'Your subscription payment could not be processed. Please update your payment method to continue using our services.'
-	String get paymentFailedDescription => 'Your subscription payment could not be processed. Please update your payment method to continue using our services.';
-
-	/// en: 'In the event that payment made with one of the available methods fails or is rejected by the payment service provider, the Owner is not obligated to execute the order. In the event that payment is not successful, the Owner reserves the right to request the User to reimburse any related expenses or damages.'
-	String get paymentFailureConsequences => 'In the event that payment made with one of the available methods fails or is rejected by the payment service provider, the Owner is not obligated to execute the order. In the event that payment is not successful, the Owner reserves the right to request the User to reimburse any related expenses or damages.';
-
-	/// en: 'Payment information'
-	String get paymentInformation => 'Payment information';
-
-	/// en: 'Payment management'
-	String get paymentManagement => 'Payment management';
-
-	/// en: 'Unless otherwise specified, AstroGods processes all payments with credit card, bank transfer or other means through external payment service providers. In general, and unless otherwise indicated, Users are requested to provide payment details and personal information directly to such payment service providers. AstroGods is not involved in the collection and processing of such information: it will instead only receive a notification from the relevant payment service provider about the payment made.'
-	String get paymentManagementDescription => 'Unless otherwise specified, AstroGods processes all payments with credit card, bank transfer or other means through external payment service providers. In general, and unless otherwise indicated, Users are requested to provide payment details and personal information directly to such payment service providers.\nAstroGods is not involved in the collection and processing of such information: it will instead only receive a notification from the relevant payment service provider about the payment made.';
-
-	/// en: 'Payment management'
-	String get paymentManagementTitle => 'Payment management';
-
-	/// en: 'Payment Methods'
-	String get paymentMethods => 'Payment Methods';
-
-	/// en: 'Stripe Technology Europe Ltd handles payments made through Stripe, while Apple handles those made through the App Store. AstroGods does not store or have access to your payment card details.'
-	String get paymentMethodsConditions => 'Stripe Technology Europe Ltd handles payments made through Stripe, while Apple handles those made through the App Store. AstroGods does not store or have access to your payment card details.';
-
-	/// en: 'On the website and in the Android, Windows and Linux apps, AstroGods processes payments through Stripe, a PCI DSS certified payment processor. Accepted payment methods include major credit and debit cards (Visa, Mastercard, American Express), digital wallets (Apple Pay, Google Pay), and other methods available through Stripe in your region. In the iPhone, iPad and Mac apps, subscriptions are purchased through Apple's App Store, as described in the section on subscriptions managed through Apple Account.'
-	String get paymentMethodsInfo => 'On the website and in the Android, Windows and Linux apps, AstroGods processes payments through Stripe, a PCI DSS certified payment processor. Accepted payment methods include major credit and debit cards (Visa, Mastercard, American Express), digital wallets (Apple Pay, Google Pay), and other methods available through Stripe in your region. In the iPhone, iPad and Mac apps, subscriptions are purchased through Apple\'s App Store, as described in the section on subscriptions managed through Apple Account.';
-
-	/// en: 'The suspension or cancellation of an account for causes attributable to the User does not exempt the User from payment of fees or prices that may be applicable.'
-	String get paymentObligationRemains => 'The suspension or cancellation of an account for causes attributable to the User does not exempt the User from payment of fees or prices that may be applicable.';
-
-	/// en: 'Payment processing error occurred'
-	String get paymentProcessingError => 'Payment processing error occurred';
-
-	/// en: 'All payments are handled independently by third-party services. Therefore, AstroGods does not collect payment-related data – such as credit card numbers – but receives a notification once the payment has been successful. For further information on the processing of personal data and related rights, the User can refer to the [AstroGods privacy policy](/privacy-policy).'
-	String get paymentThirdPartyHandling => 'All payments are handled independently by third-party services. Therefore, AstroGods does not collect payment-related data – such as credit card numbers – but receives a notification once the payment has been successful. For further information on the processing of personal data and related rights, the User can refer to the [AstroGods privacy policy](/privacy-policy).';
 
 	/// en: 'Permitted Use'
 	String get permittedUse => 'Permitted Use';
 
 	/// en: 'AstroGods and the Service may only be used for the purposes for which they are offered, according to these Terms and applicable law.'
 	String get permittedUseText => 'AstroGods and the Service may only be used for the purposes for which they are offered, according to these Terms and applicable law.';
-
-	/// en: 'Phone number'
-	String get phoneNumber => 'Phone number';
 
 	/// en: 'When the User searches for a birthplace, the AstroGods servers send the typed text to Google Maps Platform to suggest places and find their coordinates. Google receives the request from the AstroGods servers, so it does not receive the User's IP address or account data.'
 	String get placeSearchDescription => 'When the User searches for a birthplace, the AstroGods servers send the typed text to Google Maps Platform to suggest places and find their coordinates. Google receives the request from the AstroGods servers, so it does not receive the User\'s IP address or account data.';
@@ -1571,15 +1424,6 @@ class Translations$legal$en {
 
 	/// en: 'The previous version continues to govern the relationship until acceptance of the changes by the User. This version may be requested from the Owner.'
 	String get previousVersionValidity => 'The previous version continues to govern the relationship until acceptance of the changes by the User. This version may be requested from the Owner.';
-
-	/// en: 'Pricing'
-	String get pricing => 'Pricing';
-
-	/// en: 'Prices on AstroGods include all applicable fees, taxes and costs.'
-	String get pricingPolicy => 'Prices on AstroGods include all applicable fees, taxes and costs.';
-
-	/// en: 'During the purchase procedure and before order submission, Users are duly informed of all fees, taxes and costs (including any shipping charges) that will be charged to them.'
-	String get pricingTransparency => 'During the purchase procedure and before order submission, Users are duly informed of all fees, taxes and costs (including any shipping charges) that will be charged to them.';
 
 	/// en: 'Privacy Policy'
 	String get privacyPolicy => 'Privacy Policy';
@@ -1614,39 +1458,6 @@ class Translations$legal$en {
 	/// en: 'Methods and place of processing of collected Data'
 	String get processingMethodsTitle => 'Methods and place of processing of collected Data';
 
-	/// en: 'The characteristics of the selected Product will be specified during the purchase procedure.'
-	String get productCharacteristicsSpecified => 'The characteristics of the selected Product will be specified during the purchase procedure.';
-
-	/// en: 'A good or service available through AstroGods, including specifically: astrological interpretations, birth chart analyses, astrological predictions and forecasts, compatibility reports, astrological educational content, and any other astrological service or digital content defined separately in this document.'
-	String get productDefinition => 'A good or service available through AstroGods, including specifically: astrological interpretations, birth chart analyses, astrological predictions and forecasts, compatibility reports, astrological educational content, and any other astrological service or digital content defined separately in this document.';
-
-	/// en: 'Product'
-	String get productDefinitionTitle => 'Product';
-
-	/// en: 'Product Description'
-	String get productDescription => 'Product Description';
-
-	/// en: 'Prices, descriptions and availability of astrological Products (including birth chart readings, compatibility analyses, daily and monthly predictions, and relationship insights) are specified in the respective sections of AstroGods and are subject to change without notice.'
-	String get productDescriptionInfo => 'Prices, descriptions and availability of astrological Products (including birth chart readings, compatibility analyses, daily and monthly predictions, and relationship insights) are specified in the respective sections of AstroGods and are subject to change without notice.';
-
-	/// en: 'Although Products on AstroGods are presented with the maximum technically possible accuracy, the representation on AstroGods through any means (including, as the case may be, graphic materials, images, colors, sounds) is to be understood as a mere reference and does not imply any guarantee regarding the characteristics of the Product purchased.'
-	String get productRepresentationDisclaimer => 'Although Products on AstroGods are presented with the maximum technically possible accuracy, the representation on AstroGods through any means (including, as the case may be, graphic materials, images, colors, sounds) is to be understood as a mere reference and does not imply any guarantee regarding the characteristics of the Product purchased.';
-
-	/// en: 'Promotions and Discounts'
-	String get promotionsAndDiscounts => 'Promotions and Discounts';
-
-	/// en: 'The Owner may offer discounts or special promotions for the purchase of Products. Such promotions or discounts are always subject to the requirements and terms and conditions provided in the relevant section of AstroGods.'
-	String get promotionsDisclaimer => 'The Owner may offer discounts or special promotions for the purchase of Products. Such promotions or discounts are always subject to the requirements and terms and conditions provided in the relevant section of AstroGods.';
-
-	/// en: 'Promotions and offers are always granted at the sole discretion of the Owner.'
-	String get promotionsDiscretion => 'Promotions and offers are always granted at the sole discretion of the Owner.';
-
-	/// en: 'Repeated or periodic promotions or discounts do not constitute any claim or right enforceable by Users in the future.'
-	String get promotionsNoRights => 'Repeated or periodic promotions or discounts do not constitute any claim or right enforceable by Users in the future.';
-
-	/// en: 'Depending on the case, discounts and promotions are valid for a certain period of time or until stocks run out. Unless otherwise specified, the time limitations of promotions and discounts refer to the time zone of the Owner's headquarters, as indicated in the contact details in this document.'
-	String get promotionsTimeLimit => 'Depending on the case, discounts and promotions are valid for a certain period of time or until stocks run out. Unless otherwise specified, the time limitations of promotions and discounts refer to the time zone of the Owner\'s headquarters, as indicated in the contact details in this document.';
-
 	/// en: 'A) Software licensing'
 	String get proprietaryContentStandard => 'A) Software licensing';
 
@@ -1659,24 +1470,6 @@ class Translations$legal$en {
 	/// en: 'Provided by: '
 	String get providedByLabel => 'Provided by: ';
 
-	/// en: 'Purchase history'
-	String get purchaseHistory => 'Purchase history';
-
-	/// en: 'All notifications related to the purchase procedure described above will be sent to the email address provided by the User for this purpose.'
-	String get purchaseNotifications => 'All notifications related to the purchase procedure described above will be sent to the email address provided by the User for this purpose.';
-
-	/// en: 'Purchase Procedure'
-	String get purchaseProcedure => 'Purchase Procedure';
-
-	/// en: 'Each step, from product selection to order submission, is part of the purchase procedure. The purchase procedure includes the following steps:'
-	String get purchaseProcedureSteps => 'Each step, from product selection to order submission, is part of the purchase procedure. The purchase procedure includes the following steps:';
-
-	/// en: 'To purchase Products, the User is required to register or log in to AstroGods.'
-	String get purchaseRegistrationRequired => 'To purchase Products, the User is required to register or log in to AstroGods.';
-
-	/// en: 'Purchase via App Store'
-	String get purchaseViaAppStore => 'Purchase via App Store';
-
 	/// en: 'To obtain detailed information on the purposes of processing and the Personal Data specifically relevant to each purpose, the User can refer to the section "Details on Personal Data processing".'
 	String get purposesDetailedInfoText => 'To obtain detailed information on the purposes of processing and the Personal Data specifically relevant to each purpose, the User can refer to the section "Details on Personal Data processing".';
 
@@ -1686,17 +1479,14 @@ class Translations$legal$en {
 	/// en: 'Purposes of Processing'
 	String get purposesSection => 'Purposes of Processing';
 
-	/// en: 'The refund will be made without undue delay and in any case within 14 days from the day on which the Owner was informed of the User's decision to withdraw from the contract. Unless otherwise agreed with the User, the refund will be made using the same means of payment used for the initial transaction. The User will not incur any cost as a result of the withdrawal.'
-	String get refundTimeline => 'The refund will be made without undue delay and in any case within 14 days from the day on which the Owner was informed of the User\'s decision to withdraw from the contract. Unless otherwise agreed with the User, the refund will be made using the same means of payment used for the initial transaction. The User will not incur any cost as a result of the withdrawal.';
-
 	/// en: 'Registration'
 	String get registration => 'Registration';
 
 	/// en: 'Registration and authentication'
 	String get registrationAndAuth => 'Registration and authentication';
 
-	/// en: 'To use the Service, User can open an account by providing all required data and information completely and truthfully. It is not possible to use the Service without opening a User account.'
-	String get registrationRequired => 'To use the Service, User can open an account by providing all required data and information completely and truthfully. It is not possible to use the Service without opening a User account.';
+	/// en: 'Without an account, the User can calculate a birth chart and view its chart wheel. Everything else requires a User account: the written reading of the birth chart, synastry, transits and saving charts. The User agrees to provide truthful data when opening the account.'
+	String get registrationRequired => 'Without an account, the User can calculate a birth chart and view its chart wheel. Everything else requires a User account: the written reading of the birth chart, synastry, transits and saving charts. The User agrees to provide truthful data when opening the account.';
 
 	/// en: 'The registration of a User account on AstroGods is subject to the conditions specified below. By registering an account, the User confirms that they meet these conditions.'
 	String get registrationRequirementsText => 'The registration of a User account on AstroGods is subject to the conditions specified below. By registering an account, the User confirms that they meet these conditions.';
@@ -1704,26 +1494,8 @@ class Translations$legal$en {
 	/// en: 'Registration successful!'
 	String get registrationSuccessful => 'Registration successful!';
 
-	/// en: 'The renewal has the same duration as the original subscription period.'
-	String get renewalDurationMatch => 'The renewal has the same duration as the original subscription period.';
-
 	/// en: 'The Owner will process the request without undue delay and within 14 days of its receipt.'
 	String get responseTimeline => 'The Owner will process the request without undue delay and within 14 days of its receipt.';
-
-	/// en: 'Right of Withdrawal'
-	String get rightOfWithdrawal => 'Right of Withdrawal';
-
-	/// en: 'Sales terms and conditions'
-	String get salesTerms => 'Sales terms and conditions';
-
-	/// en: 'The rates, duration and conditions applicable to the sale of such Products are described below and in the respective sections of AstroGods.'
-	String get salesTermsDetails => 'The rates, duration and conditions applicable to the sale of such Products are described below and in the respective sections of AstroGods.';
-
-	/// en: 'Some of the Products offered on AstroGods as part of the service are paid.'
-	String get salesTermsIntro => 'Some of the Products offered on AstroGods as part of the service are paid.';
-
-	/// en: 'Sales terms and conditions'
-	String get salesTermsSection => 'Sales terms and conditions';
 
 	/// en: 'The service offered through AstroGods as described in the Terms and on AstroGods.'
 	String get serviceDefinition => 'The service offered through AstroGods as described in the Terms and on AstroGods.';
@@ -1779,41 +1551,8 @@ class Translations$legal$en {
 	/// en: 'When using AstroGods, the User must comply with the terms of the third parties involved, such as the store and the User's internet or mobile data provider.'
 	String get storeThirdPartyTerms => 'When using AstroGods, the User must comply with the terms of the third parties involved, such as the store and the User\'s internet or mobile data provider.';
 
-	/// en: 'The Owner alone is responsible for any warranty on AstroGods, whether express or implied by law, to the extent it is not validly excluded. If AstroGods fails to conform to an applicable warranty, the User may notify the store, which will refund the purchase price according to its own procedures. To the maximum extent permitted by law, the store has no other warranty obligation. Any other claim, loss, liability, damage, cost or expense caused by the failure to conform to a warranty is the Owner's sole responsibility.'
-	String get storeWarranty => 'The Owner alone is responsible for any warranty on AstroGods, whether express or implied by law, to the extent it is not validly excluded. If AstroGods fails to conform to an applicable warranty, the User may notify the store, which will refund the purchase price according to its own procedures. To the maximum extent permitted by law, the store has no other warranty obligation. Any other claim, loss, liability, damage, cost or expense caused by the failure to conform to a warranty is the Owner\'s sole responsibility.';
-
-	/// en: 'Within the Stripe checkout area, Users may also be asked to specify their billing and shipping address.'
-	String get stripeBillingAddress => 'Within the Stripe checkout area, Users may also be asked to specify their billing and shipping address.';
-
-	/// en: 'By clicking the checkout button, Users access the Stripe checkout area where they will be asked to provide their contact details and a payment method of their choice.'
-	String get stripeCheckoutAccess => 'By clicking the checkout button, Users access the Stripe checkout area where they will be asked to provide their contact details and a payment method of their choice.';
-
-	/// en: 'Users can access the Stripe Customer Portal to view billing history, download invoices, update payment methods, and manage subscription settings. This portal is provided directly by Stripe and ensures secure access to payment and billing information.'
-	String get stripeCustomerPortal => 'Users can access the Stripe Customer Portal to view billing history, download invoices, update payment methods, and manage subscription settings. This portal is provided directly by Stripe and ensures secure access to payment and billing information.';
-
-	/// en: 'Stripe is a payment service provided by Stripe Technology Europe Ltd.'
-	String get stripeDescription => 'Stripe is a payment service provided by Stripe Technology Europe Ltd.';
-
-	/// en: 'Within the Stripe checkout area, Users will have the possibility to choose express checkout. Express checkout allows Users to complete the purchase directly, using payment information and contact details stored by the most common online payment management services (such as "ApplePay", "Google Pay", "Microsoft Pay").'
-	String get stripeExpressCheckout => 'Within the Stripe checkout area, Users will have the possibility to choose express checkout. Express checkout allows Users to complete the purchase directly, using payment information and contact details stored by the most common online payment management services (such as "ApplePay", "Google Pay", "Microsoft Pay").';
-
-	/// en: 'Users who have not yet done so, can request Stripe to store their payment information for future purchases on AstroGods or on other sites that use Stripe as a payment gateway. For information on the processing of personal data and related rights, the User can consult the [privacy policy of Stripe](https://stripe.com/privacy) and that of [AstroGods](/privacy-policy).'
-	String get stripePaymentStorage => 'Users who have not yet done so, can request Stripe to store their payment information for future purchases on AstroGods or on other sites that use Stripe as a payment gateway. For information on the processing of personal data and related rights, the User can consult the [privacy policy of Stripe](https://stripe.com/privacy) and that of [AstroGods](/privacy-policy).';
-
-	/// en: 'For subscriptions purchased through Stripe, Stripe securely stores payment method information to process recurring payments automatically. Users can manage, update, or cancel their payment methods and subscriptions through the customer portal accessible from their account settings.'
-	String get stripeRecurringPayments => 'For subscriptions purchased through Stripe, Stripe securely stores payment method information to process recurring payments automatically. Users can manage, update, or cancel their payment methods and subscriptions through the customer portal accessible from their account settings.';
-
-	/// en: 'Through subscription, the User receives a Product continuously or periodically. Details regarding the type of subscription and termination are described below.'
-	String get subscriptionContinuousProduct => 'Through subscription, the User receives a Product continuously or periodically. Details regarding the type of subscription and termination are described below.';
-
-	/// en: 'Subscriptions can be canceled: (1) for purchases through Stripe, from the Stripe Customer Portal accessible from the [account settings](/settings?section=subscriptions); (2) for purchases through the App Store, from the [Apple Account settings](https://apps.apple.com/account/subscriptions); (3) by sending a clear cancellation notice to the Owner using the [contact details provided in this document](mailto:contact@astrogods.it).'
-	String get subscriptionTermination => 'Subscriptions can be canceled: (1) for purchases through Stripe, from the Stripe Customer Portal accessible from the [account settings](/settings?section=subscriptions); (2) for purchases through the App Store, from the [Apple Account settings](https://apps.apple.com/account/subscriptions); (3) by sending a clear cancellation notice to the Owner using the [contact details provided in this document](mailto:contact@astrogods.it).';
-
-	/// en: 'Subscriptions'
-	String get subscriptions => 'Subscriptions';
-
-	/// en: 'Subscriptions'
-	String get subscriptionsTitle => 'Subscriptions';
+	/// en: 'The Owner alone is responsible for any warranty on AstroGods, whether express or implied by law, to the extent it is not validly excluded. To the maximum extent permitted by law, the store has no warranty obligation regarding AstroGods. Any claim, loss, liability, damage, cost or expense caused by the failure to conform to a warranty is the Owner's sole responsibility.'
+	String get storeWarranty => 'The Owner alone is responsible for any warranty on AstroGods, whether express or implied by law, to the extent it is not validly excluded. To the maximum extent permitted by law, the store has no warranty obligation regarding AstroGods. Any claim, loss, liability, damage, cost or expense caused by the failure to conform to a warranty is the Owner\'s sole responsibility.';
 
 	/// en: 'Summary'
 	String get summary => 'Summary';
@@ -1848,8 +1587,8 @@ class Translations$legal$en {
 	/// en: 'Terms Modification'
 	String get termsModification => 'Terms Modification';
 
-	/// en: 'Continued use of the Service implies User acceptance of the updated Terms. If the User does not wish to accept the changes, they must cease using the Service and may withdraw from the Agreement.'
-	String get termsModificationAcceptance => 'Continued use of the Service implies User acceptance of the updated Terms. If the User does not wish to accept the changes, they must cease using the Service and may withdraw from the Agreement.';
+	/// en: 'Continued use of the Service implies User acceptance of the updated Terms. If the User does not wish to accept the changes, they must cease using the Service and may close their account.'
+	String get termsModificationAcceptance => 'Continued use of the Service implies User acceptance of the updated Terms. If the User does not wish to accept the changes, they must cease using the Service and may close their account.';
 
 	/// en: 'The Owner reserves the right to modify the Terms at any time. In such case, the Owner will give appropriate notice of the changes to Users.'
 	String get termsModificationRight => 'The Owner reserves the right to modify the Terms at any time. In such case, the Owner will give appropriate notice of the changes to Users.';
@@ -1878,15 +1617,6 @@ class Translations$legal$en {
 	/// en: 'No tracking'
 	String get trackingToolsSection => 'No tracking';
 
-	/// en: 'Upon expiration, the trial period will automatically convert to the equivalent paid Product unless the User cancels the purchase before the trial period expires.'
-	String get trialAutoConversion => 'Upon expiration, the trial period will automatically convert to the equivalent paid Product unless the User cancels the purchase before the trial period expires.';
-
-	/// en: 'Trial Period'
-	String get trialPeriod => 'Trial Period';
-
-	/// en: 'Users have the opportunity to try AstroGods or individual Products free of charge for a 7-day, non-renewable trial period. Some functions or features of AstroGods may not be available during the trial period. Additional conditions applicable to the trial period will be specified on AstroGods.'
-	String get trialPeriodAvailability => 'Users have the opportunity to try AstroGods or individual Products free of charge for a 7-day, non-renewable trial period. Some functions or features of AstroGods may not be available during the trial period. Additional conditions applicable to the trial period will be specified on AstroGods.';
-
 	/// en: 'Trusted third parties that help us process them'
 	String get trustedThirdParties => 'Trusted third parties that help us process them';
 
@@ -1902,12 +1632,6 @@ class Translations$legal$en {
 	/// en: 'Usage data'
 	String get usageData => 'Usage data';
 
-	/// en: 'Until receipt of payment of the full purchase price by the Owner, the User does not acquire the usage rights of the ordered Products.'
-	String get usageRightsReservation => 'Until receipt of payment of the full purchase price by the Owner, the User does not acquire the usage rights of the ordered Products.';
-
-	/// en: 'Usage rights reservation'
-	String get usageRightsReservationTitle => 'Usage rights reservation';
-
 	/// en: 'the use of AstroGods and'
 	String get useOfService => 'the use of AstroGods and';
 
@@ -1917,17 +1641,8 @@ class Translations$legal$en {
 	/// en: 'The User is not authorized to assign or transfer their rights and obligations under the Terms without the written consent of the Owner.'
 	String get userAssignmentRestriction => 'The User is not authorized to assign or transfer their rights and obligations under the Terms without the written consent of the Owner.';
 
-	/// en: 'In the event that the purchased Product requires action by the User, such as the provision of information or personal data, specifications or particular requests, order submission also constitutes the User's obligation to collaborate accordingly.'
-	String get userCollaborationObligation => 'In the event that the purchased Product requires action by the User, such as the provision of information or personal data, specifications or particular requests, order submission also constitutes the User\'s obligation to collaborate accordingly.';
-
 	/// en: 'It is the User's exclusive responsibility to ensure that the use of AstroGods and/or the Service does not violate the law, regulations or the rights of third parties.'
 	String get userExclusiveResponsibility => 'It is the User\'s exclusive responsibility to ensure that the use of AstroGods and/or the Service does not violate the law, regulations or the rights of third parties.';
-
-	/// en: 'User Rights'
-	String get userRights => 'User Rights';
-
-	/// en: 'User Rights'
-	String get userRightsSection => 'User Rights';
 
 	/// en: 'Using the [account closure tools](/settings?section=deleteAccount) available on AstroGods.'
 	String get usingAccountClosureTools => 'Using the [account closure tools](/settings?section=deleteAccount) available on AstroGods.';
@@ -1944,104 +1659,11 @@ class Translations$legal$en {
 	/// en: 'violations of law, regulations and/or the Terms;'
 	String get violationsOfLaw => 'violations of law, regulations and/or the Terms;';
 
-	/// en: 'Any digital or paper code or voucher that allows the User to purchase the Product at a discounted price.'
-	String get voucherDefinition => 'Any digital or paper code or voucher that allows the User to purchase the Product at a discounted price.';
-
-	/// en: 'Voucher'
-	String get voucherDefinitionTitle => 'Voucher';
-
-	/// en: 'The Voucher must be used within the specified validity period. Once the period expires, the Voucher will be automatically canceled. Any possibility of claiming rights, including refund of the Voucher value, is excluded;'
-	String get voucherExpiration => 'The Voucher must be used within the specified validity period. Once the period expires, the Voucher will be automatically canceled. Any possibility of claiming rights, including refund of the Voucher value, is excluded;';
-
-	/// en: 'The Voucher can only be redeemed in full at the time of purchase – partial use is not permitted;'
-	String get voucherFullRedemption => 'The Voucher can only be redeemed in full at the time of purchase – partial use is not permitted;';
-
-	/// en: 'The User is not entitled to any credit/refund/compensation in case there is a difference between the Voucher value and the redeemed value;'
-	String get voucherNoCredit => 'The User is not entitled to any credit/refund/compensation in case there is a difference between the Voucher value and the redeemed value;';
-
-	/// en: 'The Voucher is to be understood exclusively for non-commercial use. The reproduction, counterfeiting and commercialization of the Voucher are strictly prohibited, as well as any illegal activity connected to the purchase and/or use of the Voucher.'
-	String get voucherNonCommercialUse => 'The Voucher is to be understood exclusively for non-commercial use. The reproduction, counterfeiting and commercialization of the Voucher are strictly prohibited, as well as any illegal activity connected to the purchase and/or use of the Voucher.';
-
-	/// en: 'Unless otherwise specified, single-use Vouchers can be redeemed only once per purchase and can therefore be redeemed only once even in the case of installment purchases;'
-	String get voucherSingleUse => 'Unless otherwise specified, single-use Vouchers can be redeemed only once per purchase and can therefore be redeemed only once even in the case of installment purchases;';
-
-	/// en: 'Each Voucher is valid only if used according to the methods and within the time period specified on the website and/or on the Voucher;'
-	String get voucherValidityRule => 'Each Voucher is valid only if used according to the methods and within the time period specified on the website and/or on the Voucher;';
-
-	/// en: 'Vouchers'
-	String get vouchers => 'Vouchers';
-
-	/// en: 'Any additional or divergent provisions applicable to the use of Vouchers reported in the relevant information page or on the Voucher itself prevail in any case, regardless of the provisions that follow.'
-	String get vouchersAdditionalProvisions => 'Any additional or divergent provisions applicable to the use of Vouchers reported in the relevant information page or on the Voucher itself prevail in any case, regardless of the provisions that follow.';
-
-	/// en: 'Vouchers are not cumulative;'
-	String get vouchersNotCumulative => 'Vouchers are not cumulative;';
-
-	/// en: 'Promotions and discounts may be offered in the form of Vouchers.'
-	String get vouchersPromoForm => 'Promotions and discounts may be offered in the form of Vouchers.';
-
-	/// en: 'Unless otherwise specified, the following rules apply to the use of Vouchers:'
-	String get vouchersRules => 'Unless otherwise specified, the following rules apply to the use of Vouchers:';
-
-	/// en: 'In case of violation of the conditions applicable to Vouchers, the Owner may legitimately refuse to fulfill their contractual obligations and expressly reserves the right to take action in appropriate venues, including judicial ones, in order to protect their rights and interests.'
-	String get vouchersViolationConsequences => 'In case of violation of the conditions applicable to Vouchers, the Owner may legitimately refuse to fulfill their contractual obligations and expressly reserves the right to take action in appropriate venues, including judicial ones, in order to protect their rights and interests.';
-
 	/// en: 'Cookies are small data files that are placed on your computer or mobile device when you visit a website. They are widely used to make websites work more efficiently, provide better user experience, and to provide reporting information.'
 	String get whatAreCookiesContent => 'Cookies are small data files that are placed on your computer or mobile device when you visit a website. They are widely used to make websites work more efficiently, provide better user experience, and to provide reporting information.';
 
 	/// en: 'What are cookies?'
 	String get whatAreCookiesSection => 'What are cookies?';
-
-	/// en: 'Who has the right of withdrawal'
-	String get whoHasWithdrawalRights => 'Who has the right of withdrawal';
-
-	/// en: 'When does the withdrawal deadline expire?'
-	String get withdrawalDeadlineQuestion => 'When does the withdrawal deadline expire?';
-
-	/// en: 'The Owner will refund all payments received, including delivery costs if any, to Users who have correctly exercised the right of withdrawal.'
-	String get withdrawalEffects => 'The Owner will refund all payments received, including delivery costs if any, to Users who have correctly exercised the right of withdrawal.';
-
-	/// en: 'To exercise the right of withdrawal, the User must send the Owner an unequivocal communication of their intention to withdraw from the contract.'
-	String get withdrawalExercise => 'To exercise the right of withdrawal, the User must send the Owner an unequivocal communication of their intention to withdraw from the contract.';
-
-	/// en: 'Arcangelo Massari Via Ugo La Malfa 7, 40064 Ozzano dell'Emilia (BO), Italy contact@astrogods.it'
-	String get withdrawalFormAddress => 'Arcangelo Massari\nVia Ugo La Malfa 7, 40064 Ozzano dell\'Emilia (BO), Italy\ncontact@astrogods.it';
-
-	/// en: 'Address of consumer(s):_____________________________________________'
-	String get withdrawalFormConsumerAddress => 'Address of consumer(s):_____________________________________________';
-
-	/// en: 'Name of consumer(s):_____________________________________________'
-	String get withdrawalFormConsumerName => 'Name of consumer(s):_____________________________________________';
-
-	/// en: 'Date: _____________________________________________'
-	String get withdrawalFormDate => 'Date: _____________________________________________';
-
-	/// en: '_____________________________________________ (insert here a description of the goods/services from whose purchase you wish to withdraw)'
-	String get withdrawalFormDescription => '_____________________________________________ (insert here a description of the goods/services from whose purchase you wish to withdraw)';
-
-	/// en: 'Addressed to:'
-	String get withdrawalFormHeader => 'Addressed to:';
-
-	/// en: 'For this purpose, the User may use the standard withdrawal form found in the definitions section of this document. However, the User is free to express their intention to withdraw from the contract in any other suitable form. In order to comply with the period within which the right must be exercised, the User must send the withdrawal declaration before the withdrawal deadline expires.'
-	String get withdrawalFormInstructions => 'For this purpose, the User may use the standard withdrawal form found in the definitions section of this document. However, the User is free to express their intention to withdraw from the contract in any other suitable form. In order to comply with the period within which the right must be exercised, the User must send the withdrawal declaration before the withdrawal deadline expires.';
-
-	/// en: 'I/we hereby notify withdrawal from my/our contract of sale for the following goods/services:'
-	String get withdrawalFormNotification => 'I/we hereby notify withdrawal from my/our contract of sale for the following goods/services:';
-
-	/// en: 'Ordered on: _____________________________________________ (insert the date)'
-	String get withdrawalFormOrderDate => 'Ordered on: _____________________________________________ (insert the date)';
-
-	/// en: 'Received on: _____________________________________________ (insert the date)'
-	String get withdrawalFormReceiveDate => 'Received on: _____________________________________________ (insert the date)';
-
-	/// en: '(sign only if this form is notified in paper version)'
-	String get withdrawalFormSignature => '(sign only if this form is notified in paper version)';
-
-	/// en: 'Standard withdrawal form'
-	String get withdrawalFormTitle => 'Standard withdrawal form';
-
-	/// en: 'Unless an exception applies, the User may enjoy the right to withdraw from the contract within the period specified below (usually 14 days) for any reason and without justification. The User can find more information about the right of withdrawal in this section.'
-	String get withdrawalRightSummary => 'Unless an exception applies, the User may enjoy the right to withdraw from the contract within the period specified below (usually 14 days) for any reason and without justification. The User can find more information about the right of withdrawal in this section.';
 }
 
 // Path: releaseNotes
@@ -2142,6 +1764,9 @@ class Translations$releaseNotes$en {
 	/// en: 'The terms of use now include the app store clauses and the owner's address and phone number.'
 	String get releaseNotes_5_0_4 => 'The terms of use now include the app store clauses and the owner\'s address and phone number.';
 
+	/// en: 'Readings now run through your own OpenRouter account: connect it in the settings and choose any LLM from its catalog. You can start right away with the free models. Subscriptions can no longer be bought or renewed, and current subscribers keep their access until the end of the paid period. To get a reading you now need to be signed in to your account.'
+	String get releaseNotes_6_0_0 => 'Readings now run through your own OpenRouter account: connect it in the settings and choose any LLM from its catalog. You can start right away with the free models. Subscriptions can no longer be bought or renewed, and current subscribers keep their access until the end of the paid period. To get a reading you now need to be signed in to your account.';
+
 	/// en: 'Version ${version}'
 	String version({required Object version}) => 'Version ${version}';
 }
@@ -2163,8 +1788,8 @@ class Translations$ui$en {
 	/// en: 'Account deleted successfully'
 	String get accountDeleted => 'Account deleted successfully';
 
-	/// en: 'You have an active subscription. To delete your account, your subscription will be cancelled first. This action cannot be undone. All your data and saved charts will be permanently deleted.'
-	String get activeSubscriptionDeleteWarning => 'You have an active subscription. To delete your account, your subscription will be cancelled first.\n\nThis action cannot be undone. All your data and saved charts will be permanently deleted.';
+	/// en: 'You have an active subscription. Deleting your account cancels it, along with the time left in the current period. This action cannot be undone. All your data and saved charts will be permanently deleted.'
+	String get activeSubscriptionDeleteWarning => 'You have an active subscription. Deleting your account cancels it, along with the time left in the current period.\n\nThis action cannot be undone. All your data and saved charts will be permanently deleted.';
 
 	/// en: 'Add email'
 	String get addEmail => 'Add email';
@@ -2175,29 +1800,17 @@ class Translations$ui$en {
 	/// en: 'All newsletters'
 	String get allNewsletters => 'All newsletters';
 
-	/// en: 'All Premium features'
-	String get allPremiumFeatures => 'All Premium features';
-
 	/// en: 'Already have an account?'
 	String get alreadyHaveAccount => 'Already have an account?';
 
 	/// en: 'ANALYZING...'
 	String get analyzing => 'ANALYZING...';
 
-	/// en: 'Annual'
-	String get annual => 'Annual';
-
 	/// en: 'Anticipate your day with transit analysis'
 	String get anticipateYourDayWithTransits => 'Anticipate your day with transit analysis';
 
 	/// en: 'Anticipate your month with transit analysis'
 	String get anticipateYourMonthWithTransits => 'Anticipate your month with transit analysis';
-
-	/// en: 'The subscription renews automatically at the price shown unless you cancel it at least 24 hours before the current period ends. Payment is charged to your Apple account. You can manage or cancel it in your App Store account settings.'
-	String get appleAutoRenewNotice => 'The subscription renews automatically at the price shown unless you cancel it at least 24 hours before the current period ends. Payment is charged to your Apple account. You can manage or cancel it in your App Store account settings.';
-
-	/// en: 'Deleting your account does not cancel your App Store subscription. To stop the renewals, cancel it in your App Store account settings. This action cannot be undone. All your data and saved charts will be permanently deleted.'
-	String get appleSubscriptionDeleteWarning => 'Deleting your account does not cancel your App Store subscription. To stop the renewals, cancel it in your App Store account settings.\n\nThis action cannot be undone. All your data and saved charts will be permanently deleted.';
 
 	/// en: 'AstroGods'
 	String get appTitle => 'AstroGods';
@@ -2216,18 +1829,6 @@ class Translations$ui$en {
 
 	/// en: 'Back to login'
 	String get backToLogin => 'Back to login';
-
-	/// en: 'Billed annually'
-	String get billedAnnually => 'Billed annually';
-
-	/// en: 'billed ${amount}/year'
-	String billedAnnuallyAt({required Object amount}) => 'billed ${amount}/year';
-
-	/// en: 'Billed monthly'
-	String get billedMonthly => 'Billed monthly';
-
-	/// en: 'Billed every 6 months'
-	String get billedSemiannually => 'Billed every 6 months';
 
 	/// en: 'Birth chart'
 	String get birthChart => 'Birth chart';
@@ -2255,9 +1856,6 @@ class Translations$ui$en {
 
 	/// en: 'Birth Chart Reading'
 	String get birthChartReading => 'Birth Chart Reading';
-
-	/// en: 'Birth chart readings'
-	String get birthChartReadings => 'Birth chart readings';
 
 	/// en: 'Birth chart updated successfully'
 	String get birthChartUpdated => 'Birth chart updated successfully';
@@ -2295,17 +1893,8 @@ class Translations$ui$en {
 	/// en: 'Cancel'
 	String get cancel => 'Cancel';
 
-	/// en: 'Cancel subscription and delete account'
-	String get cancelSubscriptionAndDelete => 'Cancel subscription and delete account';
-
-	/// en: 'Cancelling subscription...'
-	String get cancellingSubscription => 'Cancelling subscription...';
-
 	/// en: 'Change password'
 	String get changePassword => 'Change password';
-
-	/// en: 'Change plan'
-	String get changePlan => 'Change plan';
 
 	/// en: 'Chart not available.'
 	String get chartNotAvailable => 'Chart not available.';
@@ -2334,12 +1923,6 @@ class Translations$ui$en {
 	/// en: 'Check your email'
 	String get checkYourEmail => 'Check your email';
 
-	/// en: 'You can close this window and return to the app'
-	String get checkoutCancelledMessage => 'You can close this window and return to the app';
-
-	/// en: 'Checkout cancelled'
-	String get checkoutCancelledTitle => 'Checkout cancelled';
-
 	/// en: 'Compatibility Analysis'
 	String get compatibilityAnalysis => 'Compatibility Analysis';
 
@@ -2349,8 +1932,14 @@ class Translations$ui$en {
 	/// en: 'Confirm Password'
 	String get confirmPassword => 'Confirm Password';
 
-	/// en: 'Confirming your subscription...'
-	String get confirmingSubscription => 'Confirming your subscription...';
+	/// en: 'Change model'
+	String get changeOpenRouterModel => 'Change model';
+
+	/// en: 'Clear search'
+	String get clearSearch => 'Clear search';
+
+	/// en: 'Connect OpenRouter'
+	String get connectOpenRouter => 'Connect OpenRouter';
 
 	/// en: 'Connection failed. Check your network and try again.'
 	String get connectionError => 'Connection failed. Check your network and try again.';
@@ -2363,9 +1952,6 @@ class Translations$ui$en {
 
 	/// en: 'Continue with Google'
 	String get continueWithGoogle => 'Continue with Google';
-
-	/// en: 'Couple's chart readings'
-	String get couplesChartReadings => 'Couple\'s chart readings';
 
 	/// en: 'Create'
 	String get create => 'Create';
@@ -2394,14 +1980,8 @@ class Translations$ui$en {
 	/// en: 'Current password'
 	String get currentPassword => 'Current password';
 
-	/// en: 'Current plan'
-	String get currentPlan => 'Current plan';
-
 	/// en: 'Daily'
 	String get daily => 'Daily';
-
-	/// en: 'Daily and monthly transits'
-	String get dailyMonthlyTransits => 'Daily and monthly transits';
 
 	/// en: 'Daily predictions'
 	String get dailyPredictions => 'Daily predictions';
@@ -2460,14 +2040,11 @@ class Translations$ui$en {
 	/// en: 'DELETE'
 	String get deleteConfirmationWord => 'DELETE';
 
-	/// en: 'Delete your only reading?'
-	String get deleteFreeReadingTitle => 'Delete your only reading?';
-
-	/// en: 'This is your only saved reading. An active subscription is required to generate new readings.'
-	String get deleteFreeReadingWarning => 'This is your only saved reading. An active subscription is required to generate new readings.';
-
 	/// en: 'Didn't receive the email?'
 	String get didntReceiveEmail => 'Didn\'t receive the email?';
+
+	/// en: 'Disconnect'
+	String get disconnectOpenRouter => 'Disconnect';
 
 	/// en: 'Discover the heart of a relationship through its synastry'
 	String get discoverHeartOfRelationship => 'Discover the heart of a relationship through its synastry';
@@ -2481,8 +2058,71 @@ class Translations$ui$en {
 	/// en: 'No email app available. Address copied to the clipboard: ${email}'
 	String emailAddressCopied({required Object email}) => 'No email app available. Address copied to the clipboard: ${email}';
 
-	/// en: 'No App Store subscription to restore'
-	String get noPurchasesToRestore => 'No App Store subscription to restore';
+	/// en: 'All'
+	String get openRouterAllProviders => 'All';
+
+	/// en: 'Your OpenRouter account is connected'
+	String get openRouterConnected => 'Your OpenRouter account is connected';
+
+	/// en: 'OpenRouter account connected'
+	String get openRouterConnectedSuccessfully => 'OpenRouter account connected';
+
+	/// en: 'AstroGods writes your readings with the model you choose on OpenRouter. The cost depends on the model and on how much you use it. In our experience Claude Sonnet 5.5 offers the best value for money, but you can also experiment with the free models and, when they are no longer enough, add credit on OpenRouter.'
+	String get openRouterExplanation => 'AstroGods writes your readings with the model you choose on OpenRouter. The cost depends on the model and on how much you use it.\n\nIn our experience Claude Sonnet 5.5 offers the best value for money, but you can also experiment with the free models and, when they are no longer enough, add credit on OpenRouter.';
+
+	/// en: 'Model'
+	String get openRouterModel => 'Model';
+
+	/// en: 'Estimates assume a typical birth chart reading.'
+	String get openRouterEstimateNote => 'Estimates assume a typical birth chart reading.';
+
+	/// en: 'Free'
+	String get openRouterFreeModel => 'Free';
+
+	/// en: 'Choose a model'
+	String get openRouterModelPickerTitle => 'Choose a model';
+
+	/// en: 'No model matches your search'
+	String get openRouterNoModelsFound => 'No model matches your search';
+
+	/// en: 'About ${cost} per reading'
+	String openRouterReadingCost({required Object cost}) => 'About ${cost} per reading';
+
+	/// en: 'Less than ${cost} per reading'
+	String openRouterReadingCostBelow({required Object cost}) => 'Less than ${cost} per reading';
+
+	/// en: 'Recommended'
+	String get openRouterRecommended => 'Recommended';
+
+	/// en: 'Search by name or provider'
+	String get openRouterSearchModels => 'Search by name or provider';
+
+	/// en: 'Sort'
+	String get openRouterSort => 'Sort';
+
+	/// en: 'Cheapest first'
+	String get openRouterSortCheapest => 'Cheapest first';
+
+	/// en: 'By name'
+	String get openRouterSortName => 'By name';
+
+	/// en: 'Newest first'
+	String get openRouterSortNewest => 'Newest first';
+
+	/// en: 'Most expensive first'
+	String get openRouterSortPriciest => 'Most expensive first';
+
+	/// en: 'Per million tokens: ${input} in, ${output} out'
+	String openRouterTokenPrices({required Object input, required Object output}) => 'Per million tokens: ${input} in, ${output} out';
+
+	/// en: 'Connect your OpenRouter account to generate the reading in this language'
+	String get openRouterRequiredForRegeneration => 'Connect your OpenRouter account to generate the reading in this language';
+
+	/// en: 'OpenRouter'
+	String get openRouterTitle => 'OpenRouter';
+
+	/// en: 'Your subscription stays active until ${date} and will not renew. From then on, AstroGods will write readings through OpenRouter, which you can already connect below'
+	String paidAccessNotice({required Object date}) => 'Your subscription stays active until ${date} and will not renew. From then on, AstroGods will write readings through OpenRouter, which you can already connect below';
 
 	/// en: 'Password changed'
 	String get passwordChanged => 'Password changed';
@@ -2495,9 +2135,6 @@ class Translations$ui$en {
 
 	/// en: 'The second time, during standard time'
 	String get repeatedTimeSecond => 'The second time, during standard time';
-
-	/// en: 'Downgrade to Standard'
-	String get downgrade => 'Downgrade to Standard';
 
 	/// en: 'Download PDF'
 	String get downloadPdf => 'Download PDF';
@@ -2550,12 +2187,6 @@ class Translations$ui$en {
 	/// en: 'Error'
 	String get errorTitle => 'Error';
 
-	/// en: 'Explore other plans'
-	String get exploreOtherPlans => 'Explore other plans';
-
-	/// en: 'Failed to load subscriptions'
-	String get failedToLoadSubscriptions => 'Failed to load subscriptions';
-
 	/// en: 'Last name is required'
 	String get familyNameRequired => 'Last name is required';
 
@@ -2573,9 +2204,6 @@ class Translations$ui$en {
 
 	/// en: 'Forgot Password?'
 	String get forgotPassword => 'Forgot Password?';
-
-	/// en: '4 months FREE'
-	String get fourMonthsFree => '4 months FREE';
 
 	/// en: 'Full moon'
 	String get fullMoon => 'Full moon';
@@ -2673,14 +2301,8 @@ class Translations$ui$en {
 	/// en: 'Successfully signed up with Google'
 	String get googleSignUpSuccessful => 'Successfully signed up with Google';
 
-	/// en: 'Hide other plans'
-	String get hideOtherPlans => 'Hide other plans';
-
 	/// en: 'Home'
 	String get homeTitle => 'Home';
-
-	/// en: 'Daily and monthly horoscope newsletter'
-	String get horoscopeNewsletter => 'Daily and monthly horoscope newsletter';
 
 	/// en: 'Please enter a valid email address'
 	String get invalidEmail => 'Please enter a valid email address';
@@ -2712,17 +2334,11 @@ class Translations$ui$en {
 	/// en: 'Loading image...'
 	String get loadingImage => 'Loading image...';
 
-	/// en: 'Loading subscriptions...'
-	String get loadingSubscriptions => 'Loading subscriptions...';
-
 	/// en: 'Login'
 	String get login => 'Login';
 
 	/// en: 'Please login to get your complete reading'
 	String get loginRequiredForFullReading => 'Please login to get your complete reading';
-
-	/// en: 'Sign in or create an account to subscribe'
-	String get loginRequiredForSubscription => 'Sign in or create an account to subscribe';
 
 	/// en: 'Login successful!'
 	String get loginSuccessful => 'Login successful!';
@@ -2738,15 +2354,6 @@ class Translations$ui$en {
 
 	/// en: 'Lunar phase'
 	String get lunarPhase => 'Lunar phase';
-
-	/// en: 'Manage subscription'
-	String get manageSubscription => 'Manage subscription';
-
-	/// en: '30-day money-back guarantee'
-	String get moneyBackGuarantee => '30-day money-back guarantee';
-
-	/// en: 'month'
-	String get monthPeriod => 'month';
 
 	/// en: 'Monthly'
 	String get monthly => 'Monthly';
@@ -2811,12 +2418,6 @@ class Translations$ui$en {
 	/// en: 'Next'
 	String get next => 'Next';
 
-	/// en: 'Next renewal'
-	String get nextRenewal => 'Next renewal';
-
-	/// en: 'No subscription'
-	String get noActiveSubscription => 'No subscription';
-
 	/// en: 'No active horoscope by email'
 	String get noNewsletterSubscriptions => 'No active horoscope by email';
 
@@ -2861,9 +2462,6 @@ class Translations$ui$en {
 
 	/// en: 'Not provided'
 	String get notProvided => 'Not provided';
-
-	/// en: '1 month FREE'
-	String get oneMonthFree => '1 month FREE';
 
 	/// en: 'You have one chart. Create a second for synastry'
 	String get oneMoreChartNeeded => 'You have one chart. Create a second for synastry';
@@ -2943,38 +2541,11 @@ class Translations$ui$en {
 	/// en: 'Please select a location'
 	String get pleaseSelectLocation => 'Please select a location';
 
-	/// en: 'You can close this window and return to the app.'
-	String get portalReturnMessage => 'You can close this window and return to the app.';
-
-	/// en: 'Done'
-	String get portalReturnTitle => 'Done';
-
 	/// en: 'Forecast'
 	String get predictionsTitle => 'Forecast';
 
 	/// en: 'Preferences'
 	String get preferences => 'Preferences';
-
-	/// en: 'Premium - annual'
-	String get premiumAnnual => 'Premium - annual';
-
-	/// en: 'Premium - monthly'
-	String get premiumMonthly => 'Premium - monthly';
-
-	/// en: 'Premium subscription required to generate daily transit readings'
-	String get premiumRequiredForDailyTransit => 'Premium subscription required to generate daily transit readings';
-
-	/// en: 'Premium subscription required to generate monthly transit readings'
-	String get premiumRequiredForMonthlyTransit => 'Premium subscription required to generate monthly transit readings';
-
-	/// en: 'To regenerate this reading in another language you need a premium subscription'
-	String get premiumRequiredForRegeneration => 'To regenerate this reading in another language you need a premium subscription';
-
-	/// en: 'Premium subscription required to create couple compatibility analyses'
-	String get premiumRequiredForSynastry => 'Premium subscription required to create couple compatibility analyses';
-
-	/// en: 'Premium - semiannual'
-	String get premiumSemiannual => 'Premium - semiannual';
 
 	/// en: 'Preparing reading...'
 	String get preparingReading => 'Preparing reading...';
@@ -3000,9 +2571,6 @@ class Translations$ui$en {
 	/// en: 'Profile updated successfully'
 	String get profileUpdatedSuccessfully => 'Profile updated successfully';
 
-	/// en: 'Reactivate'
-	String get reactivateSubscription => 'Reactivate';
-
 	/// en: 'Read'
 	String get read => 'Read';
 
@@ -3014,9 +2582,6 @@ class Translations$ui$en {
 
 	/// en: 'Reading generated successfully!'
 	String get readingGeneratedSuccessfully => 'Reading generated successfully!';
-
-	/// en: 'BEST VALUE'
-	String get recommendedPlan => 'BEST VALUE';
 
 	/// en: 'Regenerate in ${language}'
 	String regenerateInLanguage({required Object language}) => 'Regenerate in ${language}';
@@ -3057,26 +2622,11 @@ class Translations$ui$en {
 	/// en: 'Reset your password'
 	String get resetPasswordTitle => 'Reset your password';
 
-	/// en: 'Restore purchases'
-	String get restorePurchases => 'Restore purchases';
-
 	/// en: 'Retry'
 	String get retry => 'Retry';
 
 	/// en: 'Save'
 	String get save => 'Save';
-
-	/// en: 'Save 20%'
-	String get save20Percent => 'Save 20%';
-
-	/// en: 'Save 33%'
-	String get save33Percent => 'Save 33%';
-
-	/// en: 'Save 40%'
-	String get save40Percent => 'Save 40%';
-
-	/// en: 'SAVE ${amount}/YEAR'
-	String saveAmount({required Object amount}) => 'SAVE ${amount}/YEAR';
 
 	/// en: 'Save changes'
 	String get saveChanges => 'Save changes';
@@ -3123,9 +2673,6 @@ class Translations$ui$en {
 	/// en: 'Select Month'
 	String get selectMonth => 'Select Month';
 
-	/// en: 'Semiannual'
-	String get semiannual => 'Semiannual';
-
 	/// en: 'Send confirmation link'
 	String get sendConfirmationLink => 'Send confirmation link';
 
@@ -3153,32 +2700,17 @@ class Translations$ui$en {
 	/// en: 'Settings'
 	String get settingsTitle => 'Settings';
 
-	/// en: '7 days of free trial'
-	String get sevenDaysFreeTrial => '7 days of free trial';
-
 	/// en: 'Share PDF'
 	String get sharePdf => 'Share PDF';
 
 	/// en: 'Sign in'
 	String get signIn => 'Sign in';
 
+	/// en: 'Sign in to generate the reading in this language'
+	String get signInRequiredForRegeneration => 'Sign in to generate the reading in this language';
+
 	/// en: 'Sign up'
 	String get signUp => 'Sign up';
-
-	/// en: '6 months'
-	String get sixMonthsPeriod => '6 months';
-
-	/// en: 'Standard - annual'
-	String get standardAnnual => 'Standard - annual';
-
-	/// en: 'Standard - monthly'
-	String get standardMonthly => 'Standard - monthly';
-
-	/// en: 'Standard - semiannual'
-	String get standardSemiannual => 'Standard - semiannual';
-
-	/// en: 'START FREE - 7 DAYS'
-	String get startFreeSevenDays => 'START FREE - 7 DAYS';
 
 	/// en: 'Start now'
 	String get startNow => 'Start now';
@@ -3191,75 +2723,6 @@ class Translations$ui$en {
 
 	/// en: 'Subscribe to monthly horoscope'
 	String get subscribeToMonthly => 'Subscribe to monthly horoscope';
-
-	/// en: 'Subscription activated successfully!'
-	String get subscriptionActivated => 'Subscription activated successfully!';
-
-	/// en: 'Active'
-	String get subscriptionActive => 'Active';
-
-	/// en: 'Amount'
-	String get subscriptionAmount => 'Amount';
-
-	/// en: 'Subscription cancelled successfully'
-	String get subscriptionCancelledSuccessfully => 'Subscription cancelled successfully';
-
-	/// en: 'Ends on'
-	String get subscriptionCancelsOn => 'Ends on';
-
-	/// en: 'Failed to confirm subscription. Please contact support'
-	String get subscriptionConfirmationFailed => 'Failed to confirm subscription. Please contact support';
-
-	/// en: 'Renews on'
-	String get subscriptionEndDate => 'Renews on';
-
-	/// en: 'Payment Incomplete'
-	String get subscriptionIncomplete => 'Payment Incomplete';
-
-	/// en: 'This subscription was purchased outside the App Store: you can manage it on the website'
-	String get subscriptionManagedElsewhere => 'This subscription was purchased outside the App Store: you can manage it on the website';
-
-	/// en: 'Payment Overdue'
-	String get subscriptionPastDue => 'Payment Overdue';
-
-	/// en: 'This subscription was purchased in the Android app: you can manage it there or on the website'
-	String get subscriptionPurchasedOnAndroid => 'This subscription was purchased in the Android app: you can manage it there or on the website';
-
-	/// en: 'This subscription was purchased in the Linux app: you can manage it there or on the website'
-	String get subscriptionPurchasedOnLinux => 'This subscription was purchased in the Linux app: you can manage it there or on the website';
-
-	/// en: 'This subscription was purchased on the website: you can manage it there'
-	String get subscriptionPurchasedOnWeb => 'This subscription was purchased on the website: you can manage it there';
-
-	/// en: 'This subscription was purchased in the Windows app: you can manage it there or on the website'
-	String get subscriptionPurchasedOnWindows => 'This subscription was purchased in the Windows app: you can manage it there or on the website';
-
-	/// en: 'To regenerate this reading in another language you need a subscription (standard is enough)'
-	String get subscriptionRequiredForRegeneration => 'To regenerate this reading in another language you need a subscription (standard is enough)';
-
-	/// en: 'Started on'
-	String get subscriptionStartDate => 'Started on';
-
-	/// en: 'Go to home'
-	String get subscriptionSuccessGoHome => 'Go to home';
-
-	/// en: 'Thank you for your support. You now have access to all features.'
-	String get subscriptionSuccessMessagePremium => 'Thank you for your support. You now have access to all features.';
-
-	/// en: 'Thank you for your support. You can now read unlimited birth charts.'
-	String get subscriptionSuccessMessageStandard => 'Thank you for your support. You can now read unlimited birth charts.';
-
-	/// en: 'Welcome to AstroGods!'
-	String get subscriptionSuccessTitle => 'Welcome to AstroGods!';
-
-	/// en: 'Your 7-day trial has started'
-	String get subscriptionSuccessTrialInfo => 'Your 7-day trial has started';
-
-	/// en: 'Trial'
-	String get subscriptionTrialing => 'Trial';
-
-	/// en: 'Payment Failed'
-	String get subscriptionUnpaid => 'Payment Failed';
 
 	/// en: 'Align'
 	String get subtitlePart1 => 'Align';
@@ -3311,9 +2774,6 @@ class Translations$ui$en {
 
 	/// en: 'Theme'
 	String get theme => 'Theme';
-
-	/// en: 'Then ${price}/${period}'
-	String thenPrice({required Object price, required Object period}) => 'Then ${price}/${period}';
 
 	/// en: 'Time of Birth'
 	String get timeOfBirth => 'Time of Birth';
@@ -3372,17 +2832,11 @@ class Translations$ui$en {
 	/// en: 'Update'
 	String get updateNow => 'Update';
 
-	/// en: 'Update Payment Method'
-	String get updatePaymentMethod => 'Update Payment Method';
-
 	/// en: 'Just a moment!'
 	String get updateRequired => 'Just a moment!';
 
 	/// en: 'Newsletter updated successfully'
 	String get updateSuccess => 'Newsletter updated successfully';
-
-	/// en: 'Upgrade to Premium'
-	String get upgrade => 'Upgrade to Premium';
 
 	/// en: 'Indicates any natural person who uses AstroGods.'
 	String get userDefinition => 'Indicates any natural person who uses AstroGods.';
@@ -3395,9 +2849,6 @@ class Translations$ui$en {
 
 	/// en: 'View chart'
 	String get viewChart => 'View chart';
-
-	/// en: 'View plans'
-	String get viewPlans => 'View plans';
 
 	/// en: 'View reading'
 	String get viewReading => 'View reading';
@@ -3422,9 +2873,6 @@ class Translations$ui$en {
 
 	/// en: 'Without the time of birth the reading will not take the Ascendant into account'
 	String get withoutBirthTimeWarning => 'Without the time of birth the reading will not take the Ascendant into account';
-
-	/// en: 'year'
-	String get yearPeriod => 'year';
 }
 
 /// The flat map containing all translations for locale <en>.
@@ -3456,9 +2904,10 @@ extension on Translations {
 			'about.faq7Answer' => 'No. Astrological elements have multiple symbolic meanings, and interpreting them within a specific energetic constitution requires an exchange between souls, hearts, and sensibilities. Moreover, the birth chart reveals a person\'s potentials, but not how much these have been developed or transcended: two individuals with identical charts can live in radically different ways. Only an astrologer, by knowing the person, can calibrate the interpretation.',
 			'about.faq7Question' => 'Does this app replace consultation with an astrologer?',
 			'about.faqNotSeriousSectionTitle' => 'Not serious stuff',
-			'about.faqRefundAnswerAfter' => ' and we\'ll refund you. We\'ll ask what went wrong because we want to improve, but you don\'t have to answer.',
-			'about.faqRefundAnswerBefore' => 'Yes. Email ',
-			'about.faqRefundQuestion' => 'I didn\'t like the service, can I get a refund?',
+			'about.faqOpenRouterCostAnswer' => 'OpenRouter works on a pay-per-use basis: you add credit to your account and each reading uses a small part of it. The cost depends on the model you choose and on the length of the reading; OpenRouter lists the rates of every model on its site. You can also set a spending limit on the key. AstroGods keeps none of it.',
+			'about.faqOpenRouterCostQuestion' => 'How much does a reading cost?',
+			'about.faqOpenRouterWhyAnswer' => 'AstroGods is free and sells nothing. To assemble the interpretations into a reading it uses a language model, and every request to a model has a cost. When you connect your OpenRouter account, you pay that cost directly to OpenRouter and choose the model you prefer. Your key stays encrypted on our servers and you can disconnect it whenever you want.',
+			'about.faqOpenRouterWhyQuestion' => 'Why do I need an OpenRouter account?',
 			'about.faqSectionTitle' => 'Frequently asked questions',
 			'about.faqSeriousSectionTitle' => 'Serious stuff',
 			'about.missionSectionTitle' => 'Our mission',
@@ -3710,20 +3159,8 @@ extension on Translations {
 			'legal.agreementDefinitionTitle' => 'Agreement',
 			'legal.amicableDisputeComposition' => 'Amicable dispute composition',
 			'legal.amicableDisputeResolution' => 'Users may report any disputes to the Owner, who will seek to resolve them amicably.',
-			'legal.anthropicApiDescription' => 'The Anthropic API gives access to Claude, the language model by Anthropic PBC that AstroGods uses to write the text of the readings.',
-			'legal.anthropicApiName' => 'Anthropic API',
-			'legal.appStoreDescription' => 'The App Store is Apple\'s service for buying apps and subscriptions. For subscriptions bought on iPhone, iPad and Mac, Apple handles the payment and shares with AstroGods only the details of the purchased subscription, such as the product, the dates and the transaction identifier.',
-			'legal.appStorePurchases' => 'AstroGods or certain Products sold on AstroGods must be purchased through a third-party app store. To make such purchases, Users are asked to follow the instructions in the relevant app store (for example "Apple App Store" or "Google Play"). This information may vary depending on the specific device used.',
-			'legal.appStoreTermsAcceptance' => 'Therefore, Users who make purchases through such third-party online stores are asked to carefully read and accept the related terms and conditions of sale.',
-			'legal.appStoreTermsPrecedence' => 'Unless otherwise specified, purchases made through third-party online stores are also subject to the terms and conditions of such third parties, such as the [App Store terms](https://www.apple.com/legal/internet-services/itunes/) and the [Google Play terms](https://play.google.com/about/play-terms/). Such terms and conditions prevail in any case of inconsistency or conflict with respect to these Terms.',
-			'legal.appleAccountAutoRenewal' => 'subscriptions automatically renew for the same duration unless the User communicates cancellation at least 24 hours before the expiration of the current subscription period;',
-			'legal.appleAccountManagement' => 'subscriptions can be managed or canceled directly through the User\'s [Apple App Store account settings](https://apps.apple.com/account/subscriptions).',
-			'legal.appleAccountPayment' => 'any payment due will be charged to the Apple account;',
-			'legal.appleAccountRefunds' => 'refunds for purchases made through the App Store are handled by Apple and must be requested from Apple through [its procedure](https://reportaproblem.apple.com).',
-			'legal.appleAccountRenewalCharges' => 'all fees or payments due for renewal will be charged within 24 hours before the expiration of the current period;',
-			'legal.appleAccountSubscriptions' => 'Users can subscribe to a Product using the Apple Account associated with their Apple App Store account through the related procedure on AstroGods. In doing so, Users acknowledge and accept that:',
-			'legal.appleAccountSubscriptionsTitle' => 'Subscriptions managed through Apple Account',
-			'legal.appleTermsPrecedence' => 'The above prevails over any conflicting or divergent provision of the Terms.',
+			'legal.apiKeyDefinition' => 'The secret code that OpenRouter issues when the User connects their account to AstroGods. It lets AstroGods send requests to OpenRouter on the User\'s behalf, charged to the User\'s OpenRouter account.',
+			'legal.apiKeyDefinitionTitle' => 'API key',
 			'legal.applicableLaw' => 'Applicable Law',
 			'legal.assignmentTermsApplication' => 'The provisions relating to the modification of these Terms apply.',
 			'legal.astroGodsDefinition' => 'The structure that enables the provision of the Service.',
@@ -3743,24 +3180,20 @@ extension on Translations {
 			'legal.astrologicalServicePoint6' => 'The User is responsible for the use they make of the information received in their personal growth journey',
 			'legal.authenticationDescription' => 'By registering or authenticating, Users allow AstroGods to identify them and give them access to dedicated services.\nDepending on what is indicated below, third-party services could provide simplified registration and authentication.',
 			'legal.authenticationTitle' => 'Registration and authentication',
-			'legal.automaticRenewal' => 'Automatic Renewal',
-			'legal.automaticRenewalPolicy' => 'Subscriptions renew automatically when they expire and are charged to the payment method used for the purchase: the method chosen at checkout for purchases through Stripe, or the Apple Account for purchases through the App Store.',
 			'legal.backendApi' => 'Backend API',
-			'legal.backendApiDescription' => 'To write readings, AstroGods replaces the names of the people in the charts with a placeholder. The services below receive only the planetary positions calculated from the birth data, the language of the reading and the grammatical gender to use in the text, if the User gave one. Giving a gender is optional; without it, the reading uses neutral wording, with no gendered agreement. They receive no names, birth dates or birth places, and no data that identifies the User or the people in the charts. AstroGods puts the real names back into the text on its own servers.',
+			'legal.backendApiDescription' => 'To write a reading, AstroGods sends a request through the OpenRouter account the User has connected, and OpenRouter forwards it to the provider of the chosen LLM. Before sending, AstroGods replaces the names of the people in the charts with a placeholder. The request carries only the planetary positions calculated from the birth data, the language of the reading and the grammatical gender to use in the text, if the User gave one. Giving a gender is optional; without it, the reading uses neutral wording, with no gendered agreement. OpenRouter and the LLM providers receive no names, birth dates or birth places, and no data that identifies the User or the people in the charts. AstroGods puts the real names back into the text on its own servers.\n\nWhen the User connects their OpenRouter account to AstroGods, OpenRouter issues an API key that lets AstroGods write readings at the User\'s expense. AstroGods stores this key on its servers, encrypted, together with the LLM the User chose. The key never reaches the app and serves only the User\'s own readings and newsletters. AstroGods keeps both until the User disconnects OpenRouter or deletes their account, and the User can also revoke the key from their OpenRouter account at any time.',
 			'legal.backendApiTitle' => 'Backend API',
-			'legal.billingAddress' => 'Billing address',
 			'legal.bindingManner' => 'in a binding manner. Capitalized terms are defined in the relevant section of this document.',
 			'legal.botRegistrationProhibited' => 'Account opening via bots or other automated means is not permitted.',
 			'legal.browserSettingsContent' => 'Most web browsers allow you to control cookies through their settings preferences. You can set your browser to refuse cookies or delete certain cookies. Generally, you can also manage similar technologies in the same way.',
 			'legal.browserSettingsTitle' => 'Browser settings',
-			'legal.cancellation' => 'Cancellation',
-			'legal.cancellationEffectiveTiming' => 'If the cancellation notice reaches the Owner before the subscription renewal date, the termination will take effect at the end of the current period.',
+			'legal.chosenModel' => 'Chosen LLM',
 			'legal.commonProvisions' => 'Common Provisions',
 			'legal.commonProvisionsSection' => 'Common Provisions',
 			'legal.communicatedDataDuringService' => 'Data communicated during service use',
 			'legal.communicationRequirement' => 'All communications relating to the use of AstroGods must be sent to the [contact details indicated in this document](mailto:contact@astrogods.it).',
 			'legal.competentJurisdiction' => 'Competent Jurisdiction',
-			'legal.complaintProcedure' => 'Users may address a complaint to the [Owner\'s email address](mailto:contact@astrogods.it) indicated in this document, including a brief description and, if applicable, details of the affected order, purchase, or account.',
+			'legal.complaintProcedure' => 'Users may address a complaint to the [Owner\'s email address](mailto:contact@astrogods.it) indicated in this document, including a brief description and, if applicable, details of the account concerned.',
 			'legal.complianceContent' => 'Our cookie policy complies with EU data protection standards. We do not use tracking tools for statistics or advertising and do not share your data with advertisers. To learn how we process your personal data, consult the [Privacy Policy](/privacy-policy).',
 			'legal.complianceSection' => 'Compliance',
 			'legal.consequencesOfBlockingContent' => 'If you choose to block or delete cookies, some features of our website may not work properly.',
@@ -3774,15 +3207,10 @@ extension on Translations {
 			'legal.contactUsSection' => 'Contact Us',
 			'legal.contacts' => 'Contacts',
 			'legal.contractAssignment' => 'Contract Assignment',
-			'legal.contractConclusion' => 'Order submission by the user determines the conclusion of the contract and gives rise to the User\'s obligation to pay the price, taxes and any additional charges and expenses, as specified in the order page.',
-			'legal.contractDuration' => 'Contract Duration',
-			'legal.contractDurationSection' => 'Contract Duration',
 			'legal.contractTransferRight' => 'The Owner reserves the right to transfer, assign, dispose of, novate, or subcontract any or all rights and obligations under these Terms, having regard for the legitimate interests of Users.',
-			'legal.contractualWithdrawalRight' => 'The Owner grants Users the contractual right to withdraw from the purchase contract according to the terms and conditions set out in the [relevant section of AstroGods](/subscription-plans) within 30 days of the conclusion of the contract. For purchases made through the App Store, [Apple\'s refund procedure](https://reportaproblem.apple.com) applies.',
-			'legal.contractualWithdrawalRightTitle' => 'Contractual withdrawal right',
 			'legal.cookiePolicy' => 'Cookie Policy',
 			'legal.cookiePolicyContent' => 'AstroGods only uses the cookies and browser storage needed for it to work and no tracking tools for statistics or advertising. To learn more, consult the [Cookie Policy](/cookie-policy).',
-			'legal.cookiePolicyLastModified' => 'Last modified: October 19, 2026',
+			'legal.cookiePolicyLastModified' => 'Last modified: December 1, 2026',
 			'legal.cookiePolicyPageTitle' => 'Cookie Policy',
 			'legal.cookiePolicySection' => 'Cookie Policy',
 			'legal.cookiePolicyTitle' => 'Cookie Policy',
@@ -3792,7 +3220,7 @@ extension on Translations {
 			'legal.cookiesAndTrackingTitle' => 'Cookies',
 			'legal.dataControllerEmail' => 'contact@astrogods.it',
 			'legal.dataControllerEmailLabel' => 'Data Controller email address: ',
-			'legal.dataControllerName' => 'Arcangelo Massari, Via Ugo La Malfa 7, 40064 Ozzano dell\'Emilia (BO), Italy',
+			'legal.dataControllerName' => 'Arcangelo Massari',
 			'legal.dataControllerSection' => 'Data Controller',
 			'legal.dataTypesDetailedContent' => 'Complete details on each type of Personal Data collected are provided in the dedicated sections of this privacy policy or through specific information texts displayed before the collection of the Data.\n\nPersonal Data may be freely provided by the User or, in the case of Usage Data, collected automatically during the use of AstroGods.\n\nUnless otherwise specified, all Data requested by AstroGods is mandatory. If the User refuses to provide it, it might be impossible for AstroGods to provide the Service. In cases where AstroGods indicates some Data as optional, Users are free to refrain from providing such Data without any consequence on the availability or operation of the Service.\n\nUsers who have doubts about which Data is mandatory are encouraged to contact the Owner.\n\nAstroGods uses Cookies only to provide the Service requested by the User, as described in the [Cookie Policy](/cookie-policy).\n\nThe User takes responsibility for the Personal Data of third parties obtained, published or shared through AstroGods.',
 			'legal.dataTypesIntro' => 'Among the Personal Data collected by AstroGods, independently or through third parties, there are:',
@@ -3804,25 +3232,16 @@ extension on Translations {
 			'legal.definitions' => 'Definitions and Legal References',
 			'legal.definitionsContent' => '### Personal Data (or Data)\n\nAny information that directly, indirectly, or in connection with other information allows for the identification or identifiability of a natural person.\n\n### Usage Data\n\nInformation collected automatically through AstroGods (or third-party services employed in AstroGods), which can include: the IP addresses or domain names of the computers utilized by the Users who use AstroGods, the URI addresses (Uniform Resource Identifier), the time of the request, the method utilized to submit the request to the server, the size of the file received in response, the numerical code indicating the status of the server\'s answer (successful outcome, error, etc.), the country of origin, the features of the browser and the operating system utilized by the User, the various time details per visit (e.g., the time spent on each page within the Application) and the details about the path followed within the Application with special reference to the sequence of pages visited, and other parameters about the device operating system and/or the User\'s IT environment.\n\n### User\n\nThe individual using AstroGods who, unless otherwise specified, coincides with the Data Subject.\n\n### Data Subject\n\nThe natural person to whom the Personal Data refers.\n\n### Data Processor (or Processor)\n\nThe natural or legal person, public authority, agency or other body which processes Personal Data on behalf of the Controller, as described in this privacy policy.\n\n### Data Controller (or Owner)\n\nThe natural or legal person, public authority, agency or other body which, alone or jointly with others, determines the purposes and means of the processing of Personal Data, including the security measures concerning the operation and use of AstroGods. The Data Controller, unless otherwise specified, is the Owner of AstroGods.\n\n### AstroGods (or this Application)\n\nThe means by which the Personal Data of the User is collected and processed.\n\n### Service\n\nThe service provided by AstroGods as described in the relative [terms](/terms-and-conditions) and on this site/application.\n\n### European Union (or EU)\n\nUnless otherwise specified, all references made within this document to the European Union include all current member states to the European Union and the European Economic Area.\n\n### Cookie\n\nCookies are small sets of data stored in the User\'s browser.\n\n### Legal information\n\nThis privacy policy relates solely to AstroGods, if not stated otherwise within this document.',
 			'legal.definitionsSection' => 'Definitions and Legal References',
-			'legal.delivery' => 'Delivery',
-			'legal.deliveryCostException' => 'However, the additional cost arising from the choice of a particular delivery method other than the cheapest standard delivery offered by the Owner will remain the User\'s responsibility.',
-			'legal.deliveryOfDigitalContent' => 'Delivery of Digital Content',
-			'legal.deliverySection' => 'Delivery',
 			'legal.deviceIdentifiers' => 'Device identifiers',
 			'legal.deviceInformation' => 'Device information',
-			'legal.deviceRequirements' => 'Users acknowledge and accept that, to download and/or use the Product, the chosen device(s) and their respective software (including operating systems) must be legal, commonly used, updated and in line with current market standards.',
 			'legal.differentiatedLicensing' => 'Differentiated licensing for content',
 			'legal.differentiatedLicensingSection' => 'Differentiated licensing',
 			'legal.differentiatedLicensingText' => 'The contents of AstroGods are subject to three distinct licensing regimes:',
-			'legal.digitalContentDeliveryDetails' => 'Unless otherwise specified, astrological content purchased on AstroGods consists of textual interpretations and analyses (including birth chart analyses, predictions, and compatibility reports) delivered digitally through the online application interface. AstroGods functions primarily as an online service accessible through web browsers and mobile applications.',
-			'legal.digitalContentWithdrawalDeadline' => 'In the case of contracts for the purchase of digital content not provided on a material medium, the withdrawal deadline expires 14 days after the day of conclusion of the contract, unless the User has waived the right of withdrawal.',
 			'legal.directRegistration' => 'Direct registration',
 			'legal.directRegistrationDescription' => 'The User registers by filling out the registration form and directly providing their Personal Data to AstroGods.',
 			'legal.disputeResolution' => 'Dispute Resolution',
 			'legal.disputeResolutionSection' => 'Dispute Resolution',
 			'legal.doNotHesitateContact' => 'In such cases, do not hesitate to contact us.',
-			'legal.downloadLimitations' => 'Users acknowledge and accept that the possibility of downloading the purchased Product may be limited in time and space.',
-			'legal.effectsOfWithdrawal' => 'Effects of withdrawal',
 			'legal.emailSendingDescription' => 'AstroGods sends service emails, such as password recovery and email change confirmation, and, if the User subscribes, newsletters with the daily and monthly horoscope. The emails are sent from an AstroGods mail server hosted by IONOS SE.',
 			'legal.emailSendingTitle' => 'Email delivery',
 			'legal.euExtendedContent' => '### Legal basis for processing\n\nThe Owner may process User Personal Data if one of the following conditions exists:\n\n- Users have given their consent for one or more specific purposes;\n- processing is necessary for the performance of an agreement with the User and/or for any pre-contractual obligations thereof;\n- processing is necessary for compliance with a legal obligation to which the Owner is subject;\n- processing is necessary for the performance of a task carried out in the public interest or in the exercise of official authority vested in the Owner;\n- processing is necessary for the legitimate interests pursued by the Owner or by a third party.\n\nIn any case, the Owner will gladly help to clarify the specific legal basis that applies to the processing, and in particular whether the provision of Personal Data is a statutory or contractual requirement, or a requirement necessary to enter into a contract.\n\n### Further information about retention time\n\nUnless specified otherwise in this document, Personal Data shall be processed and stored for as long as required by the purpose they have been collected for and may be stored for longer due to applicable legal obligation or based on the Users\' consent.\n\nTherefore:\n\n- Personal Data collected for purposes related to the performance of a contract between the Owner and the User shall be retained until such contract has been fully performed.\n- Personal Data collected for the purposes of the Owner\'s legitimate interests shall be retained as long as needed to fulfill such purposes. Users may find specific information regarding the legitimate interests pursued by the Owner within the relevant sections of this document or by contacting the Owner.\n\nThe Owner may be allowed to retain Personal Data for a longer period whenever the User has given consent to such processing, as long as such consent is not withdrawn. Furthermore, the Owner may be obliged to retain Personal Data for a longer period whenever required to do so for the performance of a legal obligation or upon order of an authority.\n\nOnce the retention period expires, Personal Data shall be deleted. Therefore, the right to access, the right to erasure, the right to rectification and the right to data portability cannot be enforced after expiration of the retention period.\n\n### The rights of Users based on the General Data Protection Regulation (GDPR)\n\nUsers may exercise certain rights regarding their Data processed by the Owner.\n\nIn particular, Users have the right to do the following, to the extent permitted by law:\n\n- **Withdraw their consent at any time.** Users have the right to withdraw consent where they have previously given their consent to the processing of their Personal Data.\n- **Object to processing of their Data.** Users have the right to object to the processing of their Data if the processing is carried out on a legal basis other than consent.\n- **Access their Data.** Users have the right to learn if Data is being processed by the Owner, obtain disclosure regarding certain aspects of the processing and obtain a copy of the Data undergoing processing.\n- **Verify and seek rectification.** Users have the right to verify the accuracy of their Data and ask for it to be updated or corrected.\n- **Restrict the processing of their Data.** Users have the right to restrict the processing of their Data. In this case, the Owner will not process their Data for any purpose other than storing it.\n- **Have their Personal Data deleted or otherwise removed.** Users have the right to obtain the erasure of their Data from the Owner or to delete their account from the [Settings](/settings?section=deleteAccount).\n- **Receive their Data and have it transferred to another controller.** Users have the right to receive their Data in a structured, commonly used and machine readable format and, if technically feasible, to have it transmitted to another controller without any hindrance.\n- **Lodge a complaint.** Users have the right to bring a claim before their competent data protection authority.\n\nUsers are also entitled to learn about the legal basis for Data transfers abroad including to any international organization governed by public international law or set up by two or more countries, such as the UN, and about the security measures taken by the Owner to safeguard their Data.\n\n### Details about the right to object to processing\n\nWhere Personal Data is processed for a public interest, in the exercise of an official authority vested in the Owner or for the purposes of the legitimate interests pursued by the Owner, Users may object to such processing by providing a ground related to their particular situation to justify the objection.\n\nUsers must know that, however, should their Personal Data be processed for direct marketing purposes, they can object to that processing at any time, free of charge and without providing any justification. Where the User objects to processing for direct marketing purposes, the Personal Data will no longer be processed for such purposes. To learn whether the Owner is processing Personal Data for direct marketing purposes, Users may refer to the relevant sections of this document.\n\n### How to exercise these rights\n\nAny requests to exercise User rights can be directed to the Owner through the [contact details provided in this document](mailto:contact@astrogods.it). Such requests are free of charge and will be answered by the Owner as early as possible and always within one month, providing Users with the information required by law. Any rectification or erasure of Personal Data or restriction of processing will be communicated by the Owner to each recipient, if any, to whom the Personal Data has been disclosed unless this proves impossible or involves disproportionate effort. At the Users\' request, the Owner will inform Users about those recipients.',
@@ -3831,19 +3250,14 @@ extension on Translations {
 			'legal.euInfoTitle' => 'Additional information for European Union users',
 			'legal.europeanConsumerException' => 'The above does not apply to Users acting as European Consumers or Consumers located in the United Kingdom, Switzerland, Norway, or Iceland.',
 			'legal.europeanConsumerExceptionTitle' => 'Exception for Consumers in Europe',
-			'legal.europeanConsumersWithdrawal' => 'Where none of the exceptions listed below apply, Users acting as European Consumers have the legal right to withdraw from contracts concluded online (distance contracts) within the time period specified below for any reason and without justification.',
 			'legal.europeanDefinition' => 'Applies when the User, regardless of nationality, is located in the European Union.',
 			'legal.europeanDefinitionTitle' => 'European (or Europe)',
 			'legal.europeanSeverability' => 'Should a provision of these Terms be or become null, invalid, or ineffective, the parties will endeavor to identify amicably a valid and effective provision to replace the null, invalid, or ineffective one. In case of failure to reach agreement as described above, if permitted or provided by applicable law, the null, invalid, or ineffective provision will be replaced by the applicable legal provisions.',
 			'legal.europeanUnion' => 'European Union',
 			'legal.europeanUsersTitle' => 'European Users',
-			'legal.exclusiveJurisdiction' => 'Exclusive jurisdiction to hear any dispute arising from or in connection with the Terms belongs to the court of the place where the Owner is established, as indicated in the relevant section of this document.',
-			'legal.exerciseOfWithdrawalRight' => 'Exercise of the right of withdrawal',
+			'legal.exclusiveJurisdiction' => 'Exclusive jurisdiction to hear any dispute arising from or in connection with the Terms belongs to the Italian court competent for the place where the Owner is established.',
 			'legal.externalResources' => 'Access to External Resources',
 			'legal.externalResourcesDisclaimer' => 'Through AstroGods, Users may have access to resources provided by third parties. Users acknowledge and accept that the Owner has no control over such resources.',
-			'legal.fixedTermSubscriptionEnd' => 'Once the subscription duration has ended, the Product will no longer be accessible.',
-			'legal.fixedTermSubscriptionText' => 'Paid fixed-term subscriptions start from the day the Owner receives payment and remain active for the duration of the subscription chosen by the User.',
-			'legal.fixedTermSubscriptions' => 'Fixed-term Subscriptions',
 			'legal.forceMAjeureExclusion' => 'damages or losses arising from interruptions or malfunctions of AstroGods due to force majeure or unforeseen and unforeseeable events and, in any case, independent of the will and beyond the control of the Owner, such as, by way of example only, failures or interruptions of telephone or electrical lines, Internet connection and/or other means of transmission, inaccessibility of websites, strikes, natural disasters, viruses and computer attacks, interruptions in the supply of third-party products, services or applications;',
 			'legal.forceMAjeureUnavailability' => 'Additionally, the Service may not be available for reasons beyond the reasonable control of the Owner, such as force majeure (e.g., infrastructure malfunctions, blackouts, etc.).',
 			'legal.genderOptional' => 'Gender (optional)',
@@ -3852,7 +3266,7 @@ extension on Translations {
 			'legal.germany' => 'Germany',
 			'legal.googleMapsDescription' => 'Google Maps Platform is a maps and place search service provided by Google Ireland Limited.',
 			'legal.googleOAuthDescription' => 'Google OAuth is an authentication service provided by Google Inc.',
-			'legal.governingLaw' => 'The Terms are governed by the law of the place where the Owner is established, as indicated in the relevant section of this document, regardless of conflict of law rules.',
+			'legal.governingLaw' => 'The Terms are governed by Italian law, regardless of conflict of law rules.',
 			'legal.hetznerDescription' => 'Hetzner is a hosting service provided by Hetzner Online GmbH.',
 			'legal.hostingAndBackend' => 'Hosting and backend infrastructure',
 			'legal.hostingBackendDescription' => 'This type of service has the function of hosting Data and files that allow AstroGods to function, enable its distribution and provide ready-to-use infrastructure to deliver specific AstroGods functionalities.\n\nSome services among those listed below, if present, may work on geographically distributed servers, making it difficult to determine the actual location where Personal Data is stored.',
@@ -3868,8 +3282,8 @@ extension on Translations {
 			'legal.ireland' => 'Ireland',
 			'legal.italy' => 'Italy',
 			'legal.judicialRightsPreservation' => 'Without prejudice to the Users\' right to bring legal action, in case of disputes concerning the use of AstroGods or the Service, Users are requested to contact the Owner at the [contact details indicated in this document](mailto:contact@astrogods.it).',
-			'legal.lastModified' => 'Last modified: November 11, 2026',
-			'legal.lastModifiedTerms' => 'Last modified: November 11, 2026',
+			'legal.lastModified' => 'Last modified: December 2, 2026',
+			'legal.lastModifiedTerms' => 'Last modified: December 2, 2026',
 			'legal.legalRelationship' => 'any other Agreement or legal relationship with the Owner',
 			'legal.liabilityAndIndemnification' => 'Liability and Indemnification',
 			'legal.liabilityExceptions' => 'The foregoing does not limit the Owner\'s liability for death, personal injury or damage to physical or mental integrity, damages arising from breach of essential contractual obligations, such as obligations strictly necessary to achieve the purpose of the contract, and/or damages caused intentionally or through gross negligence, provided that the User\'s use of AstroGods has been appropriate and correct.',
@@ -3888,52 +3302,34 @@ extension on Translations {
 			'legal.noResponsibilityIntro' => 'In particular, within the limits set out above, the Owner assumes no responsibility regarding:',
 			'legal.noWaiverImplied' => 'No Waiver Implied',
 			'legal.nonDirectLossExclusion' => 'any losses that are not a direct consequence of a breach of the Terms by the Owner;',
-			'legal.nonEuropeanUsersNoRights' => 'Users who do not meet these requirements do not have the rights described in this section. The Consumer will be liable to the Seller only for any diminished value of the goods resulting from handling of the goods other than what is necessary to establish the nature, characteristics and functioning of the goods.',
 			'legal.notOnProhibitedList' => 'User is not listed on any US government list of prohibited contractors',
 			'legal.notUnderEmbargo' => 'User is not located in a country subject to a US government embargo or listed as a terrorist-sponsoring country',
 			'legal.offensesToOwnerOrThird' => 'offenses to the Owner or a third party.',
 			'legal.oneAccountPerUser' => 'Unless otherwise specified, each User may create only one account.',
-			'legal.openRouterDescription' => 'OpenRouter is a service by OpenRouter, Inc. that forwards the requests of AstroGods to the Anthropic API.',
-			'legal.orderConfirmation' => 'Once the order is submitted, Users will receive an order receipt confirmation.',
-			'legal.orderConfirmationEmail' => 'Once the order is submitted, Users will receive an order receipt confirmation.',
-			'legal.orderSubmission' => 'Order Submission',
-			'legal.orderSubmissionConsequences' => 'Order submission entails the following:',
-			'legal.orderSubmissionRequirement' => 'To submit the order, Users are required to accept these Terms and use the respective button or mechanism on AstroGods, thereby committing to pay the agreed price.',
-			'legal.ownerAddress' => 'Via Ugo La Malfa 7, 40064 Ozzano dell\'Emilia (BO), Italy',
+			'legal.openRouterApiKey' => 'OpenRouter API key (encrypted)',
+			'legal.openRouterCosts' => 'OpenRouter, Inc. charges every reading to the User\'s OpenRouter account, at the cost of the chosen LLM. These costs, the credit on the account and the use of OpenRouter are governed by the [OpenRouter terms](https://openrouter.ai/terms), which bind only the User and OpenRouter. The Owner receives no part of these costs.',
+			'legal.openRouterDescription' => 'OpenRouter is a service by OpenRouter, Inc. where the User holds their own account, connected to AstroGods. It forwards each request to the provider of the LLM the User chose, such as Anthropic, OpenAI or Google, and charges the cost to the User\'s OpenRouter account.',
+			'legal.openRouterFreeService' => 'AstroGods is free. Without an account, anyone can calculate a birth chart and view its chart wheel. Written readings of any kind require an AstroGods account connected to the User\'s own OpenRouter account through the "Connect OpenRouter" button. The User then chooses an LLM from those available on OpenRouter.',
+			'legal.openRouterKeyRevocation' => 'The User can revoke the key at any time. Disconnecting OpenRouter in the [Settings](/settings) deletes it from AstroGods, and the User can also revoke it directly from their account on [openrouter.ai](https://openrouter.ai). Deleting the AstroGods account deletes the key as well.',
+			'legal.openRouterKeyStorage' => 'When the User connects their OpenRouter account to AstroGods, OpenRouter issues an API key that lets AstroGods write readings at the User\'s expense. AstroGods stores this key encrypted on its servers and never sends it back to the app. AstroGods uses the key only for the User\'s own readings and, if the User subscribes to them, for the daily and monthly horoscope newsletters.',
+			'legal.openRouterKeyTitle' => 'API key',
+			'legal.openRouterLiability' => 'OpenRouter and the LLM providers are third parties beyond the Owner\'s control. The Owner takes no responsibility for the charges OpenRouter makes to the User, for its terms or for outages, delays and errors of OpenRouter or of the chosen LLM. When OpenRouter rejects a request, for example because the account has run out of credit, the reading is not generated.',
+			'legal.openRouterLiabilityTitle' => 'Responsibility for OpenRouter',
+			'legal.openRouterSection' => 'OpenRouter account',
+			'legal.openRouterServiceTitle' => 'A free service',
+			'legal.openRouterTitle' => 'Using AstroGods with an OpenRouter account',
 			'legal.ownerDefinition' => 'Indicates the natural or legal person who provides AstroGods and/or offers the Service to Users.',
 			'legal.ownerDefinitionTitle' => 'Owner (or We)',
 			'legal.ownerEmail' => 'Owner\'s email address:',
 			'legal.ownerName' => 'Arcangelo Massari',
-			'legal.ownerPhone' => 'Owner\'s phone number:',
 			'legal.ownerProtectiveRights' => 'Therefore, the Owner reserves the right to adopt any suitable measure to protect their legitimate interests, and in particular to deny the User access to AstroGods or the Service, terminate contracts, report any objectionable activity carried out through AstroGods or the Service to competent authorities - e.g. judicial or administrative authority - whenever the User implements or there is suspicion that they implement:',
-			'legal.ownershipReservation' => 'Until receipt of payment of the full purchase price by the Owner, the User does not acquire ownership of the ordered Products.',
-			'legal.ownershipReservationTitle' => 'Ownership reservation',
-			'legal.paidProducts' => 'Paid Products',
-			'legal.paidSubscriptionSuspension' => 'However, the closure of the User account will be suspended until the expiry of any paid subscription services purchased by the User.',
 			'legal.passwordSecurity' => 'It is the Users\' responsibility to keep their access credentials secure and confidential. To this end, Users must choose a password that corresponds to the highest level of security available on AstroGods.',
-			'legal.paymentFailed' => 'Payment Failed',
-			'legal.paymentFailedDescription' => 'Your subscription payment could not be processed. Please update your payment method to continue using our services.',
-			'legal.paymentFailureConsequences' => 'In the event that payment made with one of the available methods fails or is rejected by the payment service provider, the Owner is not obligated to execute the order. In the event that payment is not successful, the Owner reserves the right to request the User to reimburse any related expenses or damages.',
-			'legal.paymentInformation' => 'Payment information',
-			'legal.paymentManagement' => 'Payment management',
-			'legal.paymentManagementDescription' => 'Unless otherwise specified, AstroGods processes all payments with credit card, bank transfer or other means through external payment service providers. In general, and unless otherwise indicated, Users are requested to provide payment details and personal information directly to such payment service providers.\nAstroGods is not involved in the collection and processing of such information: it will instead only receive a notification from the relevant payment service provider about the payment made.',
-			'legal.paymentManagementTitle' => 'Payment management',
-			'legal.paymentMethods' => 'Payment Methods',
-			'legal.paymentMethodsConditions' => 'Stripe Technology Europe Ltd handles payments made through Stripe, while Apple handles those made through the App Store. AstroGods does not store or have access to your payment card details.',
-			'legal.paymentMethodsInfo' => 'On the website and in the Android, Windows and Linux apps, AstroGods processes payments through Stripe, a PCI DSS certified payment processor. Accepted payment methods include major credit and debit cards (Visa, Mastercard, American Express), digital wallets (Apple Pay, Google Pay), and other methods available through Stripe in your region. In the iPhone, iPad and Mac apps, subscriptions are purchased through Apple\'s App Store, as described in the section on subscriptions managed through Apple Account.',
-			'legal.paymentObligationRemains' => 'The suspension or cancellation of an account for causes attributable to the User does not exempt the User from payment of fees or prices that may be applicable.',
-			'legal.paymentProcessingError' => 'Payment processing error occurred',
-			'legal.paymentThirdPartyHandling' => 'All payments are handled independently by third-party services. Therefore, AstroGods does not collect payment-related data – such as credit card numbers – but receives a notification once the payment has been successful. For further information on the processing of personal data and related rights, the User can refer to the [AstroGods privacy policy](/privacy-policy).',
 			'legal.permittedUse' => 'Permitted Use',
 			'legal.permittedUseText' => 'AstroGods and the Service may only be used for the purposes for which they are offered, according to these Terms and applicable law.',
-			'legal.phoneNumber' => 'Phone number',
 			'legal.placeSearchDescription' => 'When the User searches for a birthplace, the AstroGods servers send the typed text to Google Maps Platform to suggest places and find their coordinates. Google receives the request from the AstroGods servers, so it does not receive the User\'s IP address or account data.',
 			'legal.placeSearchTitle' => 'Place search',
 			'legal.planetaryPositions' => 'Planetary positions',
 			'legal.previousVersionValidity' => 'The previous version continues to govern the relationship until acceptance of the changes by the User. This version may be requested from the Owner.',
-			'legal.pricing' => 'Pricing',
-			'legal.pricingPolicy' => 'Prices on AstroGods include all applicable fees, taxes and costs.',
-			'legal.pricingTransparency' => 'During the purchase procedure and before order submission, Users are duly informed of all fees, taxes and costs (including any shipping charges) that will be charged to them.',
 			'legal.privacyPolicy' => 'Privacy Policy',
 			'legal.privacyPolicyReference' => 'Privacy Policy',
 			'legal.privacyPolicyReferenceContent' => 'For detailed information about how we collect, use, and protect your personal data, please refer to our complete Privacy Policy.',
@@ -3945,45 +3341,19 @@ extension on Translations {
 			'legal.processingMethodsContent' => '### Processing methods\n\nThe Owner processes the Personal Data of Users by adopting appropriate security measures aimed at preventing unauthorized access, disclosure, modification or destruction of Personal Data.\n\nProcessing is carried out using computer and/or telematic tools, with organizational methods and logics strictly related to the indicated purposes. In addition to the Owner, in some cases, other subjects involved in the organization of AstroGods (administrative, commercial, marketing, legal personnel, system administrators) or external subjects (such as third-party technical service providers, postal couriers, hosting providers, IT companies, communication agencies) may have access to the Data, also appointed, if necessary, as Data Processors by the Owner. The updated list of Processors can always be requested from the Data Controller.\n\n### Location\n\nData is processed at the Owner\'s operating offices and in any other place where the parties involved in the processing are located.\n\nFor further information, contact the Owner.\n\nThe User\'s Personal Data may be transferred to a country other than the one where the User is located. To obtain further information on the place of processing, the User can refer to the section relating to details on Personal Data processing.\n\n### Retention time\n\nUnless otherwise specified in this document, Personal Data is processed and stored for the time required by the purposes for which it was collected and may be stored for a longer period due to any legal obligations or based on the consent of Users.',
 			'legal.processingMethodsSection' => 'Methods and place of processing',
 			'legal.processingMethodsTitle' => 'Methods and place of processing of collected Data',
-			'legal.productCharacteristicsSpecified' => 'The characteristics of the selected Product will be specified during the purchase procedure.',
-			'legal.productDefinition' => 'A good or service available through AstroGods, including specifically: astrological interpretations, birth chart analyses, astrological predictions and forecasts, compatibility reports, astrological educational content, and any other astrological service or digital content defined separately in this document.',
-			_ => null,
-		} ?? switch (path) {
-			'legal.productDefinitionTitle' => 'Product',
-			'legal.productDescription' => 'Product Description',
-			'legal.productDescriptionInfo' => 'Prices, descriptions and availability of astrological Products (including birth chart readings, compatibility analyses, daily and monthly predictions, and relationship insights) are specified in the respective sections of AstroGods and are subject to change without notice.',
-			'legal.productRepresentationDisclaimer' => 'Although Products on AstroGods are presented with the maximum technically possible accuracy, the representation on AstroGods through any means (including, as the case may be, graphic materials, images, colors, sounds) is to be understood as a mere reference and does not imply any guarantee regarding the characteristics of the Product purchased.',
-			'legal.promotionsAndDiscounts' => 'Promotions and Discounts',
-			'legal.promotionsDisclaimer' => 'The Owner may offer discounts or special promotions for the purchase of Products. Such promotions or discounts are always subject to the requirements and terms and conditions provided in the relevant section of AstroGods.',
-			'legal.promotionsDiscretion' => 'Promotions and offers are always granted at the sole discretion of the Owner.',
-			'legal.promotionsNoRights' => 'Repeated or periodic promotions or discounts do not constitute any claim or right enforceable by Users in the future.',
-			'legal.promotionsTimeLimit' => 'Depending on the case, discounts and promotions are valid for a certain period of time or until stocks run out. Unless otherwise specified, the time limitations of promotions and discounts refer to the time zone of the Owner\'s headquarters, as indicated in the contact details in this document.',
 			'legal.proprietaryContentStandard' => 'A) Software licensing',
 			'legal.proprietaryContentStandardTextAfter' => '. The backend, algorithms, trademarks, user database, and all server-side elements remain the exclusive property of the Owner with all rights reserved.',
 			'legal.proprietaryContentStandardTextBefore' => 'The application source code (frontend) is released under the GNU Affero General Public License v3.0 (AGPL-3.0) and is available at ',
 			'legal.providedByLabel' => 'Provided by: ',
-			'legal.purchaseHistory' => 'Purchase history',
-			'legal.purchaseNotifications' => 'All notifications related to the purchase procedure described above will be sent to the email address provided by the User for this purpose.',
-			'legal.purchaseProcedure' => 'Purchase Procedure',
-			'legal.purchaseProcedureSteps' => 'Each step, from product selection to order submission, is part of the purchase procedure. The purchase procedure includes the following steps:',
-			'legal.purchaseRegistrationRequired' => 'To purchase Products, the User is required to register or log in to AstroGods.',
-			'legal.purchaseViaAppStore' => 'Purchase via App Store',
 			'legal.purposesDetailedInfoText' => 'To obtain detailed information on the purposes of processing and the Personal Data specifically relevant to each purpose, the User can refer to the section "Details on Personal Data processing".',
 			'legal.purposesIntroText' => 'User Data is collected to enable the Owner to provide the Service, comply with legal obligations, respond to requests or enforcement actions, protect their rights and interests (or those of Users or third parties), identify any fraudulent or malicious activities, as well as for the following purposes:',
 			'legal.purposesSection' => 'Purposes of Processing',
-			'legal.refundTimeline' => 'The refund will be made without undue delay and in any case within 14 days from the day on which the Owner was informed of the User\'s decision to withdraw from the contract. Unless otherwise agreed with the User, the refund will be made using the same means of payment used for the initial transaction. The User will not incur any cost as a result of the withdrawal.',
 			'legal.registration' => 'Registration',
 			'legal.registrationAndAuth' => 'Registration and authentication',
-			'legal.registrationRequired' => 'To use the Service, User can open an account by providing all required data and information completely and truthfully. It is not possible to use the Service without opening a User account.',
+			'legal.registrationRequired' => 'Without an account, the User can calculate a birth chart and view its chart wheel. Everything else requires a User account: the written reading of the birth chart, synastry, transits and saving charts. The User agrees to provide truthful data when opening the account.',
 			'legal.registrationRequirementsText' => 'The registration of a User account on AstroGods is subject to the conditions specified below. By registering an account, the User confirms that they meet these conditions.',
 			'legal.registrationSuccessful' => 'Registration successful!',
-			'legal.renewalDurationMatch' => 'The renewal has the same duration as the original subscription period.',
 			'legal.responseTimeline' => 'The Owner will process the request without undue delay and within 14 days of its receipt.',
-			'legal.rightOfWithdrawal' => 'Right of Withdrawal',
-			'legal.salesTerms' => 'Sales terms and conditions',
-			'legal.salesTermsDetails' => 'The rates, duration and conditions applicable to the sale of such Products are described below and in the respective sections of AstroGods.',
-			'legal.salesTermsIntro' => 'Some of the Products offered on AstroGods as part of the service are paid.',
-			'legal.salesTermsSection' => 'Sales terms and conditions',
 			'legal.serviceDefinition' => 'The service offered through AstroGods as described in the Terms and on AstroGods.',
 			'legal.serviceDefinitionTitle' => 'Service',
 			'legal.serviceInterruption' => 'Service Interruption',
@@ -4002,18 +3372,7 @@ extension on Translations {
 			'legal.storeSupport' => 'The Owner alone provides maintenance and support for AstroGods, as described in these Terms or as required by law. The store has no obligation whatsoever to provide maintenance or support.',
 			'legal.storeThirdPartyBeneficiary' => 'Although these Terms are concluded between the Owner and the User only, the User acknowledges and accepts that the provider of the store from which they downloaded AstroGods, and its subsidiaries, are third party beneficiaries of these Terms. Once the User accepts these Terms, the store provider has the right to enforce them against the User.',
 			'legal.storeThirdPartyTerms' => 'When using AstroGods, the User must comply with the terms of the third parties involved, such as the store and the User\'s internet or mobile data provider.',
-			'legal.storeWarranty' => 'The Owner alone is responsible for any warranty on AstroGods, whether express or implied by law, to the extent it is not validly excluded. If AstroGods fails to conform to an applicable warranty, the User may notify the store, which will refund the purchase price according to its own procedures. To the maximum extent permitted by law, the store has no other warranty obligation. Any other claim, loss, liability, damage, cost or expense caused by the failure to conform to a warranty is the Owner\'s sole responsibility.',
-			'legal.stripeBillingAddress' => 'Within the Stripe checkout area, Users may also be asked to specify their billing and shipping address.',
-			'legal.stripeCheckoutAccess' => 'By clicking the checkout button, Users access the Stripe checkout area where they will be asked to provide their contact details and a payment method of their choice.',
-			'legal.stripeCustomerPortal' => 'Users can access the Stripe Customer Portal to view billing history, download invoices, update payment methods, and manage subscription settings. This portal is provided directly by Stripe and ensures secure access to payment and billing information.',
-			'legal.stripeDescription' => 'Stripe is a payment service provided by Stripe Technology Europe Ltd.',
-			'legal.stripeExpressCheckout' => 'Within the Stripe checkout area, Users will have the possibility to choose express checkout. Express checkout allows Users to complete the purchase directly, using payment information and contact details stored by the most common online payment management services (such as "ApplePay", "Google Pay", "Microsoft Pay").',
-			'legal.stripePaymentStorage' => 'Users who have not yet done so, can request Stripe to store their payment information for future purchases on AstroGods or on other sites that use Stripe as a payment gateway. For information on the processing of personal data and related rights, the User can consult the [privacy policy of Stripe](https://stripe.com/privacy) and that of [AstroGods](/privacy-policy).',
-			'legal.stripeRecurringPayments' => 'For subscriptions purchased through Stripe, Stripe securely stores payment method information to process recurring payments automatically. Users can manage, update, or cancel their payment methods and subscriptions through the customer portal accessible from their account settings.',
-			'legal.subscriptionContinuousProduct' => 'Through subscription, the User receives a Product continuously or periodically. Details regarding the type of subscription and termination are described below.',
-			'legal.subscriptionTermination' => 'Subscriptions can be canceled: (1) for purchases through Stripe, from the Stripe Customer Portal accessible from the [account settings](/settings?section=subscriptions); (2) for purchases through the App Store, from the [Apple Account settings](https://apps.apple.com/account/subscriptions); (3) by sending a clear cancellation notice to the Owner using the [contact details provided in this document](mailto:contact@astrogods.it).',
-			'legal.subscriptions' => 'Subscriptions',
-			'legal.subscriptionsTitle' => 'Subscriptions',
+			'legal.storeWarranty' => 'The Owner alone is responsible for any warranty on AstroGods, whether express or implied by law, to the extent it is not validly excluded. To the maximum extent permitted by law, the store has no warranty obligation regarding AstroGods. Any claim, loss, liability, damage, cost or expense caused by the failure to conform to a warranty is the Owner\'s sole responsibility.',
 			'legal.summary' => 'Summary',
 			'legal.summarySection' => 'Summary',
 			'legal.termsAcceptanceRequired' => 'Please read this document carefully.',
@@ -4025,7 +3384,7 @@ extension on Translations {
 			'legal.termsIntroduction' => 'Introduction',
 			'legal.termsIntroductionSection' => 'Introduction',
 			'legal.termsModification' => 'Terms Modification',
-			'legal.termsModificationAcceptance' => 'Continued use of the Service implies User acceptance of the updated Terms. If the User does not wish to accept the changes, they must cease using the Service and may withdraw from the Agreement.',
+			'legal.termsModificationAcceptance' => 'Continued use of the Service implies User acceptance of the updated Terms. If the User does not wish to accept the changes, they must cease using the Service and may close their account.',
 			'legal.termsModificationRight' => 'The Owner reserves the right to modify the Terms at any time. In such case, the Owner will give appropriate notice of the changes to Users.',
 			'legal.termsOfUse' => 'Terms of Use',
 			'legal.termsOfUseGeneralValidity' => 'Unless otherwise specified, the terms of use of AstroGods set out in this section have general validity.',
@@ -4035,61 +3394,24 @@ extension on Translations {
 			'legal.thisSiteDescription' => 'this website, accessible via browser, including related subdomains and any other site through which the Owner offers the Service;',
 			'legal.trackingToolsIntro' => 'AstroGods does not use tracking tools for statistics or advertising. It only uses the cookies and browser storage needed for it to work, for example to keep you signed in.',
 			'legal.trackingToolsSection' => 'No tracking',
-			'legal.trialAutoConversion' => 'Upon expiration, the trial period will automatically convert to the equivalent paid Product unless the User cancels the purchase before the trial period expires.',
-			'legal.trialPeriod' => 'Trial Period',
-			'legal.trialPeriodAvailability' => 'Users have the opportunity to try AstroGods or individual Products free of charge for a 7-day, non-renewable trial period. Some functions or features of AstroGods may not be available during the trial period. Additional conditions applicable to the trial period will be specified on AstroGods.',
 			'legal.trustedThirdParties' => 'Trusted third parties that help us process them',
+			_ => null,
+		} ?? switch (path) {
 			'legal.typesOfCookiesSection' => 'Types of cookies we use',
 			'legal.unauthorizedResale' => 'Users are not authorized to reproduce, duplicate, copy, sell, resell, or exploit AstroGods or the Service in whole or in part without the Owner\'s prior written consent, expressed directly or through a legitimate resale program.',
 			'legal.unitedStates' => 'United States',
 			'legal.usageData' => 'Usage data',
-			'legal.usageRightsReservation' => 'Until receipt of payment of the full purchase price by the Owner, the User does not acquire the usage rights of the ordered Products.',
-			'legal.usageRightsReservationTitle' => 'Usage rights reservation',
 			'legal.useOfService' => 'the use of AstroGods and',
 			'legal.userActivityLiabilityLimitation' => 'Limitation of liability for User activities on AstroGods',
 			'legal.userAssignmentRestriction' => 'The User is not authorized to assign or transfer their rights and obligations under the Terms without the written consent of the Owner.',
-			'legal.userCollaborationObligation' => 'In the event that the purchased Product requires action by the User, such as the provision of information or personal data, specifications or particular requests, order submission also constitutes the User\'s obligation to collaborate accordingly.',
 			'legal.userExclusiveResponsibility' => 'It is the User\'s exclusive responsibility to ensure that the use of AstroGods and/or the Service does not violate the law, regulations or the rights of third parties.',
-			'legal.userRights' => 'User Rights',
-			'legal.userRightsSection' => 'User Rights',
 			'legal.usingAccountClosureTools' => 'Using the [account closure tools](/settings?section=deleteAccount) available on AstroGods.',
 			'legal.usingAstroGodsUserDeclares' => 'By using AstroGods the User declares to meet the following requirements:',
 			'legal.viewCookiePolicy' => 'View Cookie Policy',
 			'legal.viewPrivacyPolicy' => 'View Privacy Policy',
 			'legal.violationsOfLaw' => 'violations of law, regulations and/or the Terms;',
-			'legal.voucherDefinition' => 'Any digital or paper code or voucher that allows the User to purchase the Product at a discounted price.',
-			'legal.voucherDefinitionTitle' => 'Voucher',
-			'legal.voucherExpiration' => 'The Voucher must be used within the specified validity period. Once the period expires, the Voucher will be automatically canceled. Any possibility of claiming rights, including refund of the Voucher value, is excluded;',
-			'legal.voucherFullRedemption' => 'The Voucher can only be redeemed in full at the time of purchase – partial use is not permitted;',
-			'legal.voucherNoCredit' => 'The User is not entitled to any credit/refund/compensation in case there is a difference between the Voucher value and the redeemed value;',
-			'legal.voucherNonCommercialUse' => 'The Voucher is to be understood exclusively for non-commercial use. The reproduction, counterfeiting and commercialization of the Voucher are strictly prohibited, as well as any illegal activity connected to the purchase and/or use of the Voucher.',
-			'legal.voucherSingleUse' => 'Unless otherwise specified, single-use Vouchers can be redeemed only once per purchase and can therefore be redeemed only once even in the case of installment purchases;',
-			'legal.voucherValidityRule' => 'Each Voucher is valid only if used according to the methods and within the time period specified on the website and/or on the Voucher;',
-			'legal.vouchers' => 'Vouchers',
-			'legal.vouchersAdditionalProvisions' => 'Any additional or divergent provisions applicable to the use of Vouchers reported in the relevant information page or on the Voucher itself prevail in any case, regardless of the provisions that follow.',
-			'legal.vouchersNotCumulative' => 'Vouchers are not cumulative;',
-			'legal.vouchersPromoForm' => 'Promotions and discounts may be offered in the form of Vouchers.',
-			'legal.vouchersRules' => 'Unless otherwise specified, the following rules apply to the use of Vouchers:',
-			'legal.vouchersViolationConsequences' => 'In case of violation of the conditions applicable to Vouchers, the Owner may legitimately refuse to fulfill their contractual obligations and expressly reserves the right to take action in appropriate venues, including judicial ones, in order to protect their rights and interests.',
 			'legal.whatAreCookiesContent' => 'Cookies are small data files that are placed on your computer or mobile device when you visit a website. They are widely used to make websites work more efficiently, provide better user experience, and to provide reporting information.',
 			'legal.whatAreCookiesSection' => 'What are cookies?',
-			'legal.whoHasWithdrawalRights' => 'Who has the right of withdrawal',
-			'legal.withdrawalDeadlineQuestion' => 'When does the withdrawal deadline expire?',
-			'legal.withdrawalEffects' => 'The Owner will refund all payments received, including delivery costs if any, to Users who have correctly exercised the right of withdrawal.',
-			'legal.withdrawalExercise' => 'To exercise the right of withdrawal, the User must send the Owner an unequivocal communication of their intention to withdraw from the contract.',
-			'legal.withdrawalFormAddress' => 'Arcangelo Massari\nVia Ugo La Malfa 7, 40064 Ozzano dell\'Emilia (BO), Italy\ncontact@astrogods.it',
-			'legal.withdrawalFormConsumerAddress' => 'Address of consumer(s):_____________________________________________',
-			'legal.withdrawalFormConsumerName' => 'Name of consumer(s):_____________________________________________',
-			'legal.withdrawalFormDate' => 'Date: _____________________________________________',
-			'legal.withdrawalFormDescription' => '_____________________________________________ (insert here a description of the goods/services from whose purchase you wish to withdraw)',
-			'legal.withdrawalFormHeader' => 'Addressed to:',
-			'legal.withdrawalFormInstructions' => 'For this purpose, the User may use the standard withdrawal form found in the definitions section of this document. However, the User is free to express their intention to withdraw from the contract in any other suitable form. In order to comply with the period within which the right must be exercised, the User must send the withdrawal declaration before the withdrawal deadline expires.',
-			'legal.withdrawalFormNotification' => 'I/we hereby notify withdrawal from my/our contract of sale for the following goods/services:',
-			'legal.withdrawalFormOrderDate' => 'Ordered on: _____________________________________________ (insert the date)',
-			'legal.withdrawalFormReceiveDate' => 'Received on: _____________________________________________ (insert the date)',
-			'legal.withdrawalFormSignature' => '(sign only if this form is notified in paper version)',
-			'legal.withdrawalFormTitle' => 'Standard withdrawal form',
-			'legal.withdrawalRightSummary' => 'Unless an exception applies, the User may enjoy the right to withdraw from the contract within the period specified below (usually 14 days) for any reason and without justification. The User can find more information about the right of withdrawal in this section.',
 			'releaseNotes.releaseNotes' => 'Release notes',
 			'releaseNotes.releaseNotesTitle' => 'What\'s new',
 			'releaseNotes.releaseNotes_2_0_1' => 'Initial release with birth chart readings, synastry analysis for couple compatibility, and daily and monthly transit predictions. PDF export. Full support for English and Italian.',
@@ -4120,32 +3442,25 @@ extension on Translations {
 			'releaseNotes.releaseNotes_5_0_2' => 'Small fixes to keep the app running smoothly.',
 			'releaseNotes.releaseNotes_5_0_3' => 'Selected options now keep their highlight color.',
 			'releaseNotes.releaseNotes_5_0_4' => 'The terms of use now include the app store clauses and the owner\'s address and phone number.',
+			'releaseNotes.releaseNotes_6_0_0' => 'Readings now run through your own OpenRouter account: connect it in the settings and choose any LLM from its catalog. You can start right away with the free models. Subscriptions can no longer be bought or renewed, and current subscribers keep their access until the end of the paid period. To get a reading you now need to be signed in to your account.',
 			'releaseNotes.version' => ({required Object version}) => 'Version ${version}',
 			'ui.about' => 'About',
 			'ui.account' => 'Account',
 			'ui.accountDeleted' => 'Account deleted successfully',
-			'ui.activeSubscriptionDeleteWarning' => 'You have an active subscription. To delete your account, your subscription will be cancelled first.\n\nThis action cannot be undone. All your data and saved charts will be permanently deleted.',
+			'ui.activeSubscriptionDeleteWarning' => 'You have an active subscription. Deleting your account cancels it, along with the time left in the current period.\n\nThis action cannot be undone. All your data and saved charts will be permanently deleted.',
 			'ui.addEmail' => 'Add email',
 			'ui.addNewsletter' => 'Add horoscope by email',
 			'ui.allNewsletters' => 'All newsletters',
-			'ui.allPremiumFeatures' => 'All Premium features',
 			'ui.alreadyHaveAccount' => 'Already have an account?',
 			'ui.analyzing' => 'ANALYZING...',
-			'ui.annual' => 'Annual',
 			'ui.anticipateYourDayWithTransits' => 'Anticipate your day with transit analysis',
 			'ui.anticipateYourMonthWithTransits' => 'Anticipate your month with transit analysis',
-			'ui.appleAutoRenewNotice' => 'The subscription renews automatically at the price shown unless you cancel it at least 24 hours before the current period ends. Payment is charged to your Apple account. You can manage or cancel it in your App Store account settings.',
-			'ui.appleSubscriptionDeleteWarning' => 'Deleting your account does not cancel your App Store subscription. To stop the renewals, cancel it in your App Store account settings.\n\nThis action cannot be undone. All your data and saved charts will be permanently deleted.',
 			'ui.appTitle' => 'AstroGods',
 			'ui.appVersion' => 'App Version',
 			'ui.at' => 'at',
 			'ui.authenticationRequired' => 'Authentication required',
 			'ui.backToForm' => 'Back to form',
 			'ui.backToLogin' => 'Back to login',
-			'ui.billedAnnually' => 'Billed annually',
-			'ui.billedAnnuallyAt' => ({required Object amount}) => 'billed ${amount}/year',
-			'ui.billedMonthly' => 'Billed monthly',
-			'ui.billedSemiannually' => 'Billed every 6 months',
 			'ui.birthChart' => 'Birth chart',
 			'ui.birthChartCreated' => 'Birth chart created successfully',
 			'ui.birthChartDescription' => 'The birth chart is the symbolic representation of the positions of celestial bodies at the moment of birth.',
@@ -4155,7 +3470,6 @@ extension on Translations {
 			'ui.birthChartOf' => ({required Object name}) => 'Birth chart of ${name}',
 			'ui.birthChartPreview' => 'Birth chart preview',
 			'ui.birthChartReading' => 'Birth Chart Reading',
-			'ui.birthChartReadings' => 'Birth chart readings',
 			'ui.birthChartUpdated' => 'Birth chart updated successfully',
 			'ui.birthChartsCountPlural' => ({required Object count}) => '${count} saved birth charts',
 			'ui.birthChartsCountSingular' => '1 saved birth chart',
@@ -4168,10 +3482,7 @@ extension on Translations {
 			'ui.birthTime' => 'Birth time',
 			'ui.birthTimeRequired' => 'Enter time or check unknown time',
 			'ui.cancel' => 'Cancel',
-			'ui.cancelSubscriptionAndDelete' => 'Cancel subscription and delete account',
-			'ui.cancellingSubscription' => 'Cancelling subscription...',
 			'ui.changePassword' => 'Change password',
-			'ui.changePlan' => 'Change plan',
 			'ui.chartNotAvailable' => 'Chart not available.',
 			'ui.chartOnlyMode' => 'Chart only, without reading',
 			'ui.chartRemovedFromPersonal' => 'Chart removed from personal',
@@ -4181,17 +3492,16 @@ extension on Translations {
 			'ui.chartsCountSingular' => '1 saved analysis',
 			'ui.checkSpamFolder' => 'Please also check your spam or junk folder',
 			'ui.checkYourEmail' => 'Check your email',
-			'ui.checkoutCancelledMessage' => 'You can close this window and return to the app',
-			'ui.checkoutCancelledTitle' => 'Checkout cancelled',
 			'ui.compatibilityAnalysis' => 'Compatibility Analysis',
 			'ui.confirmNewPassword' => 'Confirm new password',
 			'ui.confirmPassword' => 'Confirm Password',
-			'ui.confirmingSubscription' => 'Confirming your subscription...',
+			'ui.changeOpenRouterModel' => 'Change model',
+			'ui.clearSearch' => 'Clear search',
+			'ui.connectOpenRouter' => 'Connect OpenRouter',
 			'ui.connectionError' => 'Connection failed. Check your network and try again.',
 			'ui.connectionTimeout' => 'The request took too long. Please try again.',
 			'ui.continueWithApple' => 'Continue with Apple',
 			'ui.continueWithGoogle' => 'Continue with Google',
-			'ui.couplesChartReadings' => 'Couple\'s chart readings',
 			'ui.create' => 'Create',
 			'ui.createAccount' => 'Create your account',
 			'ui.createBirthChart' => 'Create birth chart',
@@ -4201,9 +3511,7 @@ extension on Translations {
 			'ui.creating' => 'Creating...',
 			'ui.currentLocation' => 'Current location',
 			'ui.currentPassword' => 'Current password',
-			'ui.currentPlan' => 'Current plan',
 			'ui.daily' => 'Daily',
-			'ui.dailyMonthlyTransits' => 'Daily and monthly transits',
 			'ui.dailyPredictions' => 'Daily predictions',
 			'ui.dailyPredictionsContent' => 'Your daily astrological predictions.',
 			'ui.dailyPredictionsTitle' => 'Daily Predictions',
@@ -4223,19 +3531,38 @@ extension on Translations {
 			'ui.deleteAccountTitle' => 'Delete Account',
 			'ui.deleteAccountWarning' => 'This action cannot be undone. All your data and saved charts will be permanently deleted.',
 			'ui.deleteConfirmationWord' => 'DELETE',
-			'ui.deleteFreeReadingTitle' => 'Delete your only reading?',
-			'ui.deleteFreeReadingWarning' => 'This is your only saved reading. An active subscription is required to generate new readings.',
 			'ui.didntReceiveEmail' => 'Didn\'t receive the email?',
+			'ui.disconnectOpenRouter' => 'Disconnect',
 			'ui.discoverHeartOfRelationship' => 'Discover the heart of a relationship through its synastry',
 			'ui.dontHaveAccount' => 'Don\'t have an account?',
 			'ui.dontKnowBirthTime' => 'I don\'t know the birth time',
 			'ui.emailAddressCopied' => ({required Object email}) => 'No email app available. Address copied to the clipboard: ${email}',
-			'ui.noPurchasesToRestore' => 'No App Store subscription to restore',
+			'ui.openRouterAllProviders' => 'All',
+			'ui.openRouterConnected' => 'Your OpenRouter account is connected',
+			'ui.openRouterConnectedSuccessfully' => 'OpenRouter account connected',
+			'ui.openRouterExplanation' => 'AstroGods writes your readings with the model you choose on OpenRouter. The cost depends on the model and on how much you use it.\n\nIn our experience Claude Sonnet 5.5 offers the best value for money, but you can also experiment with the free models and, when they are no longer enough, add credit on OpenRouter.',
+			'ui.openRouterModel' => 'Model',
+			'ui.openRouterEstimateNote' => 'Estimates assume a typical birth chart reading.',
+			'ui.openRouterFreeModel' => 'Free',
+			'ui.openRouterModelPickerTitle' => 'Choose a model',
+			'ui.openRouterNoModelsFound' => 'No model matches your search',
+			'ui.openRouterReadingCost' => ({required Object cost}) => 'About ${cost} per reading',
+			'ui.openRouterReadingCostBelow' => ({required Object cost}) => 'Less than ${cost} per reading',
+			'ui.openRouterRecommended' => 'Recommended',
+			'ui.openRouterSearchModels' => 'Search by name or provider',
+			'ui.openRouterSort' => 'Sort',
+			'ui.openRouterSortCheapest' => 'Cheapest first',
+			'ui.openRouterSortName' => 'By name',
+			'ui.openRouterSortNewest' => 'Newest first',
+			'ui.openRouterSortPriciest' => 'Most expensive first',
+			'ui.openRouterTokenPrices' => ({required Object input, required Object output}) => 'Per million tokens: ${input} in, ${output} out',
+			'ui.openRouterRequiredForRegeneration' => 'Connect your OpenRouter account to generate the reading in this language',
+			'ui.openRouterTitle' => 'OpenRouter',
+			'ui.paidAccessNotice' => ({required Object date}) => 'Your subscription stays active until ${date} and will not renew. From then on, AstroGods will write readings through OpenRouter, which you can already connect below',
 			'ui.passwordChanged' => 'Password changed',
 			'ui.passwordSetupLinkSent' => ({required Object email}) => 'Link sent to ${email}',
 			'ui.repeatedTimeFirst' => 'The first time, during daylight saving time',
 			'ui.repeatedTimeSecond' => 'The second time, during standard time',
-			'ui.downgrade' => 'Downgrade to Standard',
 			'ui.downloadPdf' => 'Download PDF',
 			'ui.edit' => 'Edit',
 			'ui.editBirthChart' => 'Edit Birth Chart',
@@ -4253,15 +3580,12 @@ extension on Translations {
 			'ui.errorMessageCopied' => 'Error message copied to clipboard',
 			'ui.errorOpeningUrl' => 'Error opening URL',
 			'ui.errorTitle' => 'Error',
-			'ui.exploreOtherPlans' => 'Explore other plans',
-			'ui.failedToLoadSubscriptions' => 'Failed to load subscriptions',
 			'ui.familyNameRequired' => 'Last name is required',
 			'ui.finish' => 'Finish',
 			'ui.firstName' => 'First name',
 			'ui.firstQuarter' => 'First quarter',
 			'ui.forSearchTerm' => ({required Object term}) => 'for "${term}"',
 			'ui.forgotPassword' => 'Forgot Password?',
-			'ui.fourMonthsFree' => '4 months FREE',
 			'ui.fullMoon' => 'Full moon',
 			'ui.gender' => 'Gender',
 			'ui.genderMan' => 'Man',
@@ -4294,9 +3618,7 @@ extension on Translations {
 			'ui.googleSignInSuccessful' => 'Successfully signed in with Google',
 			'ui.googleSignUpError' => ({required Object error}) => 'Google Sign-Up error: ${error}',
 			'ui.googleSignUpSuccessful' => 'Successfully signed up with Google',
-			'ui.hideOtherPlans' => 'Hide other plans',
 			'ui.homeTitle' => 'Home',
-			'ui.horoscopeNewsletter' => 'Daily and monthly horoscope newsletter',
 			'ui.invalidEmail' => 'Please enter a valid email address',
 			'ui.invalidResetToken' => 'Invalid or expired reset token',
 			'ui.italian' => 'Italian',
@@ -4307,18 +3629,13 @@ extension on Translations {
 			'ui.lastQuarter' => 'Last quarter',
 			'ui.lightMode' => 'Light',
 			'ui.loadingImage' => 'Loading image...',
-			'ui.loadingSubscriptions' => 'Loading subscriptions...',
 			'ui.login' => 'Login',
 			'ui.loginRequiredForFullReading' => 'Please login to get your complete reading',
-			'ui.loginRequiredForSubscription' => 'Sign in or create an account to subscribe',
 			'ui.loginSuccessful' => 'Login successful!',
 			'ui.loginToAccount' => 'Login to your account',
 			'ui.logout' => 'Logout',
 			'ui.logoutSuccessful' => 'Logout successful',
 			'ui.lunarPhase' => 'Lunar phase',
-			'ui.manageSubscription' => 'Manage subscription',
-			'ui.moneyBackGuarantee' => '30-day money-back guarantee',
-			'ui.monthPeriod' => 'month',
 			'ui.monthly' => 'Monthly',
 			'ui.monthlyPredictions' => 'Monthly predictions',
 			'ui.monthlyPredictionsContent' => 'Your monthly astrological predictions.',
@@ -4340,8 +3657,6 @@ extension on Translations {
 			'ui.newPassword' => 'New password',
 			'ui.newsletterType' => 'Newsletter type',
 			'ui.next' => 'Next',
-			'ui.nextRenewal' => 'Next renewal',
-			'ui.noActiveSubscription' => 'No subscription',
 			'ui.noNewsletterSubscriptions' => 'No active horoscope by email',
 			'ui.noResultsFound' => 'No results found',
 			'ui.noSavedAnalyses' => 'No saved analyses',
@@ -4357,7 +3672,6 @@ extension on Translations {
 			'ui.noSavedSynastries' => 'No saved synastries',
 			'ui.noSavedSynastriesDescription' => 'Synastries you create will appear here.',
 			'ui.notProvided' => 'Not provided',
-			'ui.oneMonthFree' => '1 month FREE',
 			'ui.oneMoreChartNeeded' => 'You have one chart. Create a second for synastry',
 			'ui.or' => 'OR',
 			'ui.password' => 'Password',
@@ -4384,17 +3698,8 @@ extension on Translations {
 			'ui.pleaseSelectBirthTime' => 'Please select birth time',
 			'ui.pleaseSelectDate' => 'Please select a date',
 			'ui.pleaseSelectLocation' => 'Please select a location',
-			'ui.portalReturnMessage' => 'You can close this window and return to the app.',
-			'ui.portalReturnTitle' => 'Done',
 			'ui.predictionsTitle' => 'Forecast',
 			'ui.preferences' => 'Preferences',
-			'ui.premiumAnnual' => 'Premium - annual',
-			'ui.premiumMonthly' => 'Premium - monthly',
-			'ui.premiumRequiredForDailyTransit' => 'Premium subscription required to generate daily transit readings',
-			'ui.premiumRequiredForMonthlyTransit' => 'Premium subscription required to generate monthly transit readings',
-			'ui.premiumRequiredForRegeneration' => 'To regenerate this reading in another language you need a premium subscription',
-			'ui.premiumRequiredForSynastry' => 'Premium subscription required to create couple compatibility analyses',
-			'ui.premiumSemiannual' => 'Premium - semiannual',
 			'ui.preparingReading' => 'Preparing reading...',
 			'ui.previewDescription' => 'Sign in or create an account to access your complete reading',
 			'ui.previewTitle' => 'Your birth chart awaits',
@@ -4403,12 +3708,10 @@ extension on Translations {
 			'ui.profile' => 'Profile',
 			'ui.profileTitle' => 'Profile',
 			'ui.profileUpdatedSuccessfully' => 'Profile updated successfully',
-			'ui.reactivateSubscription' => 'Reactivate',
 			'ui.read' => 'Read',
 			'ui.readingAvailable' => 'Reading available',
 			'ui.readingGeneratedIn' => ({required Object language}) => 'This reading was generated in ${language}',
 			'ui.readingGeneratedSuccessfully' => 'Reading generated successfully!',
-			'ui.recommendedPlan' => 'BEST VALUE',
 			'ui.regenerateInLanguage' => ({required Object language}) => 'Regenerate in ${language}',
 			'ui.regenerateReading' => 'Regenerate reading',
 			'ui.register' => 'Register',
@@ -4422,13 +3725,8 @@ extension on Translations {
 			'ui.resetLinkSent' => ({required Object email}) => 'We\'ve sent a password reset link to ${email}',
 			'ui.resetPassword' => 'Reset password',
 			'ui.resetPasswordTitle' => 'Reset your password',
-			'ui.restorePurchases' => 'Restore purchases',
 			'ui.retry' => 'Retry',
 			'ui.save' => 'Save',
-			'ui.save20Percent' => 'Save 20%',
-			'ui.save33Percent' => 'Save 33%',
-			'ui.save40Percent' => 'Save 40%',
-			'ui.saveAmount' => ({required Object amount}) => 'SAVE ${amount}/YEAR',
 			'ui.saveChanges' => 'Save changes',
 			'ui.savePassword' => 'Save password',
 			'ui.savePdfDialogTitle' => 'Save PDF',
@@ -4444,7 +3742,6 @@ extension on Translations {
 			'ui.selectDate' => 'Select Date',
 			'ui.selectLocation' => 'Select location',
 			'ui.selectMonth' => 'Select Month',
-			'ui.semiannual' => 'Semiannual',
 			'ui.sendConfirmationLink' => 'Send confirmation link',
 			'ui.sendLink' => 'Send link',
 			'ui.sendResetLink' => 'Send reset link',
@@ -4454,44 +3751,14 @@ extension on Translations {
 			'ui.setPasswordDescription' => ({required Object email}) => 'We will send a link to ${email} to choose a password. Then you can also sign in with your email.',
 			'ui.setPasswordNeedsEmail' => 'Add an email to your account first, so we can send you the link to choose a password.',
 			'ui.settingsTitle' => 'Settings',
-			'ui.sevenDaysFreeTrial' => '7 days of free trial',
 			'ui.sharePdf' => 'Share PDF',
 			'ui.signIn' => 'Sign in',
+			'ui.signInRequiredForRegeneration' => 'Sign in to generate the reading in this language',
 			'ui.signUp' => 'Sign up',
-			'ui.sixMonthsPeriod' => '6 months',
-			'ui.standardAnnual' => 'Standard - annual',
-			'ui.standardMonthly' => 'Standard - monthly',
-			_ => null,
-		} ?? switch (path) {
-			'ui.standardSemiannual' => 'Standard - semiannual',
-			'ui.startFreeSevenDays' => 'START FREE - 7 DAYS',
 			'ui.startNow' => 'Start now',
 			'ui.subscribeSuccess' => 'Successfully subscribed to newsletter',
 			'ui.subscribeToDaily' => 'Subscribe to daily horoscope',
 			'ui.subscribeToMonthly' => 'Subscribe to monthly horoscope',
-			'ui.subscriptionActivated' => 'Subscription activated successfully!',
-			'ui.subscriptionActive' => 'Active',
-			'ui.subscriptionAmount' => 'Amount',
-			'ui.subscriptionCancelledSuccessfully' => 'Subscription cancelled successfully',
-			'ui.subscriptionCancelsOn' => 'Ends on',
-			'ui.subscriptionConfirmationFailed' => 'Failed to confirm subscription. Please contact support',
-			'ui.subscriptionEndDate' => 'Renews on',
-			'ui.subscriptionIncomplete' => 'Payment Incomplete',
-			'ui.subscriptionManagedElsewhere' => 'This subscription was purchased outside the App Store: you can manage it on the website',
-			'ui.subscriptionPastDue' => 'Payment Overdue',
-			'ui.subscriptionPurchasedOnAndroid' => 'This subscription was purchased in the Android app: you can manage it there or on the website',
-			'ui.subscriptionPurchasedOnLinux' => 'This subscription was purchased in the Linux app: you can manage it there or on the website',
-			'ui.subscriptionPurchasedOnWeb' => 'This subscription was purchased on the website: you can manage it there',
-			'ui.subscriptionPurchasedOnWindows' => 'This subscription was purchased in the Windows app: you can manage it there or on the website',
-			'ui.subscriptionRequiredForRegeneration' => 'To regenerate this reading in another language you need a subscription (standard is enough)',
-			'ui.subscriptionStartDate' => 'Started on',
-			'ui.subscriptionSuccessGoHome' => 'Go to home',
-			'ui.subscriptionSuccessMessagePremium' => 'Thank you for your support. You now have access to all features.',
-			'ui.subscriptionSuccessMessageStandard' => 'Thank you for your support. You can now read unlimited birth charts.',
-			'ui.subscriptionSuccessTitle' => 'Welcome to AstroGods!',
-			'ui.subscriptionSuccessTrialInfo' => 'Your 7-day trial has started',
-			'ui.subscriptionTrialing' => 'Trial',
-			'ui.subscriptionUnpaid' => 'Payment Failed',
 			'ui.subtitlePart1' => 'Align',
 			'ui.subtitlePart2' => 'with your',
 			'ui.subtitlePart3' => 'sky',
@@ -4509,7 +3776,6 @@ extension on Translations {
 			'ui.systemMode' => 'System',
 			'ui.termsOfService' => 'Terms of Service',
 			'ui.theme' => 'Theme',
-			'ui.thenPrice' => ({required Object price, required Object period}) => 'Then ${price}/${period}',
 			'ui.timeOfBirth' => 'Time of Birth',
 			'ui.transitDate' => 'Transit date',
 			'ui.transitDescription' => 'Transits are the movements of planets that, passing over natal sky positions, activate temporary astrological influences.',
@@ -4529,15 +3795,12 @@ extension on Translations {
 			'ui.unsubscribeSuccessMessage' => 'You will no longer receive these emails. You can resubscribe anytime from your account settings.',
 			'ui.unveilHeart' => 'Unveil the heart of a person through their birth chart',
 			'ui.updateNow' => 'Update',
-			'ui.updatePaymentMethod' => 'Update Payment Method',
 			'ui.updateRequired' => 'Just a moment!',
 			'ui.updateSuccess' => 'Newsletter updated successfully',
-			'ui.upgrade' => 'Upgrade to Premium',
 			'ui.userDefinition' => 'Indicates any natural person who uses AstroGods.',
 			'ui.userDefinitionTitle' => 'User (or You)',
 			'ui.userNotFound' => 'User not found',
 			'ui.viewChart' => 'View chart',
-			'ui.viewPlans' => 'View plans',
 			'ui.viewReading' => 'View reading',
 			'ui.visitSource' => 'Visit source',
 			'ui.waningCrescent' => 'Waning crescent',
@@ -4546,7 +3809,6 @@ extension on Translations {
 			'ui.waxingGibbous' => 'Waxing gibbous',
 			'ui.welcomeBack' => 'Welcome back!',
 			'ui.withoutBirthTimeWarning' => 'Without the time of birth the reading will not take the Ascendant into account',
-			'ui.yearPeriod' => 'year',
 			_ => null,
 		};
 	}
