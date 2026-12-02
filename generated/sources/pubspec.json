@@ -450,20 +450,6 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/desktop_webview_window-0.4.3.tar.gz",
-        "sha256": "1bd3f4276d7594d9e1600782f72dbbf773a2019fa0e9a8d421d7df2f5a9b63cc",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/desktop_webview_window-0.4.3"
-    },
-    {
-        "type": "inline",
-        "contents": "1bd3f4276d7594d9e1600782f72dbbf773a2019fa0e9a8d421d7df2f5a9b63cc",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "desktop_webview_window-0.4.3.sha256"
-    },
-    {
-        "type": "archive",
-        "archive-type": "tar-gzip",
         "url": "https://pub.dev/api/archives/extension_google_sign_in_as_googleapis_auth-3.0.0.tar.gz",
         "sha256": "8a9c887a377ee5b990b2b29be229de8401a43002a7d0d0b29f7d014c1c6bfeac",
         "strip-components": 0,
@@ -686,18 +672,17 @@
         "dest-filename": "flutter_web_auth_2-6.1.0.sha256"
     },
     {
-        "type": "archive",
-        "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/flutter_web_auth_2_desktop_webview-6.0.1.tar.gz",
-        "sha256": "461aa4a80bb99e9344ac3536fc80a3f79773d96c38575eb7363e7b3e95044f7d",
-        "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/flutter_web_auth_2_desktop_webview-6.0.1"
+        "type": "git",
+        "url": "https://github.com/ThexXTURBOXx/flutter_web_auth_2",
+        "commit": "803e2a5fd6e9cea3f8e73f8b85be7d96dbded588",
+        "dest": ".pub-cache/git/flutter_web_auth_2-803e2a5fd6e9cea3f8e73f8b85be7d96dbded588"
     },
     {
-        "type": "inline",
-        "contents": "461aa4a80bb99e9344ac3536fc80a3f79773d96c38575eb7363e7b3e95044f7d",
-        "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "flutter_web_auth_2_desktop_webview-6.0.1.sha256"
+        "type": "shell",
+        "commands": [
+            "mkdir -p .pub-cache/git/cache/flutter_web_auth_2-439e2af09bbd024a3c9d9fe5ac1ab2ba2432d0ee",
+            "cp -rf .pub-cache/git/flutter_web_auth_2-803e2a5fd6e9cea3f8e73f8b85be7d96dbded588/.git/* .pub-cache/git/cache/flutter_web_auth_2-439e2af09bbd024a3c9d9fe5ac1ab2ba2432d0ee"
+        ]
     },
     {
         "type": "archive",
