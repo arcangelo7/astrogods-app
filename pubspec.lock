@@ -257,14 +257,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.8.0"
-  desktop_webview_window:
-    dependency: transitive
-    description:
-      name: desktop_webview_window
-      sha256: "1bd3f4276d7594d9e1600782f72dbbf773a2019fa0e9a8d421d7df2f5a9b63cc"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.4.3"
   extension_google_sign_in_as_googleapis_auth:
     dependency: transitive
     description:
@@ -409,13 +401,14 @@ packages:
     source: hosted
     version: "6.1.0"
   flutter_web_auth_2_desktop_webview:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: flutter_web_auth_2_desktop_webview
-      sha256: "461aa4a80bb99e9344ac3536fc80a3f79773d96c38575eb7363e7b3e95044f7d"
-      url: "https://pub.dev"
-    source: hosted
-    version: "6.0.1"
+      path: flutter_web_auth_2_desktop_webview_stub
+      ref: "6.1.0"
+      resolved-ref: "803e2a5fd6e9cea3f8e73f8b85be7d96dbded588"
+      url: "https://github.com/ThexXTURBOXx/flutter_web_auth_2"
+    source: git
+    version: "0.0.0"
   flutter_web_auth_2_platform_interface:
     dependency: transitive
     description:

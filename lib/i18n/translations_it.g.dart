@@ -648,6 +648,7 @@ class _Translations$releaseNotes$it implements Translations$releaseNotes$en {
 	@override String get releaseNotes_5_0_4 => 'I Termini d\'uso ora includono le clausole degli store e l\'indirizzo e il numero di telefono del Titolare.';
 	@override String get releaseNotes_6_0_0 => 'Le letture ora passano dal tuo account OpenRouter: collegalo nelle impostazioni e scegli l\'LLM che preferisci dal suo catalogo. Puoi iniziare subito con i modelli gratuiti. Gli abbonamenti non si possono più acquistare né rinnovare; chi è già abbonato mantiene l\'accesso fino alla fine del periodo pagato. Per ricevere una lettura ora devi aver effettuato l\'accesso al tuo account.';
 	@override String get releaseNotes_6_0_1 => 'Piccole correzioni per rendere l\'app più stabile.';
+	@override String get releaseNotes_6_0_2 => 'Piccole correzioni per rendere l\'app più stabile.';
 	@override String version({required Object version}) => 'Versione ${version}';
 }
 
@@ -1594,6 +1595,7 @@ extension on TranslationsIt {
 			'releaseNotes.releaseNotes_5_0_4' => 'I Termini d\'uso ora includono le clausole degli store e l\'indirizzo e il numero di telefono del Titolare.',
 			'releaseNotes.releaseNotes_6_0_0' => 'Le letture ora passano dal tuo account OpenRouter: collegalo nelle impostazioni e scegli l\'LLM che preferisci dal suo catalogo. Puoi iniziare subito con i modelli gratuiti. Gli abbonamenti non si possono più acquistare né rinnovare; chi è già abbonato mantiene l\'accesso fino alla fine del periodo pagato. Per ricevere una lettura ora devi aver effettuato l\'accesso al tuo account.',
 			'releaseNotes.releaseNotes_6_0_1' => 'Piccole correzioni per rendere l\'app più stabile.',
+			'releaseNotes.releaseNotes_6_0_2' => 'Piccole correzioni per rendere l\'app più stabile.',
 			'releaseNotes.version' => ({required Object version}) => 'Versione ${version}',
 			'ui.about' => 'Informazioni',
 			'ui.account' => 'Account',

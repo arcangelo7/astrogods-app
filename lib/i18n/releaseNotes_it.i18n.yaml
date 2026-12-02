@@ -30,4 +30,5 @@ releaseNotes_5_0_3: 'Le opzioni selezionate ora mantengono il colore di evidenzi
 releaseNotes_5_0_4: 'I Termini d''uso ora includono le clausole degli store e l''indirizzo e il numero di telefono del Titolare.'
 releaseNotes_6_0_0: 'Le letture ora passano dal tuo account OpenRouter: collegalo nelle impostazioni e scegli l''LLM che preferisci dal suo catalogo. Puoi iniziare subito con i modelli gratuiti. Gli abbonamenti non si possono più acquistare né rinnovare; chi è già abbonato mantiene l''accesso fino alla fine del periodo pagato. Per ricevere una lettura ora devi aver effettuato l''accesso al tuo account.'
 releaseNotes_6_0_1: 'Piccole correzioni per rendere l''app più stabile.'
+releaseNotes_6_0_2: 'Piccole correzioni per rendere l''app più stabile.'
 version: Versione ${version}

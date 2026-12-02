@@ -1770,6 +1770,9 @@ class Translations$releaseNotes$en {
 	/// en: 'Small fixes to keep the app running smoothly.'
 	String get releaseNotes_6_0_1 => 'Small fixes to keep the app running smoothly.';
 
+	/// en: 'Small fixes to keep the app running smoothly.'
+	String get releaseNotes_6_0_2 => 'Small fixes to keep the app running smoothly.';
+
 	/// en: 'Version ${version}'
 	String version({required Object version}) => 'Version ${version}';
 }
@@ -3447,6 +3450,7 @@ extension on Translations {
 			'releaseNotes.releaseNotes_5_0_4' => 'The terms of use now include the app store clauses and the owner\'s address and phone number.',
 			'releaseNotes.releaseNotes_6_0_0' => 'Readings now run through your own OpenRouter account: connect it in the settings and choose any LLM from its catalog. You can start right away with the free models. Subscriptions can no longer be bought or renewed, and current subscribers keep their access until the end of the paid period. To get a reading you now need to be signed in to your account.',
 			'releaseNotes.releaseNotes_6_0_1' => 'Small fixes to keep the app running smoothly.',
+			'releaseNotes.releaseNotes_6_0_2' => 'Small fixes to keep the app running smoothly.',
 			'releaseNotes.version' => ({required Object version}) => 'Version ${version}',
 			'ui.about' => 'About',
 			'ui.account' => 'Account',
